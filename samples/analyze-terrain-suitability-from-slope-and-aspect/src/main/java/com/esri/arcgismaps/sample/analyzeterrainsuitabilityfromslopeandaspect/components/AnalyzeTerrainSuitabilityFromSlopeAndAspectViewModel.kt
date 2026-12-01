@@ -225,15 +225,9 @@ class AnalyzeTerrainSuitabilityFromSlopeAndAspectViewModel(app: Application) :
             val aspectMaxMask = aspectFunction.isLessThanOrEqualTo(aspectEnd)
             aspectMinMask and aspectMaxMask
         } else {
-            val upperAspectMinMask = aspectFunction.isGreaterThanOrEqualTo(aspectStart)
-            val upperAspectMaxMask = aspectFunction.isLessThan(360f)
-            val upperAspectBandMask = upperAspectMinMask and upperAspectMaxMask
-
-            val lowerAspectMinMask = aspectFunction.isGreaterThanOrEqualTo(0f)
-            val lowerAspectMaxMask = aspectFunction.isLessThanOrEqualTo(aspectEnd)
-            val lowerAspectBandMask = lowerAspectMinMask and lowerAspectMaxMask
-
-            upperAspectBandMask or lowerAspectBandMask
+            val aspectEndMask = aspectFunction.isGreaterThan(aspectEnd)
+            val aspectStartMask = aspectFunction.isLessThan(aspectStart)
+            ! (aspectEndMask and aspectStartMask)
         }
 
         // Combine the slope, aspect, and elevation masks with the land-only aboveSeaLevelSelection
