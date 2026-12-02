@@ -221,19 +221,17 @@ class AnalyzeTerrainSuitabilityFromSlopeAndAspectViewModel(app: Application) :
 
         // Handle the case where the aspect range crosses the 0-degree line (e.g. 225 to 45 degrees)
         val aspectRangeMask = if (aspectStart <= aspectEnd) {
+            // Simple case such as aspectStart=160 and aspectEnd=200
+            // Result is 'true' in places where aspect >= 160 and aspect <= 200
             val aspectMinMask = aspectFunction.isGreaterThanOrEqualTo(aspectStart)
             val aspectMaxMask = aspectFunction.isLessThanOrEqualTo(aspectEnd)
             aspectMinMask and aspectMaxMask
         } else {
-            val upperAspectMinMask = aspectFunction.isGreaterThanOrEqualTo(aspectStart)
-            val upperAspectMaxMask = aspectFunction.isLessThan(360f)
-            val upperAspectBandMask = upperAspectMinMask and upperAspectMaxMask
-
-            val lowerAspectMinMask = aspectFunction.isGreaterThanOrEqualTo(0f)
-            val lowerAspectMaxMask = aspectFunction.isLessThanOrEqualTo(aspectEnd)
-            val lowerAspectBandMask = lowerAspectMinMask and lowerAspectMaxMask
-
-            upperAspectBandMask or lowerAspectBandMask
+            // Range crosses the 0-degree line, for example aspectStart=340 and aspectEnd=20
+            // Result is 'true' in places where aspect < 20 or aspect > 340
+            val aspectStartMask = aspectFunction.isGreaterThan(aspectStart)
+            val aspectEndMask = aspectFunction.isLessThan(aspectEnd)
+            aspectEndMask or aspectStartMask
         }
 
         // Combine the slope, aspect, and elevation masks with the land-only aboveSeaLevelSelection
