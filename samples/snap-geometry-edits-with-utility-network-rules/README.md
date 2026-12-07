@@ -36,20 +36,20 @@ To save your edits, press the save button.
 
 ## Relevant API
 
-* FeatureLayer
-* Geometry
-* GeometryEditor
-* GeometryEditorStyle
-* GraphicsOverlay
-* MapView
-* ReticleVertexTool
-* SnapRuleBehavior
-* SnapRules
-* SnapSettings
-* SnapSource
-* SnapSourceEnablingBehavior
-* SnapSourceSettings
-* UtilityNetwork
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [Geometry](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry/index.html)
+* [GeometryEditor](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-geometry-editor/index.html)
+* [GeometryEditorStyle](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-geometry-editor-style/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
+* [ReticleVertexTool](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-reticle-vertex-tool/index.html)
+* [SnapRuleBehavior](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-snap-rule-behavior/index.html)
+* [SnapRules](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-snap-rules/index.html)
+* [SnapSettings](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-snap-settings/index.html)
+* [SnapSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-snap-source/index.html)
+* [SnapSourceEnablingBehavior](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-snap-source-enabling-behavior/index.html)
+* [SnapSourceSettings](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-snap-source-settings/index.html)
+* [UtilityNetwork](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network/index.html)
 
 ## Offline data
 

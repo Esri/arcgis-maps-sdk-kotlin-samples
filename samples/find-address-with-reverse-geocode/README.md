@@ -20,10 +20,10 @@ Tap the map to see the nearest address displayed as a text view.
 
 ## Relevant API
 
-* GeocodeParameters
-* GeocodeResult
-* LocatorTask
-* ReverseGeocodeParameters
+* [GeocodeParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geocode/-geocode-parameters/index.html)
+* [GeocodeResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geocode/-geocode-result/index.html)
+* [LocatorTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geocode/-locator-task/index.html)
+* [ReverseGeocodeParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geocode/-reverse-geocode-parameters/index.html)
 
 ## Additional information
 

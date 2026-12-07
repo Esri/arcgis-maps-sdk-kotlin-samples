@@ -24,10 +24,10 @@ Select a layer to display from the list of layers shown in an OGC API service. T
 
 ## Relevant API
 
-* OgcFeatureCollectionInfo
-* OgcFeatureCollectionTable
-* OgcFeatureService
-* OgcFeatureServiceInfo
+* [OgcFeatureCollectionInfo](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-ogc-feature-collection-info/index.html)
+* [OgcFeatureCollectionTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-ogc-feature-collection-table/index.html)
+* [OgcFeatureService](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-ogc-feature-service/index.html)
+* [OgcFeatureServiceInfo](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-ogc-feature-service-info/index.html)
 
 ## About the data
 

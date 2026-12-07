@@ -20,11 +20,11 @@ The sample will load the KMZ file from ArcGIS Online. When a tour is found, the 
 
 ## Relevant API
 
-* KmlTour
-* KmlTourController
-* KmlTourController.pause()
-* KmlTourController.play()
-* KmlTourController.reset()
+* [KmlTour](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-tour/index.html)
+* [KmlTourController](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-tour-controller/index.html)
+* [KmlTourController.pause](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-tour-controller/pause.html)
+* [KmlTourController.play](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-tour-controller/play.html)
+* [KmlTourController.reset](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-tour-controller/reset.html)
 
 ## Offline data
 

@@ -20,7 +20,7 @@ After launching the sample, watch the integrated mesh layer load in place. Navig
 
 ## Relevant API
 
-* IntegratedMeshLayer
+* [IntegratedMeshLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-integrated-mesh-layer/index.html)
 
 ## About the data
 

@@ -24,12 +24,12 @@ For simplicity, the sample comes loaded with a start and end stop. You can tap o
 
 ## Relevant API
 
-* DirectionManeuver
-* Route
-* RouteParameters
-* RouteResult
-* RouteTask
-* Stop
+* [DirectionManeuver](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-direction-maneuver/index.html)
+* [Route](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route/index.html)
+* [RouteParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/index.html)
+* [RouteResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-result/index.html)
+* [RouteTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-task/index.html)
+* [Stop](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-stop/index.html)
 
 ## Additional information
 

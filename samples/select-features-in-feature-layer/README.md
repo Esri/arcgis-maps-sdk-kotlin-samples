@@ -21,9 +21,9 @@ Tap on a feature in the map. All features within a given tolerance (in pixels) o
 
 ## Relevant API
 
-* Feature
-* FeatureLayer
-* ServiceFeatureTable
+* [Feature](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature/index.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/index.html)
 
 ## About the data
 

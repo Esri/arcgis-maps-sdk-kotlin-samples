@@ -21,8 +21,8 @@ Pan and zoom to see names of waters and burns in a small region of Scotland.
 
 ## Relevant API
 
-* AnnotationLayer
-* FeatureLayer
+* [AnnotationLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-annotation-layer/index.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
 
 ## About the data
 

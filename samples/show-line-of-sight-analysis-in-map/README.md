@@ -32,14 +32,14 @@ The sample loads with a map centered on the Isle of Arran, Scotland, and runs a 
 
 ## Relevant API
 
-* ContinuousField
-* GeometryEngine
-* GraphicsOverlay
-* LineOfSight
-* LineOfSightFunction
-* LineOfSightParameters
-* LineOfSightPosition
-* ObserverTargetPairs
+* [ContinuousField](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis/-continuous-field/index.html)
+* [GeometryEngine](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
+* [LineOfSight](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.visibility/-line-of-sight/index.html)
+* [LineOfSightFunction](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.visibility/-line-of-sight-function/index.html)
+* [LineOfSightParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.visibility/-line-of-sight-parameters/index.html)
+* [LineOfSightPosition](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.visibility/-line-of-sight-position/index.html)
+* [ObserverTargetPairs](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.visibility/-observer-target-pairs/index.html)
 
 ## Offline data
 

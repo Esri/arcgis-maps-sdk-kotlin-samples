@@ -22,11 +22,11 @@ When the sample loads, the feature tables and rasters from the GeoPackage will b
 
 ## Relevant API
 
-* FeatureLayer
-* GeoPackage
-* GeoPackageFeatureTable
-* GeoPackageRaster
-* RasterLayer
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [GeoPackage](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-geo-package/index.html)
+* [GeoPackageFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-geo-package-feature-table/index.html)
+* [GeoPackageRaster](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-geo-package-raster/index.html)
+* [RasterLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-raster-layer/index.html)
 
 ## Offline data
 

@@ -20,9 +20,9 @@ When the sample opens, it will automatically display the scene from ArcGIS Onlin
 
 ## Relevant API
 
-* ArcGISScene
-* PortalItem
-* SceneView
+* [ArcGISScene](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/index.html)
+* [PortalItem](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-portal-item/index.html)
+* [SceneView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-view/index.html)
 
 ## About the data
 

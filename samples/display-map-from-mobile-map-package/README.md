@@ -21,8 +21,8 @@ When the sample opens, it will automatically display the map in the mobile map p
 
 ## Relevant API
 
-* MapView
-* MobileMapPackage
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
+* [MobileMapPackage](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-mobile-map-package/index.html)
 
 ## Offline data
 

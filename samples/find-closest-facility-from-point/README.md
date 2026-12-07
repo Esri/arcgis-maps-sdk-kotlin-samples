@@ -28,15 +28,15 @@ Tap near any of the hospitals and a route will be displayed from that tapped loc
 
 ## Relevant API
 
-* ClosestFacilityParameters
-* ClosestFacilityResult
-* ClosestFacilityRoute
-* ClosestFacilityTask
-* Facility
-* Graphic
-* GraphicsOverlay
-* Incident
-* MapView
+* [ClosestFacilityParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-closest-facility-parameters/index.html)
+* [ClosestFacilityResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-closest-facility-result/index.html)
+* [ClosestFacilityRoute](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-closest-facility-route/index.html)
+* [ClosestFacilityTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-closest-facility-task/index.html)
+* [Facility](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-facility/index.html)
+* [Graphic](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphic/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
+* [Incident](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-incident/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
 
 ## Additional information
 

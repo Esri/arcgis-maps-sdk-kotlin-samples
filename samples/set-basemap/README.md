@@ -23,14 +23,14 @@ Open the sample and browse the basemap list shown in the bottom sheet. Tap a bas
 
 ## Relevant API
 
-* ArcGISMap
-* Basemap
-* BasemapGallery
-* BasemapGalleryItem
-* BasemapStyle
-* BasemapStyleInfo
-* BasemapStylesService
-* MapView
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [Basemap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap/index.html)
+* [BasemapGallery](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.basemapgallery/-basemap-gallery.html)
+* [BasemapGalleryItem](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.basemapgallery/-basemap-gallery-item/index.html)
+* [BasemapStyle](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap-style/index.html)
+* [BasemapStyleInfo](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap-style-info/index.html)
+* [BasemapStylesService](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap-styles-service/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
 
 ## Additional information
 

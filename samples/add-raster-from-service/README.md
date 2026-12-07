@@ -20,8 +20,8 @@ Simply launch the sample to see a raster from an image service being used on a m
 
 ## Relevant API
 
-* ImageServiceRaster
-* RasterLayer
+* [ImageServiceRaster](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-image-service-raster/index.html)
+* [RasterLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-raster-layer/index.html)
 
 ## About the data
 

@@ -39,12 +39,12 @@ Tap on any neighborhood to see the number of crimes in the last 60 days in a Tex
 
 ## Relevant API
 
-* ArcadeEvaluationResult
-* ArcadeEvaluator
-* ArcadeExpression
-* ArcadeProfile
-* Portal
-* PortalItem
+* [ArcadeEvaluationResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.arcade/-arcade-evaluation-result/index.html)
+* [ArcadeEvaluator](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.arcade/-arcade-evaluator/index.html)
+* [ArcadeExpression](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.arcade/-arcade-expression/index.html)
+* [ArcadeProfile](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.arcade/-arcade-profile/index.html)
+* [Portal](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.portal/-portal/index.html)
+* [PortalItem](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-portal-item/index.html)
 
 ## About the data
 

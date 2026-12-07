@@ -23,12 +23,12 @@ Using the `UniqueValueRenderer`, separate symbols can be used to display feature
 
 ## Relevant API
 
-* FeatureLayer
-* ServiceFeatureTable
-* SimpleFillSymbol
-* SimpleLineSymbol
-* UniqueValue
-* UniqueValueRenderer
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/index.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-fill-symbol/index.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-line-symbol/index.html)
+* [UniqueValue](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-unique-value/index.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-unique-value-renderer/index.html)
 
 ## About the data
 

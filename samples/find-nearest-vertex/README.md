@@ -22,8 +22,8 @@ Click anywhere on the map. A magenta cross will show at that location. A blue ci
 
 ## Relevant API
 
-* GeometryEngine
-* ProximityResult
+* [GeometryEngine](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/index.html)
+* [ProximityResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-proximity-result/index.html)
 
 ## Additional information
 

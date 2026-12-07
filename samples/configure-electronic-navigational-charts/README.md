@@ -31,15 +31,15 @@ When opened, the sample displays an electronic navigational chart. Tap on the ma
 
 ## Relevant API
 
-* EncCell
-* EncDataset
-* EncDisplaySettings
-* EncEnvironmentSettings
-* EncExchangeSet
-* EncLayer
-* EncMarinerSettings
-* EncTextGroupVisibilitySettings
-* IdentifyLayerResult
+* [EncCell](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.hydrography/-enc-cell/index.html)
+* [EncDataset](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.hydrography/-enc-dataset/index.html)
+* [EncDisplaySettings](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.hydrography/-enc-display-settings/index.html)
+* [EncEnvironmentSettings](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.hydrography/-enc-environment-settings/index.html)
+* [EncExchangeSet](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.hydrography/-enc-exchange-set/index.html)
+* [EncLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-enc-layer/index.html)
+* [EncMarinerSettings](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.hydrography/-enc-mariner-settings/index.html)
+* [EncTextGroupVisibilitySettings](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.hydrography/-enc-text-group-visibility-settings/index.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-identify-layer-result/index.html)
 
 ## Offline data
 

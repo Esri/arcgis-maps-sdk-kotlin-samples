@@ -22,9 +22,9 @@ The sample starts looking at a plane. Zoom out from the plane to see it turn int
 
 ## Relevant API
 
-* DistanceCompositeSceneSymbol
-* DistanceSymbolRange
-* OrbitGeoElementCameraController
+* [DistanceCompositeSceneSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-distance-composite-scene-symbol/index.html)
+* [DistanceSymbolRange](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-distance-symbol-range/index.html)
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-orbit-geo-element-camera-controller/index.html)
 
 ## Offline data
 

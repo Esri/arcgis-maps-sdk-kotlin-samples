@@ -26,12 +26,12 @@ The sample loads a scene showing four points that use the individual surface pla
 
 ## Relevant API
 
-* GeometryEngine.createWithZ
-* Graphic
-* GraphicsOverlay
-* LayerSceneProperties
-* Surface
-* SurfacePlacement
+* [GeometryEngine.createWithZ](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/create-with-z.html)
+* [Graphic](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphic/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
+* [LayerSceneProperties](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-layer-scene-properties/index.html)
+* [Surface](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-surface/index.html)
+* [SurfacePlacement](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-surface-placement/index.html)
 
 ## About the data
 

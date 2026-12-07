@@ -23,12 +23,12 @@ When the vector tiled layer loads, zoom in to the extent you want to export. The
 
 ## Relevant API
 
-* ArcGISVectorTiledLayer
-* ExportVectorTilesJob
-* ExportVectorTilesParameters
-* ExportVectorTilesResult
-* ExportVectorTilesTask
-* VectorTileCache
+* [ArcGISVectorTiledLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-arc-g-i-s-vector-tiled-layer/index.html)
+* [ExportVectorTilesJob](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.exportvectortiles/-export-vector-tiles-job/index.html)
+* [ExportVectorTilesParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.exportvectortiles/-export-vector-tiles-parameters/index.html)
+* [ExportVectorTilesResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.exportvectortiles/-export-vector-tiles-result/index.html)
+* [ExportVectorTilesTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.exportvectortiles/-export-vector-tiles-task/index.html)
+* [VectorTileCache](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers.vectortiles/-vector-tile-cache/index.html)
 
 ## Additional information
 
