@@ -1,6 +1,10 @@
 package com.esri.arcgismaps.sample.sampleslib.download
 
 import android.content.Context
+import androidx.datastore.preferences.SharedPreferencesMigration
+import androidx.datastore.preferences.core.edit
+import androidx.datastore.preferences.core.stringPreferencesKey
+import androidx.datastore.preferences.preferencesDataStore
 import com.arcgismaps.ArcGISEnvironment
 import com.arcgismaps.httpcore.FileDownloadTask
 import com.arcgismaps.mapping.PortalItem
@@ -20,6 +24,8 @@ import kotlinx.coroutines.withContext
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.update
 import org.apache.commons.io.FileUtils
 import org.json.JSONArray
@@ -31,6 +37,16 @@ import java.util.zip.ZipFile
 import kotlin.coroutines.coroutineContext
 import kotlin.math.roundToInt
 
+private const val DOWNLOAD_STATUS_PREFERENCES_NAME = "sample_download_status"
+private const val COMPLETION_PREFIX = "completed_"
+
+private val Context.downloadStatusDataStore by preferencesDataStore(
+    name = DOWNLOAD_STATUS_PREFERENCES_NAME,
+    produceMigrations = { context ->
+        listOf(SharedPreferencesMigration(context, DOWNLOAD_STATUS_PREFERENCES_NAME))
+    }
+)
+
 internal data class DownloadProgress(
     val progress: Int?,
     val itemIndex: Int,
@@ -40,7 +56,6 @@ internal data class DownloadProgress(
 class SampleDownloadManager private constructor(context: Context) {
 
     private val appContext = context.applicationContext
-    private val preferences = appContext.getSharedPreferences(PREFERENCES_NAME, Context.MODE_PRIVATE)
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val queue = Semaphore(1)
     private val lock = Any()
@@ -48,8 +63,36 @@ class SampleDownloadManager private constructor(context: Context) {
     private var activeSampleId: String? = null
     private var downLoadTask: FileDownloadTask? = null
 
-    private val _statuses = MutableStateFlow(loadCompletedStatuses())
+    private val _statuses = MutableStateFlow<Map<String, DownloadUiState>>(emptyMap())
     val statuses: StateFlow<Map<String, DownloadUiState>> = _statuses.asStateFlow()
+
+    init {
+        scope.launch {
+            appContext.downloadStatusDataStore.data
+                .map { preferences ->
+                    preferences.asMap().mapNotNull { (key, value) ->
+                        if (!key.name.startsWith(COMPLETION_PREFIX) || value !is String) {
+                            return@mapNotNull null
+                        }
+                        val sampleId = key.name.removePrefix(COMPLETION_PREFIX)
+                        try {
+                            JSONArray(value)
+                            sampleId to DownloadUiState.Downloaded
+                        } catch (_: Exception) {
+                            null
+                        }
+                    }.toMap()
+                }
+                .collect { persistedStatuses ->
+                    _statuses.update { currentStatuses ->
+                        val transientStatuses = currentStatuses.filterValues {
+                            it != DownloadUiState.Downloaded && it != DownloadUiState.NotDownloaded
+                        }
+                        persistedStatuses + transientStatuses
+                    }
+                }
+        }
+    }
 
     fun requestDownload(sampleId: String, sampleName: String, itemIds: List<String>): Deferred<Unit> {
         require(itemIds.isNotEmpty()) { "A sample download requires at least one item ID." }
@@ -287,7 +330,7 @@ class SampleDownloadManager private constructor(context: Context) {
         }
     }
 
-    private fun saveCompletion(sampleId: String, itemIds: List<String>, destination: File) {
+    private suspend fun saveCompletion(sampleId: String, itemIds: List<String>, destination: File) {
         val root = destination.canonicalFile
         val files = JSONArray()
         destination.walkTopDown().filter(File::isFile).forEach { file ->
@@ -314,14 +357,16 @@ class SampleDownloadManager private constructor(context: Context) {
         }
         if (manifest.exists()) check(manifest.delete()) { "Unable to replace sample download manifest." }
         check(temporaryManifest.renameTo(manifest)) { "Unable to publish sample download manifest." }
-        check(preferences.edit().putString(completionKey(sampleId), JSONArray(itemIds).toString()).commit()) {
-            "Unable to save sample download status."
+        appContext.downloadStatusDataStore.edit { preferences ->
+            preferences[stringPreferencesKey(completionKey(sampleId))] = JSONArray(itemIds).toString()
         }
     }
 
-    private fun isComplete(sampleId: String, itemIds: List<String>, destination: File): Boolean {
-        val marker = preferences.getString(completionKey(sampleId), null) ?: return false
+    private suspend fun isComplete(sampleId: String, itemIds: List<String>, destination: File): Boolean {
         return try {
+            val marker = appContext.downloadStatusDataStore.data.first()[
+                stringPreferencesKey(completionKey(sampleId))
+            ] ?: return false
             val markerArray = JSONArray(marker)
             val recordedIds = List(markerArray.length()) { index -> markerArray.getString(index) }
             if (recordedIds != itemIds) return false
@@ -347,21 +392,10 @@ class SampleDownloadManager private constructor(context: Context) {
         }
     }
 
-    private fun loadCompletedStatuses(): Map<String, DownloadUiState> {
-        return preferences.all.mapNotNull { (key, value) ->
-            if (!key.startsWith(COMPLETION_PREFIX) || value !is String) return@mapNotNull null
-            val sampleId = key.removePrefix(COMPLETION_PREFIX)
-            try {
-                JSONArray(value)
-                sampleId to DownloadUiState.Downloaded
-            } catch (_: Exception) {
-                null
-            }
-        }.toMap()
-    }
-
-    private fun clearCompletion(sampleId: String) {
-        preferences.edit().remove(completionKey(sampleId)).commit()
+    private suspend fun clearCompletion(sampleId: String) {
+        appContext.downloadStatusDataStore.edit { preferences ->
+            preferences.remove(stringPreferencesKey(completionKey(sampleId)))
+        }
         manifestFile(sampleId).delete()
     }
 
@@ -375,8 +409,6 @@ class SampleDownloadManager private constructor(context: Context) {
     private fun completionKey(sampleId: String) = "$COMPLETION_PREFIX$sampleId"
 
     companion object {
-        private const val PREFERENCES_NAME = "sample_download_status"
-        private const val COMPLETION_PREFIX = "completed_"
         private const val MANIFEST_DIRECTORY = "sample_download_manifests"
 
         @Volatile

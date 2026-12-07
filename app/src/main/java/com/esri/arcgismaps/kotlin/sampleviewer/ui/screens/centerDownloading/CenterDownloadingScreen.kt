@@ -16,6 +16,7 @@
 
 package com.esri.arcgismaps.kotlin.sampleviewer.ui.screens.centerDownloading
 
+import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -29,11 +30,15 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.CheckCircle
 import androidx.compose.material.icons.outlined.CloudDownload
 import androidx.compose.material.icons.outlined.Close
 import androidx.compose.material.icons.outlined.DeleteOutline
 import androidx.compose.material.icons.outlined.Refresh
+import androidx.compose.material.icons.outlined.FilterList
 import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.DropdownMenu
+import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.FilledTonalButton
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -42,6 +47,7 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.ListItem
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
+import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.CircularProgressIndicator
@@ -51,6 +57,7 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -61,6 +68,11 @@ import androidx.compose.ui.unit.dp
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.esri.arcgismaps.kotlin.sampleviewer.ui.components.SampleViewerTopAppBar
 import com.esri.arcgismaps.sample.sampleslib.download.DownloadUiState
+
+private enum class DownloadFilter(val label: String) {
+    ALL("All samples"),
+    DOWNLOADED("Downloaded")
+}
 
 @Composable
 internal fun CenterDownloadingScreen(
@@ -73,6 +85,11 @@ internal fun CenterDownloadingScreen(
         it.status == DownloadUiState.Queued || it.status is DownloadUiState.Downloading
     }
     val progress = if (entries.isEmpty()) 0f else downloadedCount.toFloat() / entries.size
+    var selectedFilter by rememberSaveable { mutableStateOf(DownloadFilter.ALL) }
+    val visibleEntries = when (selectedFilter) {
+        DownloadFilter.ALL -> entries
+        DownloadFilter.DOWNLOADED -> entries.filter { it.status == DownloadUiState.Downloaded }
+    }
     var showDeleteConfirmation by remember { mutableStateOf(false) }
 
     if (showDeleteConfirmation) {
@@ -105,7 +122,15 @@ internal fun CenterDownloadingScreen(
         topBar = {
             SampleViewerTopAppBar(
                 title = "Downloads",
-                onBackPressed = onBackPressed
+                onBackPressed = onBackPressed,
+                actions = {
+                    DownloadFilterMenu(
+                        selectedFilter = selectedFilter,
+                        allCount = entries.size,
+                        downloadedCount = downloadedCount,
+                        onFilterSelected = { selectedFilter = it }
+                    )
+                }
             )
         }
     ) { innerPadding ->
@@ -180,7 +205,7 @@ internal fun CenterDownloadingScreen(
                     trackColor = MaterialTheme.colorScheme.outline
                 )
             }
-            if (entries.isEmpty()) {
+            if (visibleEntries.isEmpty()) {
                 Column(
                     modifier = Modifier
                         .fillMaxSize()
@@ -195,11 +220,18 @@ internal fun CenterDownloadingScreen(
                         tint = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                     Spacer(Modifier.height(16.dp))
-                    Text("No sample downloads", style = MaterialTheme.typography.titleMedium)
+                    Text(
+                        text = if (selectedFilter == DownloadFilter.DOWNLOADED) {
+                            "No downloaded samples"
+                        } else {
+                            "No samples require downloads"
+                        },
+                        style = MaterialTheme.typography.titleMedium
+                    )
                 }
             } else {
                 LazyColumn(modifier = Modifier.fillMaxSize()) {
-                    items(entries, key = { it.sample.mainActivity }) { entry ->
+                    items(visibleEntries, key = { it.sample.mainActivity }) { entry ->
                         DownloadEntryRow(
                             entry = entry,
                             onDownload = { viewModel.download(entry.sample) },
@@ -209,6 +241,51 @@ internal fun CenterDownloadingScreen(
                     }
                 }
             }
+        }
+    }
+}
+
+@Composable
+private fun DownloadFilterMenu(
+    selectedFilter: DownloadFilter,
+    allCount: Int,
+    downloadedCount: Int,
+    onFilterSelected: (DownloadFilter) -> Unit
+) {
+    var expanded by remember { mutableStateOf(false) }
+    Box {
+        IconButton(
+            onClick = { expanded = true },
+            modifier = Modifier.semantics {
+                contentDescription = "Filter samples. Current filter: ${selectedFilter.label}"
+            }
+        ) {
+            Icon(Icons.Outlined.FilterList, contentDescription = null)
+        }
+        DropdownMenu(
+            expanded = expanded,
+            onDismissRequest = { expanded = false }
+        ) {
+            DropdownMenuItem(
+                text = { Text("All samples ($allCount)") },
+                leadingIcon = {
+                    RadioButton(selected = selectedFilter == DownloadFilter.ALL, onClick = null)
+                },
+                onClick = {
+                    onFilterSelected(DownloadFilter.ALL)
+                    expanded = false
+                }
+            )
+            DropdownMenuItem(
+                text = { Text("Downloaded ($downloadedCount)") },
+                leadingIcon = {
+                    RadioButton(selected = selectedFilter == DownloadFilter.DOWNLOADED, onClick = null)
+                },
+                onClick = {
+                    onFilterSelected(DownloadFilter.DOWNLOADED)
+                    expanded = false
+                }
+            )
         }
     }
 }
@@ -244,7 +321,11 @@ private fun DownloadEntryRow(
                     description = "Cancel download for ${entry.sample.name}",
                     onClick = onCancel
                 )
-                DownloadUiState.Downloaded,
+                is DownloadUiState.Downloaded -> Icon(
+                    imageVector = Icons.Outlined.CheckCircle,
+                    contentDescription = null,
+                    tint = MaterialTheme.colorScheme.primary
+                )
                 DownloadUiState.WaitingForConfiguration -> Unit
             }
         }
