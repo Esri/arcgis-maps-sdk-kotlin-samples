@@ -23,9 +23,9 @@ Open the sample and use the picker to select a rendering rule.
 
 ## Relevant API
 
-* ImageServiceRaster
-* RasterLayer
-* RenderingRule
+* [ImageServiceRaster](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-image-service-raster/index.html)
+* [RasterLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-raster-layer/index.html)
+* [RenderingRule](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-rendering-rule/index.html)
 
 ## About the data
 

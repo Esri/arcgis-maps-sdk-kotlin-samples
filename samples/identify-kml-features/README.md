@@ -27,10 +27,10 @@ Note: There are several types of KML features. This sample only identifies featu
 
 ## Relevant API
 
-* IdentifyLayerResult
-* KMLLayer
-* KMLPlacemark
-* MapViewProxy
+* [IdentifyLayerResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-identify-layer-result/index.html)
+* [KmlLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-kml-layer/index.html)
+* [KmlPlacemark](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-placemark/index.html)
+* [MapViewProxy](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.geoviewcompose/-map-view-proxy/index.html)
 
 ## About the data
 

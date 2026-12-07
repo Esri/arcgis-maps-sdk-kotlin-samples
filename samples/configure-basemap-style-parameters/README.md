@@ -27,11 +27,11 @@ Pan and zoom to navigate the map and see how different labels are displayed in t
 
 ## Relevant API
 
-* Basemap
-* BasemapStyleLanguageStrategy
-* BasemapStyleParameters
-* Map
-* MapView
+* [Basemap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap/index.html)
+* [BasemapStyleLanguageStrategy](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap-style-language-strategy/index.html)
+* [BasemapStyleParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap-style-parameters/index.html)
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
 
 ## About the data
 

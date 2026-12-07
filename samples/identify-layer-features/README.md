@@ -20,9 +20,9 @@ Tap to identify features. A bottom text banner will show all layers with feature
 
 ## Relevant API
 
-* IdentifyLayerResult
-* IdentifyLayerResult.sublayerResults
-* LayerContent
+* [IdentifyLayerResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-identify-layer-result/index.html)
+* [IdentifyLayerResult.sublayerResults](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-identify-layer-result/sublayer-results.html)
+* [LayerContent](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-layer-content/index.html)
 
 ## Additional information
 

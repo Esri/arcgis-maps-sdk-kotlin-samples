@@ -19,9 +19,9 @@ Tap the "Cut" button to cut the polygon with the polyline and see the resulting 
 
 ## Relevant API
 
-* GeometryEngine
-* Polygon
-* Polyline
+* [GeometryEngine](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/index.html)
+* [Polygon](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-polygon/index.html)
+* [Polyline](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-polyline/index.html)
 
 ## Additional information
 

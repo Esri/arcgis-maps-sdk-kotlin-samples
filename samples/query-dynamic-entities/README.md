@@ -26,14 +26,14 @@ Tap the "Query Flights" button and select a query to perform from the menu. Once
 
 ## Relevant API
 
-* DynamicEntity
-* DynamicEntityChangedInfo
-* DynamicEntityDataSource
-* DynamicEntityLayer
-* DynamicEntityObservation
-* DynamicEntityObservationInfo
-* DynamicEntityQueryParameters
-* DynamicEntityQueryResult
+* [DynamicEntity](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity/index.html)
+* [DynamicEntityChangedInfo](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity-changed-info/index.html)
+* [DynamicEntityDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity-data-source/index.html)
+* [DynamicEntityLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-dynamic-entity-layer/index.html)
+* [DynamicEntityObservation](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity-observation/index.html)
+* [DynamicEntityObservationInfo](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity-observation-info/index.html)
+* [DynamicEntityQueryParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity-query-parameters/index.html)
+* [DynamicEntityQueryResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity-query-result/index.html)
 
 ## Offline data
 

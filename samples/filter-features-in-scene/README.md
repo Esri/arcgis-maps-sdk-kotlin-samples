@@ -21,9 +21,9 @@ The sample initializes showing overlapping datasets of 3D buildings from the Ope
 
 ## Relevant API
 
-* ArcGISSceneLayer
-* SceneLayerPolygonFilter
-* SceneLayerPolygonFilterSpatialRelationship
+* [ArcGISSceneLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-arc-g-i-s-scene-layer/index.html)
+* [SceneLayerPolygonFilter](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-scene-layer-polygon-filter/index.html)
+* [SceneLayerPolygonFilterSpatialRelationship](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-scene-layer-polygon-filter-spatial-relationship/index.html)
 
 ## About the data
 

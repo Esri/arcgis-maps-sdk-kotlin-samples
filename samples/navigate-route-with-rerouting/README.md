@@ -25,19 +25,19 @@ Tap "Navigate" to simulate traveling and to receive directions from a preset sta
 
 ## Relevant API
 
-* DestinationStatus
-* DirectionManeuver
-* Location
-* LocationDataSource
-* ReroutingStrategy
-* Route
-* RouteParameters
-* RouteTask
-* RouteTracker
-* RouteTrackerLocationDataSource
-* SimulatedLocationDataSource
-* Stop
-* VoiceGuidance
+* [DestinationStatus](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.navigation/-destination-status/index.html)
+* [DirectionManeuver](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-direction-maneuver/index.html)
+* [Location](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location/index.html)
+* [LocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location-data-source/index.html)
+* [ReroutingStrategy](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.navigation/-rerouting-strategy/index.html)
+* [Route](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route/index.html)
+* [RouteParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/index.html)
+* [RouteTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-task/index.html)
+* [RouteTracker](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.navigation/-route-tracker/index.html)
+* [RouteTrackerLocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-route-tracker-location-data-source/index.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-simulated-location-data-source/index.html)
+* [Stop](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-stop/index.html)
+* [VoiceGuidance](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.navigation/-voice-guidance/index.html)
 
 ## Offline data
 

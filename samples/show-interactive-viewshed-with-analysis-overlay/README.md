@@ -27,15 +27,15 @@ The sample loads with a viewshed analysis initialized from an elevation raster c
 
 ## Relevant API
 
-* AnalysisOverlay
-* Colormap
-* ColormapRenderer
-* ContinuousField
-* ContinuousFieldFunction
-* ContinuousFieldSupplier
-* FieldAnalysis
-* ViewshedFunction
-* ViewshedParameters
+* [AnalysisOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-analysis-overlay/index.html)
+* [Colormap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-colormap/index.html)
+* [ColormapRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-colormap-renderer/index.html)
+* [ContinuousField](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis/-continuous-field/index.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis/-continuous-field-function/index.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis/-continuous-field-supplier/index.html)
+* [FieldAnalysis](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.interactive/-field-analysis/index.html)
+* [ViewshedFunction](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.visibility/-viewshed-function/index.html)
+* [ViewshedParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.visibility/-viewshed-parameters/index.html)
 
 ## Offline data
 

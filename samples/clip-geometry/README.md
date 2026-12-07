@@ -19,11 +19,11 @@ Tap the "Clip" button to clip the blue graphic with the red dashed envelopes.
 
 ## Relevant API
 
-* Envelope
-* Geometry
-* GeometryEngine.clip
-* Graphic
-* GraphicsOverlay
+* [Envelope](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-envelope/index.html)
+* [Geometry](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry/index.html)
+* [GeometryEngine.clipOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/clip-or-null.html)
+* [Graphic](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphic/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
 
 ## Additional information
 

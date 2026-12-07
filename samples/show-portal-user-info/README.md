@@ -28,10 +28,10 @@ Enter your ArcGIS Online credentials for the specified URL.
 
 ## Relevant API
 
-* OAuthUserConfiguration
-* Portal
-* PortalInfo
-* PortalUser
+* [OAuthUserConfiguration](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.httpcore.authentication/-o-auth-user-configuration/index.html)
+* [Portal](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.portal/-portal/index.html)
+* [PortalInfo](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.portal/-portal-info/index.html)
+* [PortalUser](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.portal/-portal-user/index.html)
 
 ## About the data
 

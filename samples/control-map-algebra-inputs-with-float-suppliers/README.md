@@ -26,15 +26,15 @@ When the sample opens, the map shows the result of a slope analysis which displa
 
 ## Relevant API
 
-* AnalysisOverlay
-* BooleanFieldFunction
-* ColorRamp
-* ContinuousField
-* ContinuousFieldFunction
-* ContinuousFieldSupplier
-* FieldAnalysis
-* FloatSupplier
-* StretchRenderer
+* [AnalysisOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-analysis-overlay/index.html)
+* [BooleanFieldFunction](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis/-boolean-field-function/index.html)
+* [ColorRamp](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-color-ramp/index.html)
+* [ContinuousField](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis/-continuous-field/index.html)
+* [ContinuousFieldFunction](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis/-continuous-field-function/index.html)
+* [ContinuousFieldSupplier](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis/-continuous-field-supplier/index.html)
+* [FieldAnalysis](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.interactive/-field-analysis/index.html)
+* [FloatSupplier](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis/-float-supplier/index.html)
+* [StretchRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-stretch-renderer/index.html)
 
 ## Offline data
 

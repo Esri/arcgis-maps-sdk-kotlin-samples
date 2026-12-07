@@ -33,28 +33,28 @@ Example barrier conditions for the default dataset:
 
 ## Relevant API
 
-* CodedValueDomain
-* UtilityAssetType
-* UtilityAttributeComparisonOperator
-* UtilityCategory
-* UtilityCategoryComparison
-* UtilityCategoryComparisonOperator
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkAttribute
-* UtilityNetworkAttributeComparison
-* UtilityNetworkDefinition
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceAndCondition
-* UtilityTraceConfiguration
-* UtilityTraceOrCondition
-* UtilityTraceParameters
-* UtilityTraceResult
-* UtilityTraceType
-* UtilityTraversability
+* [CodedValueDomain](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-coded-value-domain/index.html)
+* [UtilityAssetType](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-asset-type/index.html)
+* [UtilityAttributeComparisonOperator](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-attribute-comparison-operator/index.html)
+* [UtilityCategory](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-category/index.html)
+* [UtilityCategoryComparison](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-category-comparison/index.html)
+* [UtilityCategoryComparisonOperator](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-category-comparison-operator/index.html)
+* [UtilityDomainNetwork](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-domain-network/index.html)
+* [UtilityElement](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-element/index.html)
+* [UtilityElementTraceResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-element-trace-result/index.html)
+* [UtilityNetwork](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network/index.html)
+* [UtilityNetworkAttribute](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network-attribute/index.html)
+* [UtilityNetworkAttributeComparison](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network-attribute-comparison/index.html)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network-definition/index.html)
+* [UtilityTerminal](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-terminal/index.html)
+* [UtilityTier](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-tier/index.html)
+* [UtilityTraceAndCondition](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-and-condition/index.html)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-configuration/index.html)
+* [UtilityTraceOrCondition](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-or-condition/index.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-parameters/index.html)
+* [UtilityTraceResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-result/index.html)
+* [UtilityTraceType](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-type/index.html)
+* [UtilityTraversability](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-traversability/index.html)
 
 ## About the data
 

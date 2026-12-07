@@ -31,9 +31,9 @@ Note: The service limits requests to 2000 features.
 
 ## Relevant API
 
-* FeatureLayer
-* ServiceFeatureTable
-* ServiceFeatureTable.FeatureRequestMode
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/index.html)
+* [ServiceFeatureTable.featureRequestMode](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/feature-request-mode.html)
 
 ## About the data
 

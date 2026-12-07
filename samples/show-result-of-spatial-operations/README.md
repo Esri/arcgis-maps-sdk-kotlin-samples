@@ -28,14 +28,14 @@ Select a spatial operation from the overflow menu. When an operation is selected
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine
-* GeometryEngine.difference
-* GeometryEngine.intersection
-* GeometryEngine.symmetricDifference
-* GeometryEngine.union
-* Graphic
-* GraphicsOverlay
+* [Geometry](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry/index.html)
+* [GeometryEngine](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/index.html)
+* [GeometryEngine.differenceOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/difference-or-null.html)
+* [GeometryEngine.intersectionOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/intersection-or-null.html)
+* [GeometryEngine.symmetricDifferenceOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/symmetric-difference-or-null.html)
+* [GeometryEngine.union](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/union.html)
+* [Graphic](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphic/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
 
 ## Tags
 

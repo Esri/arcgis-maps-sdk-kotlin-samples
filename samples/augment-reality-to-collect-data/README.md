@@ -27,10 +27,10 @@ When you tap, a yellow diamond will appear at the tapped location. You can move 
 
 ## Relevant API
 
-* GraphicsOverlay
-* SceneView
-* Surface
-* WorldScaleSceneView
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
+* [SceneView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-view/index.html)
+* [Surface](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-surface/index.html)
+* [WorldScaleSceneView](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.ar/-world-scale-scene-view.html)
 
 ## About the data
 

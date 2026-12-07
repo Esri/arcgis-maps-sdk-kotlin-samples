@@ -25,9 +25,9 @@ Pan and zoom around the United States. Labels for congressional districts will b
 
 ## Relevant API
 
-* FeatureLayer
-* LabelDefinition
-* TextSymbol
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [LabelDefinition](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.labeling/-label-definition/index.html)
+* [TextSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-text-symbol/index.html)
 
 ## About the data
 

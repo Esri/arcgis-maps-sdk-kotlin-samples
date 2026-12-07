@@ -28,15 +28,15 @@ Tap 'Navigate Route' to simulate traveling and to receive directions from a pres
 
 ## Relevant API
 
-* DestinationStatus
-* Location
-* LocationDataSource
-* Route
-* RouteParameters
-* RouteTask
-* RouteTracker
-* Stop
-* VoiceGuidance
+* [DestinationStatus](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.navigation/-destination-status/index.html)
+* [Location](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location/index.html)
+* [LocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location-data-source/index.html)
+* [Route](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route/index.html)
+* [RouteParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/index.html)
+* [RouteTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-task/index.html)
+* [RouteTracker](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.navigation/-route-tracker/index.html)
+* [Stop](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-stop/index.html)
+* [VoiceGuidance](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.navigation/-voice-guidance/index.html)
 
 ## About the data
 

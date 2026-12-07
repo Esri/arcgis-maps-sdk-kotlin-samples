@@ -21,11 +21,11 @@ Pan and zoom the map to view the custom renderer applied to the feature layer cr
 
 ## Relevant API
 
-* FeatureLayer
-* ShapefileFeatureTable
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleRenderer
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [ShapefileFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-shapefile-feature-table/index.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-fill-symbol/index.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-line-symbol/index.html)
+* [SimpleRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-renderer/index.html)
 
 ## Offline data
 

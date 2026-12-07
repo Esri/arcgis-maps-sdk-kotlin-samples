@@ -45,14 +45,14 @@ After you have set up the overrides to your liking, tap the "Generate offline ma
 
 ## Relevant API
 
-* ExportTileCacheParameters
-* GenerateGeodatabaseParameters
-* GenerateLayerOption
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameterOverrides
-* GenerateOfflineMapParameters
-* OfflineMapParametersKey
-* OfflineMapTask
+* [ExportTileCacheParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.tilecache/-export-tile-cache-parameters/index.html)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geodatabase/-generate-geodatabase-parameters/index.html)
+* [GenerateLayerOption](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geodatabase/-generate-layer-option/index.html)
+* [GenerateOfflineMapJob](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-generate-offline-map-job/index.html)
+* [GenerateOfflineMapParameterOverrides](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-generate-offline-map-parameter-overrides/index.html)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-generate-offline-map-parameters/index.html)
+* [OfflineMapParametersKey](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-offline-map-parameters-key/index.html)
+* [OfflineMapTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-offline-map-task/index.html)
 
 ## Additional information
 

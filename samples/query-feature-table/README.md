@@ -21,10 +21,10 @@ Input the name of a U.S. state into the text field. When you click the search ic
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureQueryResult
-* QueryParameters
-* ServiceFeatureTable
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [FeatureQueryResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature-query-result/index.html)
+* [QueryParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-query-parameters/index.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/index.html)
 
 ## About the data
 

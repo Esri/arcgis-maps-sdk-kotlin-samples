@@ -24,13 +24,13 @@ Tap a feature on the map to open a bottom sheet displaying the number of attachm
 
 ## Relevant API
 
-* ArcGISFeature.deleteAttachment
-* ArcGISFeature.fetchAttachments
-* Attachment.fetchData
-* FeatureLayer
-* ServiceFeatureTable
-* ServiceFeatureTable.applyEdits
-* ServiceFeatureTable.updateFeature
+* [ArcGISFeature.deleteAttachment](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-arc-g-i-s-feature/delete-attachment.html)
+* [ArcGISFeature.fetchAttachments](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-arc-g-i-s-feature/fetch-attachments.html)
+* [Attachment.fetchData](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-attachment/fetch-data.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/index.html)
+* [ServiceFeatureTable.applyEdits](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/apply-edits.html)
+* [FeatureTable.updateFeature](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature-table/update-feature.html)
 
 ## Additional information
 

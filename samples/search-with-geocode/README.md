@@ -24,11 +24,11 @@ Enter an address and optionally choose from the list of suggestions to show its 
 
 ## Relevant API
 
-* GeocodeParameters
-* GeocodeResult
-* LocatorTask
+* [GeocodeParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geocode/-geocode-parameters/index.html)
+* [GeocodeResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geocode/-geocode-result/index.html)
+* [LocatorTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geocode/-locator-task/index.html)
 * SearchSuggestion
-* SuggestResult
+* [SuggestResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geocode/-suggest-result/index.html)
 
 ## Additional information
 

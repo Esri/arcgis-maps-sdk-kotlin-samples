@@ -20,8 +20,8 @@ When the sample starts, a raster will be loaded from a file and displayed in the
 
 ## Relevant API
 
-* Raster
-* RasterLayer
+* [Raster](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-raster/index.html)
+* [RasterLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-raster-layer/index.html)
 
 ## Offline data
 

@@ -25,11 +25,11 @@ Tap the "Apply Layer" button to apply the raster function and display the result
 
 ## Relevant API
 
-* ImageServiceRaster
-* Raster
-* RasterFunction
-* RasterFunctionArguments
-* RasterLayer
+* [ImageServiceRaster](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-image-service-raster/index.html)
+* [Raster](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-raster/index.html)
+* [RasterFunction](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-raster-function/index.html)
+* [RasterFunctionArguments](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-raster-function-arguments/index.html)
+* [RasterLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-raster-layer/index.html)
 
 ## About the data
 
