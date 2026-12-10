@@ -18,8 +18,10 @@ package com.esri.arcgismaps.kotlin.sampleviewer
 
 import android.app.Application
 import com.esri.arcgismaps.kotlin.sampleviewer.model.DefaultSampleInfoRepository
+import com.esri.arcgismaps.sample.sampleslib.download.SampleDownloadManager
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.launch
 
 class SampleViewerApplication : Application() {
@@ -29,6 +31,16 @@ class SampleViewerApplication : Application() {
         CoroutineScope(Dispatchers.IO).launch {
             // Load the repository once at app launch
             DefaultSampleInfoRepository.load(applicationContext)
+            val downloadManager = SampleDownloadManager.getInstance(applicationContext)
+            DefaultSampleInfoRepository.getAllSamples().first()
+                .filter { it.metadata.offlineDataIDs.isNotEmpty() }
+                .forEach { sample ->
+                    downloadManager.refreshStatus(
+                        sample.mainActivity,
+                        sample.name,
+                        sample.metadata.offlineDataIDs
+                    )
+                }
         }
     }
 }

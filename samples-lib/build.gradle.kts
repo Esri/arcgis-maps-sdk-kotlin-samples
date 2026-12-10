@@ -22,7 +22,6 @@ dependencies {
     // lib dependencies for samples using Jetpack Compose
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)
-    implementation(libs.androidx.datastore.preferences)
     // Jetpack Compose Bill of Materials
     implementation(platform(libs.androidx.compose.bom))
     // Jetpack Compose dependencies

@@ -80,11 +80,13 @@ internal fun CenterDownloadingScreen(
     viewModel: CenterDownloadingViewModel = viewModel()
 ) {
     val entries by viewModel.entries.collectAsState()
+    val queueStatuses by viewModel.queueStatuses.collectAsState()
     val downloadedCount = entries.count { it.status == DownloadUiState.Downloaded }
-    val hasActiveDownloads = entries.any {
-        it.status == DownloadUiState.Queued || it.status is DownloadUiState.Downloading
+    val hasActiveDownloads = queueStatuses.values.any {
+        it == DownloadUiState.Queued || it is DownloadUiState.Downloading
     }
-    val progress = if (entries.isEmpty()) 0f else downloadedCount.toFloat() / entries.size
+    val completedDownloads = queueStatuses.values.count { it == DownloadUiState.Downloaded }
+    val progress = if (queueStatuses.isEmpty()) 0f else completedDownloads.toFloat() / queueStatuses.size
     var selectedFilter by rememberSaveable { mutableStateOf(DownloadFilter.ALL) }
     val visibleEntries = when (selectedFilter) {
         DownloadFilter.ALL -> entries
@@ -160,7 +162,11 @@ internal fun CenterDownloadingScreen(
                             style = MaterialTheme.typography.titleMedium
                         )
                         Text(
-                            text = "$downloadedCount of ${entries.size} samples downloaded",
+                            text = if (hasActiveDownloads) {
+                                "$completedDownloads of ${queueStatuses.size} downloads completed"
+                            } else {
+                                "$downloadedCount of ${entries.size} samples downloaded"
+                            },
                             style = MaterialTheme.typography.bodyMedium
                         )
                     }
@@ -199,11 +205,15 @@ internal fun CenterDownloadingScreen(
                         Text("Delete downloaded data")
                     }
                 }
-                LinearProgressIndicator(
-                    progress = { progress },
-                    modifier = Modifier.fillMaxWidth(),
-                    trackColor = MaterialTheme.colorScheme.outline
-                )
+                if (hasActiveDownloads) {
+                    LinearProgressIndicator(
+                        progress = { progress },
+                        modifier = Modifier.semantics {
+                            contentDescription = "$completedDownloads of ${queueStatuses.size} downloads completed"
+                        }.fillMaxWidth(),
+                        trackColor = MaterialTheme.colorScheme.outline
+                    )
+                }
             }
             if (visibleEntries.isEmpty()) {
                 Column(
