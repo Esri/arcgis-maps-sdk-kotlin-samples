@@ -15,19 +15,19 @@
         "point",
         "toolkit",
         "viewpoint",
+        "ArcGISMap",
         "Basemap",
         "BasemapStyleLanguageStrategy",
         "BasemapStyleParameters",
-        "Map",
         "MapView"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
+        "ArcGISMap",
         "Basemap",
         "BasemapStyleLanguageStrategy",
         "BasemapStyleParameters",
-        "Map",
         "MapView"
     ],
     "snippets": [

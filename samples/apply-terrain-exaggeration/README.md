@@ -21,10 +21,10 @@ Open the sample to display a SceneView centered on a location with elevation dat
 
 ## Relevant API
 
-* [ArcGISScene.baseSurface](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/base-surface.html)
-* [Surface.elevationExaggeration](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-surface/elevation-exaggeration.html)
 * [ArcGISScene](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/index.html)
+* [ArcGISScene.baseSurface](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/base-surface.html)
 * [Surface](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-surface/index.html)
+* [Surface.elevationExaggeration](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-surface/elevation-exaggeration.html)
 
 ## Tags
 

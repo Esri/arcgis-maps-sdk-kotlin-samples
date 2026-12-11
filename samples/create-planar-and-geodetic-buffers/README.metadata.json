@@ -13,8 +13,8 @@
     "geodesic",
     "geometry",
     "planar",
-    "GeometryEngine.buffer",
-    "GeometryEngine.bufferGeodetic",
+    "GeometryEngine.bufferGeodeticOrNull",
+    "GeometryEngine.bufferOrNull",
     "GraphicsOverlay"
   ],
   "language": "kotlin",
@@ -22,8 +22,8 @@
     "/android/latest/sample-code/buffer.htm"
   ],
   "relevant_apis": [
-    "GeometryEngine.buffer",
-    "GeometryEngine.bufferGeodetic",
+    "GeometryEngine.bufferGeodeticOrNull",
+    "GeometryEngine.bufferOrNull",
     "GraphicsOverlay"
   ],
   "snippets": [

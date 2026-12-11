@@ -12,17 +12,17 @@
         "features",
         "rendering",
         "static",
+        "ArcGISMap",
         "FeatureLayer",
         "FeatureRenderingMode",
-        "Map",
         "MapView"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
+        "ArcGISMap",
         "FeatureLayer",
         "FeatureRenderingMode",
-        "Map",
         "MapView"
     ],
     "snippets": [

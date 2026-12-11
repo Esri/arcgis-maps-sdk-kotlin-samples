@@ -25,7 +25,7 @@
         "FeatureReduction",
         "GeoElement",
         "IdentifyLayerResult",
-        "PopupViewer"
+        "Popup"
     ],
     "language": "kotlin",
     "redirect_from": "",
@@ -36,7 +36,7 @@
         "FeatureReduction",
         "GeoElement",
         "IdentifyLayerResult",
-        "PopupViewer"
+        "Popup"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/configureclusters/components/MapViewModel.kt",

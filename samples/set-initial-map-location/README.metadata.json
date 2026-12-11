@@ -21,15 +21,15 @@
         "longitude",
         "scale",
         "zoom level",
-        "BasemapType",
-        "Map",
+        "ArcGISMap",
+        "BasemapStyle",
         "MapView"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
-        "BasemapType",
-        "Map",
+        "ArcGISMap",
+        "BasemapStyle",
         "MapView"
     ],
     "snippets": [

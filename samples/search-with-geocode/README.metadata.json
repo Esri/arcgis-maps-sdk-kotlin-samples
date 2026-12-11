@@ -20,7 +20,6 @@
         "GeocodeParameters",
         "GeocodeResult",
         "LocatorTask",
-        "SearchSuggestion",
         "SuggestResult"
     ],
     "language": "kotlin",
@@ -29,7 +28,6 @@
         "GeocodeParameters",
         "GeocodeResult",
         "LocatorTask",
-        "SearchSuggestion",
         "SuggestResult"
     ],
     "snippets": [

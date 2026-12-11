@@ -19,9 +19,9 @@
         "tour",
         "KmlTour",
         "KmlTourController",
-        "KmlTourController.pause()",
-        "KmlTourController.play()",
-        "KmlTourController.reset()"
+        "KmlTourController.pause",
+        "KmlTourController.play",
+        "KmlTourController.reset"
     ],
     "language": "kotlin",
     "redirect_from": "",
@@ -29,9 +29,9 @@
     "relevant_apis": [
         "KmlTour",
         "KmlTourController",
-        "KmlTourController.pause()",
-        "KmlTourController.play()",
-        "KmlTourController.reset()"
+        "KmlTourController.pause",
+        "KmlTourController.play",
+        "KmlTourController.reset"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/playkmltour/components/PlayKmlTourViewModel.kt",

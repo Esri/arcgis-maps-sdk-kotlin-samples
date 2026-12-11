@@ -24,7 +24,7 @@ Pan and zoom the map to see features within the current map extent. The WFS laye
 ## Relevant API
 
 * [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
-* [GeoView.navigationChanged](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-geo-view/navigation-changed.html)
+* [MapView.onNavigationChanged](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.geoviewcompose/-map-view.html)
 * [MapView.onVisibleAreaChanged](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.geoviewcompose/-map-view.html)
 * [WfsFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-wfs-feature-table/index.html)
 * [WfsFeatureTable.populateFromService](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-wfs-feature-table/populate-from-service.html)

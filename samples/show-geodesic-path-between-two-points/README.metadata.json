@@ -11,13 +11,13 @@
         "distance",
         "geodesic",
         "geodetic",
-        "GeometryEngine.densifyGeodetic",
+        "GeometryEngine.densifyGeodeticOrNull",
         "GeometryEngine.distanceGeodeticOrNull"
     ],
     "language": "kotlin",
     "redirect_from": "/android/latest/sample-code/geodesic-operations.htm",
     "relevant_apis": [
-        "GeometryEngine.densifyGeodetic",
+        "GeometryEngine.densifyGeodeticOrNull",
         "GeometryEngine.distanceGeodeticOrNull"
     ],
     "snippets": [
