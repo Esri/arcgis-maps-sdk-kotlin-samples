@@ -10,14 +10,14 @@
         "map",
         "reference scale",
         "scene",
-        "FeatureLayer",
-        "Map"
+        "ArcGISMap",
+        "FeatureLayer"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
-        "FeatureLayer",
-        "Map"
+        "ArcGISMap",
+        "FeatureLayer"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/setreferencescale/components/SetReferenceScaleViewModel.kt",

@@ -16,14 +16,14 @@
         "toolkit",
         "ArcGISMap",
         "ArcGISMapImageLayer",
-        "LayerList"
+        "GeoModel.operationalLayers"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
         "ArcGISMap",
         "ArcGISMapImageLayer",
-        "LayerList"
+        "GeoModel.operationalLayers"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/manageoperationallayers/components/MapViewModel.kt",

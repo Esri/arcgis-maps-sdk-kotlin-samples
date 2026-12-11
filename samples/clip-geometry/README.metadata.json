@@ -12,7 +12,7 @@
         "geometry",
         "Envelope",
         "Geometry",
-        "GeometryEngine.clip",
+        "GeometryEngine.clipOrNull",
         "Graphic",
         "GraphicsOverlay"
     ],
@@ -21,7 +21,7 @@
     "relevant_apis": [
         "Envelope",
         "Geometry",
-        "GeometryEngine.clip",
+        "GeometryEngine.clipOrNull",
         "Graphic",
         "GraphicsOverlay"
     ],
