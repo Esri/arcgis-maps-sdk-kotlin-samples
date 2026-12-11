@@ -62,6 +62,15 @@ def parse_head(head_string: str) -> (str, str):
     return title, description
 
 
+def parse_api_name(api: str) -> str:
+    """Return the visible API name, not the Markdown destination."""
+    api = api.lstrip('*- ').rstrip()
+    link = re.fullmatch(r'\[([^\]]+)\]\((?:[^()]|\([^()]*\))*\)', api)
+    if not link:
+        raise ValueError(f'README Relevant API malformed Markdown link: "{api}".')
+    return link.group(1)
+
+
 def parse_apis(apis_string: str) -> typing.List[str]:
     """
     Parse the `Relevant API` section and get a list of APIs.
@@ -72,7 +81,7 @@ def parse_apis(apis_string: str) -> typing.List[str]:
     apis = list(filter(bool, apis_string.splitlines()))
     if not apis:
         raise Exception('README Relevant API parse failure!')
-    return sorted([api.lstrip('*- ').rstrip() for api in apis])
+    return sorted(parse_api_name(api) for api in apis)
 
 
 def parse_tags(tags_string: str) -> typing.List[str]:
