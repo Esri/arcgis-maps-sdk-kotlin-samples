@@ -11,14 +11,14 @@
         "loadable pattern",
         "map",
         "ArcGISMap",
-        "LoadStatus StateFlow",
+        "LoadStatus",
         "MapView"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
         "ArcGISMap",
-        "LoadStatus StateFlow",
+        "LoadStatus",
         "MapView"
     ],
     "snippets": [

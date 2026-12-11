@@ -17,9 +17,9 @@
         "union",
         "Geometry",
         "GeometryEngine",
-        "GeometryEngine.difference",
-        "GeometryEngine.intersection",
-        "GeometryEngine.symmetricDifference",
+        "GeometryEngine.differenceOrNull",
+        "GeometryEngine.intersectionOrNull",
+        "GeometryEngine.symmetricDifferenceOrNull",
         "GeometryEngine.union",
         "Graphic",
         "GraphicsOverlay"
@@ -31,9 +31,9 @@
     "relevant_apis": [
         "Geometry",
         "GeometryEngine",
-        "GeometryEngine.difference",
-        "GeometryEngine.intersection",
-        "GeometryEngine.symmetricDifference",
+        "GeometryEngine.differenceOrNull",
+        "GeometryEngine.intersectionOrNull",
+        "GeometryEngine.symmetricDifferenceOrNull",
         "GeometryEngine.union",
         "Graphic",
         "GraphicsOverlay"

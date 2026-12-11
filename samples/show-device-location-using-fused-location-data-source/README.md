@@ -23,10 +23,10 @@ Start the sample and allow the app to access your device's location. The sample 
 ## Relevant API
 
 * [CustomLocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-custom-location-data-source/index.html)
+* [CustomLocationDataSource.LocationProvider](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-custom-location-data-source/-location-provider/index.html)
 * [Location](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location/index.html)
 * [LocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location-data-source/index.html)
 * [LocationDisplay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-location-display/index.html)
-* [CustomLocationDataSource.LocationProvider](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-custom-location-data-source/-location-provider/index.html)
 
 ## Additional information
 

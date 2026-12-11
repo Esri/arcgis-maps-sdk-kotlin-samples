@@ -13,19 +13,19 @@
         "status",
         "view",
         "visibility",
+        "ArcGISMap",
         "GeoViewLayerViewStateChanged",
         "Layer",
         "LayerViewState",
-        "Map",
         "MapView"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
+        "ArcGISMap",
         "GeoViewLayerViewStateChanged",
         "Layer",
         "LayerViewState",
-        "Map",
         "MapView"
     ],
     "snippets": [

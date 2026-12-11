@@ -28,8 +28,8 @@ Use the controls to connect to or disconnect from the stream service, modify dis
 * [ArcGISStreamService](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-arc-g-i-s-stream-service/index.html)
 * [ArcGISStreamServiceFilter](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-arc-g-i-s-stream-service-filter/index.html)
 * [DynamicEntity](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity/index.html)
-* [DynamicEntityLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-dynamic-entity-layer/index.html)
 * [DynamicEntityDataSourcePurgeOptions](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity-data-source-purge-options/index.html)
+* [DynamicEntityLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-dynamic-entity-layer/index.html)
 * [TrackDisplayProperties](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-track-display-properties/index.html)
 
 ## About the data

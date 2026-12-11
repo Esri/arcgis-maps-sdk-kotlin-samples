@@ -9,16 +9,16 @@
     "keywords": [
         "elevation",
         "surface",
+        "ArcGISScene.baseSurface",
         "ArcGISTiledElevationSource",
-        "BaseSurface",
         "ElevationSource",
         "SceneView"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
+        "ArcGISScene.baseSurface",
         "ArcGISTiledElevationSource",
-        "BaseSurface",
         "ElevationSource",
         "SceneView"
     ],

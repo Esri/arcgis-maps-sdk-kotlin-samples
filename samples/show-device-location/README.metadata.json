@@ -17,7 +17,7 @@
         "toolkit",
         "ArcGISMap",
         "LocationDisplay",
-        "LocationDisplay.AutoPanMode",
+        "LocationDisplay.setAutoPanMode",
         "MapView"
     ],
     "language": "kotlin",
@@ -25,7 +25,7 @@
     "relevant_apis": [
         "ArcGISMap",
         "LocationDisplay",
-        "LocationDisplay.AutoPanMode",
+        "LocationDisplay.setAutoPanMode",
         "MapView"
     ],
     "snippets": [
