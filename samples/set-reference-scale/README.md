@@ -32,8 +32,8 @@ whether that layer should honor the reference scale. Tap or click Done to dismis
 
 ## Relevant API
 
-* FeatureLayer
-* Map
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
 
 ## Additional information
 

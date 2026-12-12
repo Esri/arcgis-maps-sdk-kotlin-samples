@@ -25,11 +25,11 @@ The sample displays a map with a set of symbols that represent the categories of
 
 ## Relevant API
 
-* FeatureLayer
-* Symbol
-* SymbolStyle
-* UniqueValue
-* UniqueValueRenderer
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [Symbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-symbol/index.html)
+* [SymbolStyle](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-symbol-style/index.html)
+* [UniqueValue](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-unique-value/index.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-unique-value-renderer/index.html)
 
 ## About the data
 

@@ -25,13 +25,13 @@ Tap **Start Navigation** to begin moving along a simulated trail. Tap **Record T
 
 ## Relevant API
 
-* KmlDataset
-* KmlDocument
-* KmlMultiTrack
-* KmlPlacemark
-* KmlTrack
-* LocationDisplay
-* SimulatedLocationDataSource
+* [KmlDataset](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-dataset/index.html)
+* [KmlDocument](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-document/index.html)
+* [KmlMultiTrack](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-multi-track/index.html)
+* [KmlPlacemark](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-placemark/index.html)
+* [KmlTrack](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-track/index.html)
+* [LocationDisplay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-location-display/index.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-simulated-location-data-source/index.html)
 
 ## Additional information
 

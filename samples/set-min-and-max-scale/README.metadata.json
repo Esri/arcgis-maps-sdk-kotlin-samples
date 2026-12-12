@@ -16,7 +16,7 @@
         "ArcGISMap",
         "Basemap",
         "MapView",
-        "ViewPoint"
+        "Viewpoint"
     ],
     "language": "kotlin",
     "redirect_from": "",
@@ -24,7 +24,7 @@
         "ArcGISMap",
         "Basemap",
         "MapView",
-        "ViewPoint"
+        "Viewpoint"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/setminandmaxscale/components/SetMinAndMaxScaleViewModel.kt",

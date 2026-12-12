@@ -25,12 +25,12 @@ When launched, this sample displays a `FeatureCollectionLayer` with a `Point`, `
 
 ## Relevant API
 
-* Feature
-* FeatureCollection
-* FeatureCollectionLayer
-* FeatureCollectionTable
-* Field
-* SimpleRenderer
+* [Feature](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature/index.html)
+* [FeatureCollection](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature-collection/index.html)
+* [FeatureCollectionLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-collection-layer/index.html)
+* [FeatureCollectionTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature-collection-table/index.html)
+* [Field](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-field/index.html)
+* [SimpleRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-renderer/index.html)
 
 ## Tags
 

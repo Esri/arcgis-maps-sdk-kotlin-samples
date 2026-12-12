@@ -21,9 +21,9 @@ Select one of the three lighting options to show that lighting effect on the `Sc
 
 ## Relevant API
 
-* Scene
-* SceneView
-* SceneView.SunLighting
+* [ArcGISScene](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/index.html)
+* [SceneView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-view/index.html)
+* [SceneView.sunLighting](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-view/sun-lighting.html)
 
 ## Additional information
 

@@ -26,10 +26,10 @@ Tap the button in the lower right (which starts in Re-Center mode). A menu will 
 
 ## Relevant API
 
-* ArcGISMap
-* LocationDisplay
-* LocationDisplay.AutoPanMode
-* MapView
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [LocationDisplay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-location-display/index.html)
+* [LocationDisplay.setAutoPanMode](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-location-display/set-auto-pan-mode.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
 
 ## Additional information
 

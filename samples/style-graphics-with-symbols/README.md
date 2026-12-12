@@ -21,12 +21,12 @@ Pan and zoom around the map. Observe the graphics on the map.
 
 ## Relevant API
 
-* Geometry
-* Graphic
-* GraphicsOverlay
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleMarkerSymbol
+* [Geometry](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry/index.html)
+* [Graphic](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphic/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-fill-symbol/index.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-line-symbol/index.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-marker-symbol/index.html)
 
 ## Additional information
 

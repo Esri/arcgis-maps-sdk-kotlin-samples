@@ -18,20 +18,20 @@
         "symbol",
         "text",
         "visualization",
+        "ArcGISScene",
         "ArcadeLabelExpression",
         "FeatureLayer",
         "LabelDefinition",
-        "Scene",
         "SceneView",
         "TextSymbol"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
+        "ArcGISScene",
         "ArcadeLabelExpression",
         "FeatureLayer",
         "LabelDefinition",
-        "Scene",
         "SceneView",
         "TextSymbol"
     ],

@@ -27,14 +27,14 @@ Pan and zoom the map to view how clustering is dynamically updated. Disable clus
 
 ## Relevant API
 
-* FeatureLayer
-* FeatureReduction
-* IdentifyLayerResult
-* Popup
-* PopupElement
-* PopupField
-* Portal
-* PortalItem
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [FeatureReduction](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.reduction/-feature-reduction/index.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-identify-layer-result/index.html)
+* [Popup](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.popup/-popup/index.html)
+* [PopupElement](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.popup/-popup-element/index.html)
+* [PopupField](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.popup/-popup-field/index.html)
+* [Portal](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.portal/-portal/index.html)
+* [PortalItem](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-portal-item/index.html)
 
 ## About the data
 

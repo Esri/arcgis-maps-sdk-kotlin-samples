@@ -25,9 +25,9 @@ Switch to manual mode to choose Light, Dark, High contrast light, or High contra
 
 ## Relevant API
 
-* Basemap
-* BasemapStyle
-* Map
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [Basemap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap/index.html)
+* [BasemapStyle](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap-style/index.html)
 
 ## About the data
 

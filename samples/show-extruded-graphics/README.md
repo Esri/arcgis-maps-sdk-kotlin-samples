@@ -22,9 +22,9 @@ Run the sample. Note that the graphics are extruded to the level set in their he
 
 ## Relevant API
 
-* ExtrusionMode
-* RendererSceneProperties
-* SimpleRenderer
+* [ExtrusionMode](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-extrusion-mode/index.html)
+* [RendererSceneProperties](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-renderer-scene-properties/index.html)
+* [SimpleRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-renderer/index.html)
 
 ## About the data
 

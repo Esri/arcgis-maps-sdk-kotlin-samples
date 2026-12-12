@@ -24,10 +24,10 @@ Pan and zoom around the map. Observe the displayed military symbology on the map
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
-* FeatureLayer
-* Geodatabase
+* [DictionaryRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-dictionary-renderer/index.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-dictionary-symbol-style/index.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [Geodatabase](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-geodatabase/index.html)
 
 ## Offline data
 

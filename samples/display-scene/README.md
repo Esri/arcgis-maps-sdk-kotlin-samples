@@ -21,11 +21,11 @@ When loaded, the sample will display a scene. Pan and zoom to explore the scene.
 
 ## Relevant API
 
-* ArcGISScene
-* ArcGISTiledElevationSource
-* BasemapStyle
-* Camera
-* SceneView
+* [ArcGISScene](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/index.html)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-tiled-elevation-source/index.html)
+* [BasemapStyle](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap-style/index.html)
+* [Camera](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-camera/index.html)
+* [SceneView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-view/index.html)
 
 ## Tags
 

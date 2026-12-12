@@ -20,9 +20,9 @@ Tap and hold on the map to show a magnifier, then drag across the map to move th
 
 ## Relevant API
 
-* ArcGISMap
-* MapView
-* MapView.interactionOptions.isMagnifierEnabled
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
+* [MapViewInteractionOptions.isMagnifierEnabled](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view-interaction-options/is-magnifier-enabled.html)
 
 ## Additional information
 

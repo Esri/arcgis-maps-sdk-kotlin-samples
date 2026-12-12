@@ -21,9 +21,9 @@ When the app starts, the display lists of operational layers and any removed lay
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapImageLayer
-* LayerList
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [ArcGISMapImageLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-arc-g-i-s-map-image-layer/index.html)
+* [GeoModel.operationalLayers](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-geo-model/operational-layers.html)
 
 ## Additional information
 

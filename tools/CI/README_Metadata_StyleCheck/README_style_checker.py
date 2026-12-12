@@ -5,6 +5,8 @@ import re
 import typing
 import argparse
 
+from metadata_style_checker import parse_api_name
+
 # region Global sets
 # A set of words that get omitted during letter-case checks.
 exception_proper_nouns = {
@@ -54,7 +56,7 @@ def check_apis(apis_string: str) -> typing.Set[str]:
     stripped_apis = []
     for api in apis:
         # Bullet is checked by the linter, no need to check here.
-        a = api.lstrip('*- ').rstrip()
+        a = parse_api_name(api)
         s.add(a)
         stripped_apis.append(a)
         if '`' in a:

@@ -8,12 +8,12 @@
     ],
     "keywords": [
         "basemapgallery map",
-        "basemapgallery"
+        "BasemapGallery"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
-        "basemapgallery"
+        "BasemapGallery"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/createdynamicbasemapgallery/components/CreateDynamicBasemapGalleryViewModel.kt",

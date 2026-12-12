@@ -23,16 +23,16 @@
         "readability",
         "vision",
         "visual impairment",
+        "ArcGISMap",
         "Basemap",
-        "BasemapStyle",
-        "Map"
+        "BasemapStyle"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
+        "ArcGISMap",
         "Basemap",
-        "BasemapStyle",
-        "Map"
+        "BasemapStyle"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/updatebasemapforcontrastaccessibility/components/UpdateBasemapForContrastAccessibilityViewModel.kt",

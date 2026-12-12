@@ -38,12 +38,12 @@ Tap the floating action button on the bottom right and select from the various s
 
 ## Relevant API
 
-* FeatureLayer
-* Geodatabase
-* GeoPackageFeatureTable
-* PortalItem
-* ServiceFeatureTable
-* ShapefileFeatureTable
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [Geodatabase](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-geodatabase/index.html)
+* [GeoPackageFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-geo-package-feature-table/index.html)
+* [PortalItem](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-portal-item/index.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/index.html)
+* [ShapefileFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-shapefile-feature-table/index.html)
 
 ## Offline data
 

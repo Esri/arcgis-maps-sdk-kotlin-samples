@@ -23,11 +23,11 @@ Tap once near a road to add a stop to the map. A number graphic will show its or
 
 ## Relevant API
 
-* RouteParameters
-* RouteResult
-* RouteTask
-* Stop
-* TravelMode
+* [RouteParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/index.html)
+* [RouteResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-result/index.html)
+* [RouteTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-task/index.html)
+* [Stop](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-stop/index.html)
+* [TravelMode](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-travel-mode/index.html)
 
 ## Offline data
 

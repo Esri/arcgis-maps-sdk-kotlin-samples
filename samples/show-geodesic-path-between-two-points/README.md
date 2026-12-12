@@ -22,8 +22,8 @@ Tap anywhere on the map. A line graphic will display the geodesic line between t
 
 ## Relevant API
 
-* GeometryEngine.densifyGeodetic
-* GeometryEngine.distanceGeodeticOrNull
+* [GeometryEngine.densifyGeodeticOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/densify-geodetic-or-null.html)
+* [GeometryEngine.distanceGeodeticOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/distance-geodetic-or-null.html)
 
 ## About the data
 

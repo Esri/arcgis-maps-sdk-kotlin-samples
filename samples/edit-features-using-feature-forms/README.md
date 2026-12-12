@@ -29,13 +29,13 @@ Tap a feature on the map to open a sheet displaying the feature form. Select for
 
 ## Relevant API
 
-* ArcGISFeature
-* FeatureForm
-* FeatureLayer
-* FieldFormElement
-* GroupFormElement
-* ServiceFeatureTable
-* ServiceGeodatabase
+* [ArcGISFeature](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-arc-g-i-s-feature/index.html)
+* [FeatureForm](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.featureforms/-feature-form/index.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [FieldFormElement](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.featureforms/-field-form-element/index.html)
+* [GroupFormElement](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.featureforms/-group-form-element/index.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/index.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-geodatabase/index.html)
 
 ## About the data
 

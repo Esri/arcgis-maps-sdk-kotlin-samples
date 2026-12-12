@@ -28,10 +28,10 @@ Both expressions were defined by the data author in ArcGIS Pro using [the Arcade
 
 ## Relevant API
 
-* AnnotationLayer
-* Feature
-* FeatureLayer
-* Geodatabase
+* [AnnotationLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-annotation-layer/index.html)
+* [Feature](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature/index.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [Geodatabase](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-geodatabase/index.html)
 
 ## Offline data
 

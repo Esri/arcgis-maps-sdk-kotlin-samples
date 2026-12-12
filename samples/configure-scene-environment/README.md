@@ -52,12 +52,12 @@ If sun lighting is active, the slider under the buttons will set the hour of the
 
 ## Relevant API
 
-* ArcGISScene
-* LocalSceneView
-* SceneEnvironment
-* SceneLighting
-* SunLighting
-* VirtualLighting
+* [ArcGISScene](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/index.html)
+* [LocalSceneView](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.geoviewcompose/-local-scene-view.html)
+* [SceneEnvironment](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-environment/index.html)
+* [SceneLighting](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-lighting/index.html)
+* [SunLighting](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-sun-lighting/index.html)
+* [VirtualLighting](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-virtual-lighting/index.html)
 
 ## About the data
 

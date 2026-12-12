@@ -21,10 +21,10 @@ Tap anywhere on the map. A callout showing the WGS84 coordinates for the tapped 
 
 ## Relevant API
 
-* Callout
-* GeometryEngine
-* MapView
-* Point
+* [Callout](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-callout/index.html)
+* [GeometryEngine](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
+* [Point](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-point/index.html)
 
 ## Additional information
 

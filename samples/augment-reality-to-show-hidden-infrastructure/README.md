@@ -23,12 +23,12 @@ When you open the sample, you'll see a map centered on your current location. Ta
 
 ## Relevant API
 
-* GeometryEditor
-* GraphicsOverlay
-* MultilayerPolylineSymbol
-* SolidStrokeSymbolLayer
-* Surface
-* WorldScaleSceneView
+* [GeometryEditor](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-geometry-editor/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
+* [MultilayerPolylineSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-multilayer-polyline-symbol/index.html)
+* [SolidStrokeSymbolLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-solid-stroke-symbol-layer/index.html)
+* [Surface](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-surface/index.html)
+* [WorldScaleSceneView](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.ar/-world-scale-scene-view.html)
 
 ## About the data
 

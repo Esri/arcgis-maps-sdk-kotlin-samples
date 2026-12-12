@@ -19,8 +19,8 @@ Tap on the map to add points. Click the "Create Convex Hull" button to generate 
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine
+* [Geometry](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry/index.html)
+* [GeometryEngine](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/index.html)
 
 ## Tags
 

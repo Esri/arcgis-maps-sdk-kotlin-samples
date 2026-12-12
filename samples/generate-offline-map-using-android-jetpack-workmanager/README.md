@@ -46,11 +46,11 @@ When the app
 
 ## Relevant API
 
-* GenerateOfflineMapJob
-* GenerateOfflineMapParameters
-* GenerateOfflineMapResult
-* OfflineMapTask
-* Portal
+* [GenerateOfflineMapJob](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-generate-offline-map-job/index.html)
+* [GenerateOfflineMapParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-generate-offline-map-parameters/index.html)
+* [GenerateOfflineMapResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-generate-offline-map-result/index.html)
+* [OfflineMapTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-offline-map-task/index.html)
+* [Portal](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.portal/-portal/index.html)
 
 ## About the data
 

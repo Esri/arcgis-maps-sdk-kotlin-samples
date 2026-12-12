@@ -24,13 +24,13 @@ Adjust the heading and pitch sliders to rotate the cone.
 
 ## Relevant API
 
-* Graphic.Attributes
-* GraphicsOverlay
-* SceneProperties
-* SceneProperties.headingExpression
-* SceneProperties.pitchExpression
-* SimpleRenderer
-* SimpleRenderer.SceneProperties
+* [Graphic.attributes](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphic/attributes.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
+* [Renderer.sceneProperties](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-renderer/scene-properties.html)
+* [RendererSceneProperties](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-renderer-scene-properties/index.html)
+* [RendererSceneProperties.headingExpression](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-renderer-scene-properties/heading-expression.html)
+* [RendererSceneProperties.pitchExpression](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-renderer-scene-properties/pitch-expression.html)
+* [SimpleRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-renderer/index.html)
 
 ## Tags
 

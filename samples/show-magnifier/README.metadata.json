@@ -14,14 +14,14 @@
         "zoom",
         "ArcGISMap",
         "MapView",
-        "MapView.interactionOptions.isMagnifierEnabled"
+        "MapViewInteractionOptions.isMagnifierEnabled"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
         "ArcGISMap",
         "MapView",
-        "MapView.interactionOptions.isMagnifierEnabled"
+        "MapViewInteractionOptions.isMagnifierEnabled"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/showmagnifier/MainActivity.kt",

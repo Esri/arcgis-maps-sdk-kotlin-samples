@@ -21,9 +21,9 @@ Pan and zoom to explore the effect of the colormap applied to the raster.
 
 ## Relevant API
 
-* ColormapRenderer
-* Raster
-* RasterLayer
+* [ColormapRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-colormap-renderer/index.html)
+* [Raster](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-raster/index.html)
+* [RasterLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-raster-layer/index.html)
 
 ## Offline data
 

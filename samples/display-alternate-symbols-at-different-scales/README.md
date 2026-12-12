@@ -31,11 +31,11 @@ Zoom in and out of the map to see alternate symbols at each scale. The symbology
 
 ## Relevant API
 
-* MultilayerSymbol
-* SimpleMarkerSymbol
-* SymbolReferenceProperties
-* UniqueValue
-* UniqueValueRenderer
+* [MultilayerSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-multilayer-symbol/index.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-marker-symbol/index.html)
+* [SymbolReferenceProperties](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-symbol-reference-properties/index.html)
+* [UniqueValue](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-unique-value/index.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-unique-value-renderer/index.html)
 
 ## About the data
 

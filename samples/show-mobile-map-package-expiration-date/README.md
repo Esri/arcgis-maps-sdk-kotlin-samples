@@ -25,8 +25,8 @@ Launch the app. The author of the MMPK used in this sample chose to set the MMPK
 
 ## Relevant API
 
-* Expiration
-* MobileMapPackage
+* [Expiration](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-expiration/index.html)
+* [MobileMapPackage](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-mobile-map-package/index.html)
 
 ## Offline data
 

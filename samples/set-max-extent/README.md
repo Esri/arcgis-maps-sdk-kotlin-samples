@@ -25,8 +25,8 @@ by the max extent. Use the toggle switch to disable the max extent to freely pan
 
 ## Relevant API
 
-* ArcGISMap
-* Envelope
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [Envelope](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-envelope/index.html)
 
 ## Additional information
 
