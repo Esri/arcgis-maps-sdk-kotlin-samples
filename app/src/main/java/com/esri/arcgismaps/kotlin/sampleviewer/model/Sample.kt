@@ -137,6 +137,8 @@ suspend fun Sample.start(context: Context) {
     val sampleViewerActivity = context.getActivityOrNull() ?: return
 
     val mainActivityClass = Class.forName(mainActivity) as Class<*>
+
+    // check if the current sample data is downloaded
     val isProvisioned = if (metadata.offlineDataIDs.isEmpty()) {
         true
     } else {

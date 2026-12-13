@@ -332,6 +332,8 @@ class SampleDownloadManager private constructor(context: Context) {
         }
     }
 
+
+    // Save the downloaded data info into manifest for future reference
     private fun saveCompletion(sampleId: String, itemIds: List<String>, destination: File) {
         val root = destination.canonicalFile
         val files = JSONArray()
@@ -360,6 +362,11 @@ class SampleDownloadManager private constructor(context: Context) {
         check(temporaryManifest.renameTo(manifest)) { "Unable to publish sample download manifest." }
     }
 
+    /*
+        Check if one sample already have downloaded data
+        1. check if the itemId matches the recorded id in manifest
+        2. check if the downloaded file is in designated place
+     */
     private fun isComplete(sampleId: String, itemIds: List<String>, destination: File): Boolean {
         return try {
             val manifest = manifestFile(sampleId)

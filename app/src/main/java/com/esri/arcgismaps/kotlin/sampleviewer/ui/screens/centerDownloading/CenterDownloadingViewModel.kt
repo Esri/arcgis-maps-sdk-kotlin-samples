@@ -40,6 +40,7 @@ internal class CenterDownloadingViewModel(application: Application) : AndroidVie
     private val downloadManager = SampleDownloadManager.getInstance(application)
     val queueStatuses = downloadManager.queueStatuses
 
+    // Get all samples with downloadable data
     val entries: StateFlow<List<SampleDownloadEntry>> = combine(
         DefaultSampleInfoRepository.getAllSamples(),
         downloadManager.statuses

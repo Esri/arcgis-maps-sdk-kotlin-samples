@@ -24,10 +24,12 @@ import com.esri.arcgismaps.kotlin.sampleviewer.model.Sample.Companion.loadReadMe
 import com.esri.arcgismaps.kotlin.sampleviewer.model.Sample.Companion.loadScreenshot
 import com.esri.arcgismaps.kotlin.sampleviewer.model.room.AppDatabase
 import com.esri.arcgismaps.kotlin.sampleviewer.model.room.Converters
+import com.esri.arcgismaps.sample.sampleslib.download.SampleDownloadManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.withContext
 import kotlinx.serialization.json.Json
@@ -101,6 +103,18 @@ object DefaultSampleInfoRepository : SampleInfoRepository {
                 // Populates the Room SQL database
                 populateDatabase(context)
             }
+
+            // refresh the status of download data
+            val downloadManager = SampleDownloadManager.getInstance(context)
+            getAllSamples().first()
+                .filter { it.metadata.offlineDataIDs.isNotEmpty() }
+                .forEach { sample ->
+                    downloadManager.refreshStatus(
+                        sample.mainActivity,
+                        sample.name,
+                        sample.metadata.offlineDataIDs
+                    )
+                }
         }
     }
 

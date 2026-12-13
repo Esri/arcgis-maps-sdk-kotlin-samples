@@ -61,6 +61,7 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.contentDescription
@@ -150,7 +151,7 @@ internal fun CenterDownloadingScreen(
                         shape = RoundedCornerShape(12.dp)
                     )
                     .padding(16.dp),
-                verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(12.dp)
+                verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -221,7 +222,7 @@ internal fun CenterDownloadingScreen(
                         .fillMaxSize()
                         .padding(32.dp),
                     horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = androidx.compose.foundation.layout.Arrangement.Center
+                    verticalArrangement = Arrangement.Center
                 ) {
                     Icon(
                         imageVector = Icons.Outlined.CloudDownload,
@@ -242,11 +243,13 @@ internal fun CenterDownloadingScreen(
             } else {
                 LazyColumn(modifier = Modifier.fillMaxSize()) {
                     items(visibleEntries, key = { it.sample.mainActivity }) { entry ->
-                        DownloadEntryRow(
-                            entry = entry,
-                            onDownload = { viewModel.download(entry.sample) },
-                            onCancel = { viewModel.cancel(entry.sample) }
-                        )
+                        Column(modifier = Modifier.animateItem()) {
+                            DownloadEntryRow(
+                                entry = entry,
+                                onDownload = { viewModel.download(entry.sample) },
+                                onCancel = { viewModel.cancel(entry.sample) }
+                            )
+                        }
                         HorizontalDivider()
                     }
                 }
