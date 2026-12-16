@@ -314,7 +314,9 @@ private fun DownloadEntryRow(
             Text(entry.sample.name, style = MaterialTheme.typography.bodyLarge)
         },
         supportingContent = {
-            DownloadStatusContent(entry.status)
+            Column {
+                DownloadStatusContent(entry.status)
+            }
         },
         trailingContent = {
             when (entry.status) {

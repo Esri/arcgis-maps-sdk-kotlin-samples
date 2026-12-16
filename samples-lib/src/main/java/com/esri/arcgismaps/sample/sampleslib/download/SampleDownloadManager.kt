@@ -23,14 +23,19 @@ import com.arcgismaps.mapping.PortalItem
 import com.arcgismaps.portal.Portal
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.CoroutineStart
 import kotlinx.coroutines.Deferred
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.async
 import kotlinx.coroutines.cancelAndJoin
+import kotlinx.coroutines.currentCoroutineContext
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.sync.Semaphore
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.sync.withPermit
 import kotlinx.coroutines.withContext
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -70,8 +75,10 @@ class SampleDownloadManager private constructor(context: Context) {
     private val appContext = context.applicationContext
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
     private val queue = Semaphore(1)
+    private val completionMutex = Mutex()
     private val lock = Any()
     private val jobs = mutableMapOf<String, Deferred<Unit>>()
+    private var completionChecker: (String, List<String>, File) -> Boolean = ::isComplete
     private var activeSampleId: String? = null
     private var downLoadTask: FileDownloadTask? = null
 
@@ -84,50 +91,74 @@ class SampleDownloadManager private constructor(context: Context) {
         require(itemIds.isNotEmpty()) { "A sample download requires at least one item ID." }
 
         synchronized(lock) {
-            jobs[sampleId]?.takeIf { it.isActive }?.let { return it }
+            jobs[sampleId]?.takeIf { !it.isCompleted }?.let { return it }
 
             if (jobs.values.none { it.isActive }) {
                 _queueStatuses.value = emptyMap()
             }
             _queueStatuses.update { it + (sampleId to DownloadUiState.Queued) }
             updateDownloadStatus(sampleId, DownloadUiState.Queued)
-            val job = scope.async {
+            val job = scope.async(start = CoroutineStart.LAZY) {
+                val currentJob = currentCoroutineContext()[Job]
                 try {
                     queue.withPermit {
-                        if (isComplete(sampleId, itemIds, destinationFor(sampleName))) {
-                            updateDownloadStatus(sampleId, DownloadUiState.Downloaded)
-                            return@withPermit
+                        val alreadyComplete = completionMutex.withLock {
+                            val complete = isComplete(sampleId, itemIds, destinationFor(sampleName))
+                            if (complete) {
+                                updateDownloadStatus(sampleId, DownloadUiState.Downloaded)
+                            } else {
+                                clearCompletion(sampleId)
+                            }
+                            complete
                         }
+                        if (alreadyComplete) return@withPermit
 
-                        clearCompletion(sampleId)
                         synchronized(lock) { activeSampleId = sampleId }
                         try {
-                            download(itemIds, destinationFor(sampleName)) { progress ->
-                                updateDownloadStatus(
-                                    sampleId,
-                                    DownloadUiState.Downloading(
-                                        progress = progress.progress,
-                                        itemIndex = progress.itemIndex,
-                                        itemCount = progress.itemCount
+                            download(
+                                itemIds = itemIds,
+                                destinationFolder = destinationFor(sampleName),
+                                onProgress = { progress ->
+                                    updateDownloadStatus(
+                                        sampleId,
+                                        DownloadUiState.Downloading(
+                                            progress = progress.progress,
+                                            itemIndex = progress.itemIndex,
+                                            itemCount = progress.itemCount
+                                        )
                                     )
-                                )
-                            }
-                            saveCompletion(sampleId, itemIds, destinationFor(sampleName))
-                            updateDownloadStatus(sampleId, DownloadUiState.Downloaded)
+                                },
+                                publish = { stagingFolder ->
+                                    completionMutex.withLock {
+                                        currentCoroutineContext().ensureActive()
+                                        replaceDestination(stagingFolder, destinationFor(sampleName))
+                                        saveCompletion(sampleId, itemIds, destinationFor(sampleName))
+                                        updateDownloadStatus(sampleId, DownloadUiState.Downloaded)
+                                    }
+                                }
+                            )
                         } finally {
                             synchronized(lock) { activeSampleId = null }
                         }
                     }
                 } catch (cancellation: CancellationException) {
-                    updateDownloadStatus(sampleId, DownloadUiState.NotDownloaded)
+                    synchronized(lock) {
+                        if (jobs[sampleId] === currentJob && _statuses.value[sampleId] != DownloadUiState.Downloaded) {
+                            updateDownloadStatus(sampleId, DownloadUiState.NotDownloaded)
+                        }
+                    }
                     throw cancellation
                 } catch (exception: Exception) {
-                    updateDownloadStatus(
-                        sampleId,
-                        DownloadUiState.Failed(
-                            exception.message ?: "Unable to download sample data."
-                        )
-                    )
+                    synchronized(lock) {
+                        if (jobs[sampleId] === currentJob) {
+                            updateDownloadStatus(
+                                sampleId,
+                                DownloadUiState.Failed(
+                                    exception.message ?: "Unable to download sample data."
+                                )
+                            )
+                        }
+                    }
                     throw exception
                 }
             }
@@ -135,13 +166,14 @@ class SampleDownloadManager private constructor(context: Context) {
             job.invokeOnCompletion { cause ->
                 synchronized(lock) {
                     if (jobs[sampleId] === job) {
-                        if (cause is CancellationException) {
+                        if (cause is CancellationException && _statuses.value[sampleId] != DownloadUiState.Downloaded) {
                             updateDownloadStatus(sampleId, DownloadUiState.NotDownloaded)
                         }
                         jobs.remove(sampleId)
                     }
                 }
             }
+            job.start()
             return job
         }
     }
@@ -155,15 +187,17 @@ class SampleDownloadManager private constructor(context: Context) {
         val state = _statuses.value[sampleId]
         if (state is DownloadUiState.Downloading || state == DownloadUiState.Queued) return
 
-        val complete = withContext(Dispatchers.IO) {
-            isComplete(sampleId, itemIds, destinationFor(sampleName))
-        }
-        synchronized(lock) {
-            if (jobs[sampleId]?.isActive == true) return
-            val latestState = _statuses.value[sampleId]
-            if (latestState == DownloadUiState.Queued || latestState is DownloadUiState.Downloading) return
-            _statuses.update {
-                it + (sampleId to if (complete) DownloadUiState.Downloaded else DownloadUiState.NotDownloaded)
+        withContext(Dispatchers.IO) {
+            completionMutex.withLock {
+                val complete = completionChecker(sampleId, itemIds, destinationFor(sampleName))
+                synchronized(lock) {
+                    if (jobs[sampleId] != null) return@withLock
+                    val latestState = _statuses.value[sampleId]
+                    if (latestState == DownloadUiState.Queued || latestState is DownloadUiState.Downloading) return@withLock
+                    _statuses.update {
+                        it + (sampleId to if (complete) DownloadUiState.Downloaded else DownloadUiState.NotDownloaded)
+                    }
+                }
             }
         }
     }
@@ -186,20 +220,25 @@ class SampleDownloadManager private constructor(context: Context) {
 
     suspend fun deleteDownloadedData(sampleId: String, sampleName: String) {
         queue.withPermit {
-            synchronized(lock) {
-                check(jobs[sampleId]?.isActive != true) {
-                    "Cannot delete sample data while its download is active."
-                }
-                if (_statuses.value[sampleId] != DownloadUiState.Downloaded) return@withPermit
-                _statuses.update { it + (sampleId to DownloadUiState.NotDownloaded) }
-            }
-
             withContext(Dispatchers.IO) {
-                clearCompletion(sampleId)
-                FileUtils.deleteDirectory(destinationFor(sampleName))
-                FileUtils.deleteDirectory(
-                    File(destinationFor(sampleName).parentFile, "${sampleName}.partial")
-                )
+                completionMutex.withLock {
+                    synchronized(lock) {
+                        check(jobs[sampleId] == null) {
+                            "Cannot delete sample data while its download is active."
+                        }
+                        if (_statuses.value[sampleId] != DownloadUiState.Downloaded) return@withLock
+                    }
+                    clearCompletion(sampleId)
+                    FileUtils.deleteDirectory(destinationFor(sampleName))
+                    FileUtils.deleteDirectory(
+                        File(destinationFor(sampleName).parentFile, "${sampleName}.partial")
+                    )
+                    synchronized(lock) {
+                        if (jobs[sampleId] == null) {
+                            _statuses.update { it + (sampleId to DownloadUiState.NotDownloaded) }
+                        }
+                    }
+                }
             }
         }
     }
@@ -210,7 +249,8 @@ class SampleDownloadManager private constructor(context: Context) {
     private suspend fun download(
         itemIds: List<String>,
         destinationFolder: File,
-        onProgress: (DownloadProgress) -> Unit
+        onProgress: (DownloadProgress) -> Unit,
+        publish: suspend (File) -> Unit
     ) {
         val stagingFolder = File(destinationFolder.parentFile, "${destinationFolder.name}.partial")
         if (stagingFolder.exists()) {
@@ -229,8 +269,7 @@ class SampleDownloadManager private constructor(context: Context) {
                     onProgress = onProgress
                 )
             }
-            replaceDestination(stagingFolder, destinationFolder)
-            onProgress(DownloadProgress(progress = 100, itemIndex = itemIds.lastIndex, itemCount = itemIds.size))
+            publish(stagingFolder)
         } catch (exception: Exception) {
             FileUtils.deleteDirectory(stagingFolder)
             throw exception
