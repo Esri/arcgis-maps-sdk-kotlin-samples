@@ -32,21 +32,21 @@ Tap on one or more features while 'Add starting locations' or 'Add barriers' is 
 
 ## Relevant API
 
-* FractionAlong
-* UtilityAssetType
-* UtilityDomainNetwork
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkDefinition
-* UtilityNetworkSource
-* UtilityTerminal
-* UtilityTier
-* UtilityTraceConfiguration
-* UtilityTraceParameters
-* UtilityTraceResult
-* UtilityTraceType
-* UtilityTraversability
+* [GeometryEngine.fractionAlong](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/fraction-along.html)
+* [UtilityAssetType](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-asset-type/index.html)
+* [UtilityDomainNetwork](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-domain-network/index.html)
+* [UtilityElement](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-element/index.html)
+* [UtilityElementTraceResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-element-trace-result/index.html)
+* [UtilityNetwork](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network/index.html)
+* [UtilityNetworkDefinition](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network-definition/index.html)
+* [UtilityNetworkSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network-source/index.html)
+* [UtilityTerminal](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-terminal/index.html)
+* [UtilityTier](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-tier/index.html)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-configuration/index.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-parameters/index.html)
+* [UtilityTraceResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-result/index.html)
+* [UtilityTraceType](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-type/index.html)
+* [UtilityTraversability](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-traversability/index.html)
 
 ## About the data
 

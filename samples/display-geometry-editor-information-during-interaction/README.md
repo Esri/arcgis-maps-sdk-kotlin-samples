@@ -29,13 +29,13 @@ Use the buttons in the settings view to undo or redo changes made to the geometr
 
 ## Relevant API
 
-* Geometry
-* GeometryEditor
-* GeometryEditor.interactionPreviewChanged
-* GeometryEditorInteractionPreview
-* GeometryEditorInteractionType
-* Graphic
-* GraphicsOverlay
+* [Geometry](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry/index.html)
+* [GeometryEditor](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-geometry-editor/index.html)
+* [GeometryEditor.interactionPreviewChanged](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-geometry-editor/interaction-preview-changed.html)
+* [GeometryEditorInteractionPreview](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-geometry-editor-interaction-preview/index.html)
+* [GeometryEditorInteractionType](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view.geometryeditor/-geometry-editor-interaction-type/index.html)
+* [Graphic](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphic/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
 
 ## Additional information
 

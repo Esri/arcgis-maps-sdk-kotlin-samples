@@ -23,12 +23,12 @@ Press the button to switch between using population density and total population
 
 ## Relevant API
 
-* ExtrusionExpression
-* ExtrusionMode
-* FeatureLayer
-* SceneProperties
-* ServiceFeatureTable
-* SimpleRenderer
+* [ExtrusionMode](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-extrusion-mode/index.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [RendererSceneProperties](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-renderer-scene-properties/index.html)
+* [RendererSceneProperties.extrusionExpression](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-renderer-scene-properties/extrusion-expression.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/index.html)
+* [SimpleRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-renderer/index.html)
 
 ## Tags
 

@@ -22,9 +22,9 @@ When the scene loads, note the different types of 3D symbols that you can create
 
 ## Relevant API
 
-* SceneSymbolAnchorPosition
-* SimpleMarkerSceneSymbol
-* SimpleMarkerSceneSymbolStyle
+* [SceneSymbolAnchorPosition](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-scene-symbol-anchor-position/index.html)
+* [SimpleMarkerSceneSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-marker-scene-symbol/index.html)
+* [SimpleMarkerSceneSymbolStyle](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-marker-scene-symbol-style/index.html)
 
 ## About the data
 

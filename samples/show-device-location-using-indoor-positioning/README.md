@@ -25,13 +25,13 @@ When there is no IPS beacons nearby, or other errors occur while initializing th
 
 ## Relevant API
 
-* ArcGISMap
-* FeatureLayer
-* FeatureTable
-* IndoorsLocationDataSource
-* LocationDataSource
-* LocationDisplay
-* MapView
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [FeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature-table/index.html)
+* [IndoorsLocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-indoors-location-data-source/index.html)
+* [LocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location-data-source/index.html)
+* [LocationDisplay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-location-display/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
 
 ## About the data
 

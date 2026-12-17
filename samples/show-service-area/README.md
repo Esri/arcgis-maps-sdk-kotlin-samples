@@ -31,12 +31,12 @@ For example, you might calculate the region around a hospital in which ambulance
 
 ## Relevant API
 
-* PolygonBarrier
-* ServiceAreaFacility
-* ServiceAreaParameters
-* ServiceAreaPolygon
-* ServiceAreaResult
-* ServiceAreaTask
+* [PolygonBarrier](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-polygon-barrier/index.html)
+* [ServiceAreaFacility](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-service-area-facility/index.html)
+* [ServiceAreaParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-service-area-parameters/index.html)
+* [ServiceAreaPolygon](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-service-area-polygon/index.html)
+* [ServiceAreaResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-service-area-result/index.html)
+* [ServiceAreaTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-service-area-task/index.html)
 
 ## Tags
 

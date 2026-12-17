@@ -20,9 +20,9 @@ When loaded, the sample will display a scene with an `Ogc3DTilesLayer`. Pan arou
 
 ## Relevant API
 
-* Camera
-* Ogc3DTilesLayer
-* SceneView
+* [Camera](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-camera/index.html)
+* [Ogc3DTilesLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-ogc3-d-tiles-layer/index.html)
+* [SceneView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-view/index.html)
 
 ## About the data
 

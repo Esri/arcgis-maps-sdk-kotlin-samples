@@ -48,13 +48,13 @@ To learn more on setting up the data specification to an intent filter, visit th
 
 ## Relevant API
 
-* ArcGISAuthenticationChallengeHandler
-* ArcGISAuthenticationChallengeResponse
-* AuthenticationManager
-* AuthenticatorState
-* DialogAuthenticator
-* OAuthUserConfiguration
-* PortalItem
+* [ArcGISAuthenticationChallengeHandler](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.httpcore.authentication/-arc-g-i-s-authentication-challenge-handler/index.html)
+* [ArcGISAuthenticationChallengeResponse](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.httpcore.authentication/-arc-g-i-s-authentication-challenge-response/index.html)
+* [AuthenticationManager](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.httpcore.authentication/-authentication-manager/index.html)
+* [AuthenticatorState](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.authentication/-authenticator-state.html)
+* [DialogAuthenticator](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.authentication/-dialog-authenticator.html)
+* [OAuthUserConfiguration](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.httpcore.authentication/-o-auth-user-configuration/index.html)
+* [PortalItem](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-portal-item/index.html)
 
 ## Additional information
 

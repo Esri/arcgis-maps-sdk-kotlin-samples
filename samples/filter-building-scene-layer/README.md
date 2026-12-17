@@ -24,13 +24,13 @@ In the filter controls, select floor and category options to filter what parts o
 
 ## Relevant API
 
-* ArcGISScene
-* BuildingComponentSublayer
-* BuildingFilter
-* BuildingFilterBlock
-* BuildingSceneLayer
-* LocalSceneView
-* Popup
+* [ArcGISScene](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/index.html)
+* [BuildingComponentSublayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers.buildingscene/-building-component-sublayer/index.html)
+* [BuildingFilter](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers.buildingscene/-building-filter/index.html)
+* [BuildingFilterBlock](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers.buildingscene/-building-filter-block/index.html)
+* [BuildingSceneLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-building-scene-layer/index.html)
+* [LocalSceneView](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.geoviewcompose/-local-scene-view.html)
+* [Popup](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.popup/-popup/index.html)
 
 ## About the data
 

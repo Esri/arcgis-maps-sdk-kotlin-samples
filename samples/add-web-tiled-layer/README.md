@@ -20,8 +20,8 @@ Run the sample and a map will appear. As you navigate the map, map tiles will be
 
 ## Relevant API
 
-* Basemap
-* WebTiledLayer
+* [Basemap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-basemap/index.html)
+* [WebTiledLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-web-tiled-layer/index.html)
 
 ## About the data
 

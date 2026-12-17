@@ -24,10 +24,10 @@ Use the radio buttons to toggle between the dictionary symbols from the web styl
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
-* Portal
-* PortalItem
+* [DictionaryRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-dictionary-renderer/index.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-dictionary-symbol-style/index.html)
+* [Portal](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.portal/-portal/index.html)
+* [PortalItem](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-portal-item/index.html)
 
 ## Offline data
 

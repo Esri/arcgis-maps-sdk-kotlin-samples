@@ -23,10 +23,10 @@ The feature collection is loaded from the Portal item when the sample starts.
 
 ## Relevant API
 
-* FeatureCollection
-* FeatureCollectionLayer
-* Portal
-* PortalItem
+* [FeatureCollection](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature-collection/index.html)
+* [FeatureCollectionLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-collection-layer/index.html)
+* [Portal](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.portal/-portal/index.html)
+* [PortalItem](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-portal-item/index.html)
 
 ## About the data
 

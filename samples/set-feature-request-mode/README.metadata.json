@@ -14,14 +14,14 @@
         "performance",
         "FeatureLayer",
         "ServiceFeatureTable",
-        "ServiceFeatureTable.FeatureRequestMode"
+        "ServiceFeatureTable.featureRequestMode"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
         "FeatureLayer",
         "ServiceFeatureTable",
-        "ServiceFeatureTable.FeatureRequestMode"
+        "ServiceFeatureTable.featureRequestMode"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/setfeaturerequestmode/components/SetFeatureRequestModeViewModel.kt",

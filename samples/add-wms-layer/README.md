@@ -20,9 +20,9 @@ The map will load automatically when the sample starts.
 
 ## Relevant API
 
-* ArcGISMap
-* MapView
-* WmsLayer
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
+* [WmsLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-wms-layer/index.html)
 
 ## About the data
 

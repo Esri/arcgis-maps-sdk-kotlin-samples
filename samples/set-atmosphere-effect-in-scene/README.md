@@ -20,11 +20,11 @@ Select one of the three available atmosphere effects. The sky will change to dis
 
 ## Relevant API
 
-* ArcGISScene
-* ArcGISTiledElevationSource
-* AtmosphereEffect
-* SceneView
-* Viewpoint
+* [ArcGISScene](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/index.html)
+* [ArcGISTiledElevationSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-tiled-elevation-source/index.html)
+* [AtmosphereEffect](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-atmosphere-effect/index.html)
+* [SceneView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-view/index.html)
+* [Viewpoint](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-viewpoint/index.html)
 
 ## Additional information
 

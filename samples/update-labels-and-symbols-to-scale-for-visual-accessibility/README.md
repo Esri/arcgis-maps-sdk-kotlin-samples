@@ -30,7 +30,7 @@ See [official doc](https://support.google.com/accessibility/android) for specifi
 
 ## Relevant API
 
-* GeoView.UseSystemTextScale
+* [GeoView.useSystemTextScale](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-geo-view/use-system-text-scale.html)
 
 ## About the data
 

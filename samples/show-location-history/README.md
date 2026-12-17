@@ -21,14 +21,14 @@ Tap anywhere on the screen to start tracking your location, which will appear as
 
 ## Relevant API
 
-* LocationDataSource
-* LocationDisplay
-* LocationDisplayAutoPanMode
-* PolylineBuilder
-* SimpleLineSymbol
-* SimpleMarkerSymbol
-* SimpleRenderer
-* SimulatedLocationDataSource
+* [LocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location-data-source/index.html)
+* [LocationDisplay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-location-display/index.html)
+* [LocationDisplayAutoPanMode](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location-display-auto-pan-mode/index.html)
+* [PolylineBuilder](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-polyline-builder/index.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-line-symbol/index.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-marker-symbol/index.html)
+* [SimpleRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-renderer/index.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-simulated-location-data-source/index.html)
 
 ## About the data
 

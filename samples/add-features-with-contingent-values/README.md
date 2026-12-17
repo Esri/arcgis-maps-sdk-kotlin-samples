@@ -33,14 +33,14 @@ Tap on the map to add a feature symbolizing a bird's nest. Then choose values de
 
 ## Relevant API
 
-* ArcGISFeatureTable
-* CodedValue
-* CodedValueDomain
-* ContingencyConstraintViolation
-* ContingentCodedValue
-* ContingentRangeValue
-* ContingentValuesDefinition
-* ContingentValuesResult
+* [ArcGISFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-arc-g-i-s-feature-table/index.html)
+* [CodedValue](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-coded-value/index.html)
+* [CodedValueDomain](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-coded-value-domain/index.html)
+* [ContingencyConstraintViolation](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-contingency-constraint-violation/index.html)
+* [ContingentCodedValue](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-contingent-coded-value/index.html)
+* [ContingentRangeValue](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-contingent-range-value/index.html)
+* [ContingentValuesDefinition](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-contingent-values-definition/index.html)
+* [ContingentValuesResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-contingent-values-result/index.html)
 
 ## Offline data
 

@@ -21,10 +21,10 @@ Zoom in or out of the map. The scale bar will automatically display the appropri
 
 ## Relevant API
 
-* ArcGISMap
-* MapView
-* Scalebar
-* UnitSystem
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
+* [Scalebar](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.scalebar/-scalebar.html)
+* [UnitSystem](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps/-unit-system/index.html)
 
 ## Additional information
 

@@ -32,12 +32,12 @@ Configure the MapView:
 
 ## Relevant API
 
-* CustomDynamicEntityDataSource.EntityFeedProvider
-* DynamicEntity
-* DynamicEntityDataSource
-* DynamicEntityLayer
-* LabelDefinition
-* TrackDisplayProperties
+* [CustomDynamicEntityDataSource.EntityFeedProvider](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-custom-dynamic-entity-data-source/-entity-feed-provider/index.html)
+* [DynamicEntity](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity/index.html)
+* [DynamicEntityDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.realtime/-dynamic-entity-data-source/index.html)
+* [DynamicEntityLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-dynamic-entity-layer/index.html)
+* [LabelDefinition](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.labeling/-label-definition/index.html)
+* [TrackDisplayProperties](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-track-display-properties/index.html)
 
 ## Offline data
 

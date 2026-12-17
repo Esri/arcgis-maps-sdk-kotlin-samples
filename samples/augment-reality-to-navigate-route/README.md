@@ -28,13 +28,13 @@ The app opens with a map centered on your current location. Tap the map or use y
 
 ## Relevant API
 
-* LocationDataSource
-* ModelSceneSymbol
-* RouteResult
-* RouteTask
-* RouteTracker
-* Surface
-* WorldScaleSceneView
+* [LocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location-data-source/index.html)
+* [ModelSceneSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-model-scene-symbol/index.html)
+* [RouteResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-result/index.html)
+* [RouteTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-task/index.html)
+* [RouteTracker](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.navigation/-route-tracker/index.html)
+* [Surface](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-surface/index.html)
+* [WorldScaleSceneView](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.ar/-world-scale-scene-view.html)
 
 ## Offline data
 

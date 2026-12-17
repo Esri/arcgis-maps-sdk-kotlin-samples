@@ -24,18 +24,18 @@ Observe a virtual walking tour of the Santa Barbara Botanic Garden. Information 
 
 ## Relevant API
 
-* ArcadeExpression
-* FeatureFenceParameters
-* FenceGeotrigger
-* FenceGeotriggerNotificationInfo
-* FenceRuleType
-* GeoElement
-* Geotrigger
-* GeotriggerFeed
-* GeotriggerMonitor
-* GeotriggerNotificationInfo
-* ServiceFeatureTable
-* SimulatedLocationDataSource
+* [ArcadeExpression](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.arcade/-arcade-expression/index.html)
+* [FeatureFenceParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geotriggers/-feature-fence-parameters/index.html)
+* [FenceGeotrigger](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geotriggers/-fence-geotrigger/index.html)
+* [FenceGeotriggerNotificationInfo](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geotriggers/-fence-geotrigger-notification-info/index.html)
+* [FenceRuleType](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geotriggers/-fence-rule-type/index.html)
+* [GeoElement](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-geo-element/index.html)
+* [Geotrigger](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geotriggers/-geotrigger/index.html)
+* [GeotriggerFeed](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geotriggers/-geotrigger-feed/index.html)
+* [GeotriggerMonitor](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geotriggers/-geotrigger-monitor/index.html)
+* [GeotriggerNotificationInfo](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geotriggers/-geotrigger-notification-info/index.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/index.html)
+* [SimulatedLocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-simulated-location-data-source/index.html)
 
 ## About the data
 

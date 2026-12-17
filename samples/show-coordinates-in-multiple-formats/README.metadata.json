@@ -19,15 +19,15 @@
         "longitude",
         "toolkit",
         "CoordinateFormatter",
-        "CoordinateFormatter.LatitudeLongitudeFormat",
-        "CoordinateFormatter.UtmConversionMode"
+        "CoordinateFormatter.toLatitudeLongitudeOrNull",
+        "CoordinateFormatter.toUtmOrNull"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
         "CoordinateFormatter",
-        "CoordinateFormatter.LatitudeLongitudeFormat",
-        "CoordinateFormatter.UtmConversionMode"
+        "CoordinateFormatter.toLatitudeLongitudeOrNull",
+        "CoordinateFormatter.toUtmOrNull"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/showcoordinatesinmultipleformats/components/MapViewModel.kt",

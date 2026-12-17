@@ -26,12 +26,12 @@ Click the map to see all areas visible from that point within a 15km radius. Cli
 
 ## Relevant API
 
-* FeatureCollectionTable
-* GeoprocessingFeatures
-* GeoprocessingJob
-* GeoprocessingParameters
-* GeoprocessingResult
-* GeoprocessingTask
+* [FeatureCollectionTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature-collection-table/index.html)
+* [GeoprocessingFeatures](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geoprocessing.geoprocessingparameters/-geoprocessing-features/index.html)
+* [GeoprocessingJob](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geoprocessing/-geoprocessing-job/index.html)
+* [GeoprocessingParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geoprocessing/-geoprocessing-parameters/index.html)
+* [GeoprocessingResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geoprocessing/-geoprocessing-result/index.html)
+* [GeoprocessingTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geoprocessing/-geoprocessing-task/index.html)
 
 ## Tags
 

@@ -7,26 +7,26 @@
       "show-realistic-light-and-shadows.png"
   ],
   "keywords": [
-      "3D",
-      "lighting",
-      "realism",
-      "realistic",
-      "rendering",
-      "sceneview-compose",
-      "shadows",
-      "sun",
-      "time",
-      "toolkit",
-      "Scene",
-      "SceneView",
-      "SceneView.SunLighting"
+    "3D",
+    "lighting",
+    "realism",
+    "realistic",
+    "rendering",
+    "sceneview-compose",
+    "shadows",
+    "sun",
+    "time",
+    "toolkit",
+    "ArcGISScene",
+    "SceneView",
+    "SceneView.sunLighting"
   ],
   "language": "kotlin",
   "redirect_from": "",
   "relevant_apis": [
-      "Scene",
-      "SceneView",
-      "SceneView.SunLighting"
+    "ArcGISScene",
+    "SceneView",
+    "SceneView.sunLighting"
   ],
   "snippets": [
       "src/main/java/com/esri/arcgismaps/sample/showrealisticlightandshadows/components/ShowRealisticLightAndShadowsViewModel.kt",

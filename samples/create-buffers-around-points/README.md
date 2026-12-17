@@ -19,10 +19,10 @@ Click/tap on the map to add points. Click the "Create Buffer(s)" button to draw 
 
 ## Relevant API
 
-* Geometry
-* GeometryEngine.bufferOrNull
-* GeometryEngine.unionOrNull
-* SpatialReference
+* [Geometry](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry/index.html)
+* [GeometryEngine.bufferOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/buffer-or-null.html)
+* [GeometryEngine.unionOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/union-or-null.html)
+* [SpatialReference](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-spatial-reference/index.html)
 
 ## Additional information
 

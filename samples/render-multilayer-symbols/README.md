@@ -23,15 +23,15 @@ The sample loads with multilayer symbols displayed for points, polylines, and po
 
 ## Relevant API
 
-* Graphic
-* GraphicsOverlay
-* MultilayerPointSymbol
-* MultilayerPolygonSymbol
-* MultilayerPolylineSymbol
-* PictureMarkerSymbolLayer
-* SolidFillSymbolLayer
-* SolidStrokeSymbolLayer
-* VectorMarkerSymbolLayer
+* [Graphic](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphic/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
+* [MultilayerPointSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-multilayer-point-symbol/index.html)
+* [MultilayerPolygonSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-multilayer-polygon-symbol/index.html)
+* [MultilayerPolylineSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-multilayer-polyline-symbol/index.html)
+* [PictureMarkerSymbolLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-picture-marker-symbol-layer/index.html)
+* [SolidFillSymbolLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-solid-fill-symbol-layer/index.html)
+* [SolidStrokeSymbolLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-solid-stroke-symbol-layer/index.html)
+* [VectorMarkerSymbolLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-vector-marker-symbol-layer/index.html)
 
 ## Tags
 

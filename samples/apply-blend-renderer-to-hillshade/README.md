@@ -24,10 +24,10 @@ Choose and adjust the altitude, azimuth, slope type and color ramp type settings
 
 ## Relevant API
 
-* BlendRenderer
-* ColorRamp
-* Raster
-* RasterLayer
+* [BlendRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-blend-renderer/index.html)
+* [ColorRamp](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-color-ramp/index.html)
+* [Raster](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-raster/index.html)
+* [RasterLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-raster-layer/index.html)
 
 ## Offline data
 

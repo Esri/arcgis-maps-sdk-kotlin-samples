@@ -27,11 +27,11 @@ Pick an operation, then tap on the map to perform the operation at that location
 
 ## Relevant API
 
-* Feature
-* FeatureEditResult
-* FeatureLayer
-* ServiceFeatureTable
-* ServiceGeodatabase
+* [Feature](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature/index.html)
+* [FeatureEditResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-feature-edit-result/index.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [ServiceFeatureTable](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-feature-table/index.html)
+* [ServiceGeodatabase](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-service-geodatabase/index.html)
 
 ## Additional information
 

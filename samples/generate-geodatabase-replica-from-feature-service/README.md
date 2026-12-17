@@ -22,10 +22,10 @@ Zoom to any extent. Then click the generate button to generate a geodatabase of 
 
 ## Relevant API
 
-* GenerateGeodatabaseJob
-* GenerateGeodatabaseParameters
-* Geodatabase
-* GeodatabaseSyncTask
+* [GenerateGeodatabaseJob](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geodatabase/-generate-geodatabase-job/index.html)
+* [GenerateGeodatabaseParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geodatabase/-generate-geodatabase-parameters/index.html)
+* [Geodatabase](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.data/-geodatabase/index.html)
+* [GeodatabaseSyncTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geodatabase/-geodatabase-sync-task/index.html)
 
 ## Additional information
 

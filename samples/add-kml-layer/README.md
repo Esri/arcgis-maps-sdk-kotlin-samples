@@ -21,8 +21,8 @@ Use the drop-down menu to select a source. A KML file from that source will be l
 
 ## Relevant API
 
-* KmlDataset
-* KmlLayer
+* [KmlDataset](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-dataset/index.html)
+* [KmlLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-kml-layer/index.html)
 
 ## Offline data
 

@@ -21,7 +21,7 @@ Use the spinner to browse different floor levels in the facility. Only the selec
 
 ## Relevant API
 
-* FloorManager
+* [FloorManager](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.floor/-floor-manager/index.html)
 
 ## About the data
 

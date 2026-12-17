@@ -24,8 +24,8 @@ NOTE: [Google Play Services for AR](https://play.google.com/store/apps/details?i
 
 ## Relevant API
 
-* ArcGISScene
-* TableTopSceneView
+* [ArcGISScene](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/index.html)
+* [TableTopSceneView](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.ar/-table-top-scene-view.html)
 
 ## Offline data
 

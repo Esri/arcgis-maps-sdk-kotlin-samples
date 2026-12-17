@@ -22,10 +22,10 @@ Wait for the map image layer to load. Tap the 'Change sublayer renderer' button 
 
 ## Relevant API
 
-* ArcGISMapImageLayer
-* ArcGISMapImageSublayer
-* ClassBreak
-* ClassBreaksRenderer
+* [ArcGISMapImageLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-arc-g-i-s-map-image-layer/index.html)
+* [ArcGISMapImageSublayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-arc-g-i-s-map-image-sublayer/index.html)
+* [ClassBreak](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-class-break/index.html)
+* [ClassBreaksRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-class-breaks-renderer/index.html)
 
 ## About the data
 

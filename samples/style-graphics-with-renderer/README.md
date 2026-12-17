@@ -22,20 +22,20 @@ Run the sample and view graphics for points, lines, and polygons, which are styl
 
 ## Relevant API
 
-* CubicBezierSegment
-* EllipticArcSegment
-* GeodesicEllipseParameters
-* Geometry
-* GeometryEngine
-* Graphic
-* GraphicsOverlay
-* MutablePart
-* PolygonBuilder
-* PolylineBuilder
-* SimpleFillSymbol
-* SimpleLineSymbol
-* SimpleMarkerSymbol
-* SimpleRenderer
+* [CubicBezierSegment](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-cubic-bezier-segment/index.html)
+* [EllipticArcSegment](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-elliptic-arc-segment/index.html)
+* [GeodesicEllipseParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geodesic-ellipse-parameters/index.html)
+* [Geometry](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry/index.html)
+* [GeometryEngine](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/index.html)
+* [Graphic](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphic/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
+* [MutablePart](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-mutable-part/index.html)
+* [PolygonBuilder](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-polygon-builder/index.html)
+* [PolylineBuilder](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-polyline-builder/index.html)
+* [SimpleFillSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-fill-symbol/index.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-line-symbol/index.html)
+* [SimpleMarkerSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-marker-symbol/index.html)
+* [SimpleRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-renderer/index.html)
 
 ## Additional information
 

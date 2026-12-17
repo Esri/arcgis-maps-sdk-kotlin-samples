@@ -18,7 +18,7 @@
         "upstream trace",
         "utility network",
         "validate consistency",
-        "FractionAlong",
+        "GeometryEngine.fractionAlong",
         "UtilityAssetType",
         "UtilityDomainNetwork",
         "UtilityElement",
@@ -37,7 +37,7 @@
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
-        "FractionAlong",
+        "GeometryEngine.fractionAlong",
         "UtilityAssetType",
         "UtilityDomainNetwork",
         "UtilityElement",

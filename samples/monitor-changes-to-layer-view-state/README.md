@@ -20,11 +20,11 @@ When the feature layer is loaded, pan and zoom around the map. Note how the `Lay
 
 ## Relevant API
 
-* GeoViewLayerViewStateChanged
-* Layer
-* LayerViewState
-* Map
-* MapView
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [GeoViewLayerViewStateChanged](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-geo-view/-geo-view-layer-view-state-changed/index.html)
+* [Layer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-layer/index.html)
+* [LayerViewState](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-layer-view-state/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
 
 ## About the data
 

@@ -20,8 +20,8 @@ Use the button to change the renderer on the feature layer. The original rendere
 
 ## Relevant API
 
-* FeatureLayer
-* SimpleRenderer
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [SimpleRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-renderer/index.html)
 
 ## About the data
 

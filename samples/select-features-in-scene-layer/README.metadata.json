@@ -14,20 +14,18 @@
         "query",
         "search",
         "select",
+        "ArcGISScene",
         "ArcGISSceneLayer",
-        "Scene",
         "SceneView",
-        "SceneViewProxy",
-        "SceneViewReader"
+        "SceneViewProxy"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
+        "ArcGISScene",
         "ArcGISSceneLayer",
-        "Scene",
         "SceneView",
-        "SceneViewProxy",
-        "SceneViewReader"
+        "SceneViewProxy"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/selectfeaturesinscenelayer/components/SelectFeaturesInSceneLayerViewModel.kt",

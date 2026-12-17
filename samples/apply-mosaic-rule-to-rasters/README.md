@@ -25,11 +25,11 @@ When the rasters are loaded, choose from a list of preset mosaic rules to apply 
 
 ## Relevant API
 
-* ImageServiceRaster
-* MosaicMethod
-* MosaicOperation
-* MosaicRule
-* RasterLayer
+* [ImageServiceRaster](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-image-service-raster/index.html)
+* [MosaicMethod](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-mosaic-method/index.html)
+* [MosaicOperation](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-mosaic-operation/index.html)
+* [MosaicRule](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-mosaic-rule/index.html)
+* [RasterLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-raster-layer/index.html)
 
 ## About the data
 

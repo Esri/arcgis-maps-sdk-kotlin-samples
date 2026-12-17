@@ -23,8 +23,8 @@ When you run the sample, you will be challenged for an ArcGIS Online login. Ente
 
 ## Relevant API
 
-* ArcGISMap
-* Portal
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [Portal](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.portal/-portal/index.html)
 
 ## Additional information
 

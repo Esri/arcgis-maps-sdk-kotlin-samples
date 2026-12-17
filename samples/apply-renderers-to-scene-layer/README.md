@@ -25,14 +25,14 @@ Wait for the scene layer to load. The original scene layer displays 3D textured 
 
 ## Relevant API
 
-* ArcGISSceneLayer
-* ClassBreaksRenderer
-* MaterialFillSymbolLayer
-* MultilayerMeshSymbol
-* SceneView
-* SimpleRenderer
-* SymbolLayerEdges3D
-* UniqueValueRenderer
+* [ArcGISSceneLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-arc-g-i-s-scene-layer/index.html)
+* [ClassBreaksRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-class-breaks-renderer/index.html)
+* [MaterialFillSymbolLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-material-fill-symbol-layer/index.html)
+* [MultilayerMeshSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-multilayer-mesh-symbol/index.html)
+* [SceneView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-view/index.html)
+* [SimpleRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-renderer/index.html)
+* [SymbolLayerEdges3D](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-symbol-layer-edges3-d/index.html)
+* [UniqueValueRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-unique-value-renderer/index.html)
 
 ## About the data
 

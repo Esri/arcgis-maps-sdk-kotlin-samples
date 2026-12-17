@@ -22,9 +22,9 @@ Tap on the features to prompt a popup that displays information about the featur
 
 ## Relevant API
 
-* ArcGISMap
-* IdentifyLayerResult
-* Popup
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-identify-layer-result/index.html)
+* [Popup](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.popup/-popup/index.html)
 
 ## About the data
 

@@ -20,8 +20,8 @@ The sample will load the KML file automatically. The data shown should refresh a
 
 ## Relevant API
 
-* KmlDataset
-* KmlLayer
+* [KmlDataset](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.kml/-kml-dataset/index.html)
+* [KmlLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-kml-layer/index.html)
 
 ## About the data
 

@@ -18,9 +18,9 @@ Click anywhere on the map. A Textview will display the clicked location's coordi
 
 ## Relevant API
 
-* GeometryEngine
-* Point
-* SpatialReference
+* [GeometryEngine](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/index.html)
+* [Point](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-point/index.html)
+* [SpatialReference](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-spatial-reference/index.html)
 
 ## Additional information
 

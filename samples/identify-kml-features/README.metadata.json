@@ -15,16 +15,16 @@
         "OGC",
         "weather",
         "IdentifyLayerResult",
-        "KMLLayer",
-        "KMLPlacemark",
+        "KmlLayer",
+        "KmlPlacemark",
         "MapViewProxy"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
         "IdentifyLayerResult",
-        "KMLLayer",
-        "KMLPlacemark",
+        "KmlLayer",
+        "KmlPlacemark",
         "MapViewProxy"
     ],
     "snippets": [

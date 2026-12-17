@@ -27,11 +27,11 @@ Select a map area from the Preplanned map areas list. The download progress will
 
 ## Relevant API
 
-* DownloadPreplannedOfflineMapJob
-* DownloadPreplannedOfflineMapParameters
-* DownloadPreplannedOfflineMapResult
-* OfflineMapTask
-* PreplannedMapArea
+* [DownloadPreplannedOfflineMapJob](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-download-preplanned-offline-map-job/index.html)
+* [DownloadPreplannedOfflineMapParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-download-preplanned-offline-map-parameters/index.html)
+* [DownloadPreplannedOfflineMapResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-download-preplanned-offline-map-result/index.html)
+* [OfflineMapTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-offline-map-task/index.html)
+* [PreplannedMapArea](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.offlinemaptask/-preplanned-map-area/index.html)
 
 ## About the data
 

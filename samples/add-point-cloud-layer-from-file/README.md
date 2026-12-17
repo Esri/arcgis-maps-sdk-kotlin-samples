@@ -21,7 +21,7 @@ The sample starts with a point cloud layer loaded and draped on top of a scene. 
 
 ## Relevant API
 
-* PointCloudLayer
+* [PointCloudLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-point-cloud-layer/index.html)
 
 ## Offline data
 

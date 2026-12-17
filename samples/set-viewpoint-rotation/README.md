@@ -20,8 +20,8 @@ Use the slider to rotate the map. If the map is not pointed north, the slider wi
 
 ## Relevant API
 
-* ArcGISMap
-* MapView
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
 
 ## Tags
 

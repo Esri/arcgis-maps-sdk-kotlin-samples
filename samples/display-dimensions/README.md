@@ -22,8 +22,8 @@ When the sample loads, it will automatically display the map containing dimensio
 
 ## Relevant API
 
-* DimensionLayer
-* MobileMapPackage
+* [DimensionLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-dimension-layer/index.html)
+* [MobileMapPackage](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-mobile-map-package/index.html)
 
 ## Offline data
 

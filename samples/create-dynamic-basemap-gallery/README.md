@@ -22,7 +22,7 @@ Press "Basemap" to display a gallery of all styles available in the basemap styl
 
 ## Relevant API
 
-* basemapgallery
+* [BasemapGallery](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.basemapgallery/-basemap-gallery.html)
 
 ## Additional information
 

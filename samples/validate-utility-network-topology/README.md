@@ -33,15 +33,15 @@ Select features to make edits and then use 'Apply' to send edits to the server.
 
 ## Relevant API
 
-* UtilityElement
-* UtilityElementTraceResult
-* UtilityNetwork
-* UtilityNetworkCapabilities
-* UtilityNetworkState
-* UtilityNetworkValidationJob
-* UtilityTraceConfiguration
-* UtilityTraceParameters
-* UtilityTraceResult
+* [UtilityElement](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-element/index.html)
+* [UtilityElementTraceResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-element-trace-result/index.html)
+* [UtilityNetwork](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network/index.html)
+* [UtilityNetworkCapabilities](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network-capabilities/index.html)
+* [UtilityNetworkState](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-network-state/index.html)
+* [UtilityNetworkValidationJob](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.utilitynetworks/-utility-network-validation-job/index.html)
+* [UtilityTraceConfiguration](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-configuration/index.html)
+* [UtilityTraceParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-parameters/index.html)
+* [UtilityTraceResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.utilitynetworks/-utility-trace-result/index.html)
 
 ## About the data
 

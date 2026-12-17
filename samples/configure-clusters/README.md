@@ -26,13 +26,13 @@ Interact with the controls to customize clustering feature reduction properties.
 
 ## Relevant API
 
-* AggregateGeoElement
-* ClassBreaksRenderer
-* FeatureLayer
-* FeatureReduction
-* GeoElement
-* IdentifyLayerResult
-* PopupViewer
+* [AggregateGeoElement](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.reduction/-aggregate-geo-element/index.html)
+* [ClassBreaksRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-class-breaks-renderer/index.html)
+* [FeatureLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-feature-layer/index.html)
+* [FeatureReduction](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.reduction/-feature-reduction/index.html)
+* [GeoElement](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-geo-element/index.html)
+* [IdentifyLayerResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-identify-layer-result/index.html)
+* [Popup](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.popup/-popup/index.html)
 
 ## About the data
 

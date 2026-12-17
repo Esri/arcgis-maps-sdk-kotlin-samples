@@ -21,9 +21,9 @@ Tap on the map. A planar and a geodesic buffer will be created at the tap locati
 
 ## Relevant API
 
-* GeometryEngine.buffer
-* GeometryEngine.bufferGeodetic
-* GraphicsOverlay
+* [GeometryEngine.bufferGeodeticOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/buffer-geodetic-or-null.html)
+* [GeometryEngine.bufferOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-geometry-engine/buffer-or-null.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
 
 ## Additional information
 

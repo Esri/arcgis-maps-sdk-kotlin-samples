@@ -18,9 +18,9 @@
         "ArcGISFeature.fetchAttachments",
         "Attachment.fetchData",
         "FeatureLayer",
+        "FeatureTable.updateFeature",
         "ServiceFeatureTable",
-        "ServiceFeatureTable.applyEdits",
-        "ServiceFeatureTable.updateFeature"
+        "ServiceFeatureTable.applyEdits"
     ],
     "language": "kotlin",
     "redirect_from": "",
@@ -29,9 +29,9 @@
         "ArcGISFeature.fetchAttachments",
         "Attachment.fetchData",
         "FeatureLayer",
+        "FeatureTable.updateFeature",
         "ServiceFeatureTable",
-        "ServiceFeatureTable.applyEdits",
-        "ServiceFeatureTable.updateFeature"
+        "ServiceFeatureTable.applyEdits"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/editfeatureattachments/MainActivity.kt",

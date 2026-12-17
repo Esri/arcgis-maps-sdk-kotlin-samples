@@ -20,9 +20,9 @@ Tap on the map to see a marker with the tapped location's coordinate formatted i
 
 ## Relevant API
 
-* CoordinateFormatter
-* CoordinateFormatter.LatitudeLongitudeFormat
-* CoordinateFormatter.UtmConversionMode
+* [CoordinateFormatter](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-coordinate-formatter/index.html)
+* [CoordinateFormatter.toLatitudeLongitudeOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-coordinate-formatter/to-latitude-longitude-or-null.html)
+* [CoordinateFormatter.toUtmOrNull](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.geometry/-coordinate-formatter/to-utm-or-null.html)
 
 ## Additional information
 

@@ -23,9 +23,9 @@ This sample takes a mobile scene package that was created in ArcGIS Pro, and dis
 
 ## Relevant API
 
-* ArcGISScene
-* MobileScenePackage
-* SceneView
+* [ArcGISScene](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-scene/index.html)
+* [MobileScenePackage](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-mobile-scene-package/index.html)
+* [SceneView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-scene-view/index.html)
 
 ## Offline data
 

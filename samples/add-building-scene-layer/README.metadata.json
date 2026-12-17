@@ -13,20 +13,20 @@
     "layers",
     "scene",
     "surface",
+    "ArcGISScene",
     "ArcGISTiledElevationSource",
     "BuildingSceneLayer",
     "BuildingSublayer",
-    "LocalSceneView",
-    "Scene"
+    "LocalSceneView"
   ],
   "language": "kotlin",
   "redirect_from": "",
   "relevant_apis": [
+    "ArcGISScene",
     "ArcGISTiledElevationSource",
     "BuildingSceneLayer",
     "BuildingSublayer",
-    "LocalSceneView",
-    "Scene"
+    "LocalSceneView"
   ],
   "snippets": [
     "src/main/java/com/esri/arcgismaps/sample/addbuildingscenelayer/MainActivity.kt",

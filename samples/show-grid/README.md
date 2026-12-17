@@ -23,14 +23,14 @@ Tap on the `Change Grid` button in the toolbar to open a settings view. You can 
 
 ## Relevant API
 
-* Grid
-* LatitudeLongitudeGrid
-* MapView
-* MgrsGrid
-* SimpleLineSymbol
-* TextSymbol
-* UsngGrid
-* UtmGrid
+* [Grid](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-grid/index.html)
+* [LatitudeLongitudeGrid](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-latitude-longitude-grid/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
+* [MgrsGrid](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-mgrs-grid/index.html)
+* [SimpleLineSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-simple-line-symbol/index.html)
+* [TextSymbol](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-text-symbol/index.html)
+* [UsngGrid](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-usng-grid/index.html)
+* [UtmGrid](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-utm-grid/index.html)
 
 ## Tags
 

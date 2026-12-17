@@ -15,24 +15,24 @@
         "rotation",
         "scene",
         "symbology",
-        "Graphic.Attributes",
+        "Graphic.attributes",
         "GraphicsOverlay",
-        "SceneProperties",
-        "SceneProperties.headingExpression",
-        "SceneProperties.pitchExpression",
-        "SimpleRenderer",
-        "SimpleRenderer.SceneProperties"
+        "Renderer.sceneProperties",
+        "RendererSceneProperties",
+        "RendererSceneProperties.headingExpression",
+        "RendererSceneProperties.pitchExpression",
+        "SimpleRenderer"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
-        "Graphic.Attributes",
+        "Graphic.attributes",
         "GraphicsOverlay",
-        "SceneProperties",
-        "SceneProperties.headingExpression",
-        "SceneProperties.pitchExpression",
-        "SimpleRenderer",
-        "SimpleRenderer.SceneProperties"
+        "Renderer.sceneProperties",
+        "RendererSceneProperties",
+        "RendererSceneProperties.headingExpression",
+        "RendererSceneProperties.pitchExpression",
+        "SimpleRenderer"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/applyscenepropertyexpressions/components/ApplyScenePropertyExpressionsViewModel.kt",

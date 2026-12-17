@@ -40,7 +40,7 @@ Toggle on the "Allow Camera Distance Interaction" switch to allow zooming in and
 
 ## Relevant API
 
-* OrbitGeoElementCameraController
+* [OrbitGeoElementCameraController](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-orbit-geo-element-camera-controller/index.html)
 
 ## Offline data
 

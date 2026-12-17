@@ -13,14 +13,14 @@
         "visualization",
         "WmsLayer",
         "WmsSublayer",
-        "WmsSublayerInfo"
+        "WmsSublayer.sublayerInfo"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
         "WmsLayer",
         "WmsSublayer",
-        "WmsSublayerInfo"
+        "WmsSublayer.sublayerInfo"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/applystyletowmslayer/components/ApplyStyleToWMSLayerViewModel.kt",

@@ -26,9 +26,9 @@ notice the viewpoint and scale of the linked overview map update automatically.
 
 ## Relevant API
 
-* ArcGISMap
-* MapView
-* OverviewMap
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
+* [OverviewMap](https://developers.arcgis.com/kotlin/toolkit-api-reference/arcgis-maps-kotlin-toolkit/com.arcgismaps.toolkit.geoviewcompose/-overview-map.html)
 
 ## About the data
 

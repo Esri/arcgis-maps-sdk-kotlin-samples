@@ -14,18 +14,18 @@
         "scene",
         "surface",
         "terrain",
-        "Scene",
+        "ArcGISScene",
+        "ArcGISScene.baseSurface",
         "Surface",
-        "baseSurface",
-        "elevationExaggeration"
+        "Surface.elevationExaggeration"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
-        "Scene",
+        "ArcGISScene",
+        "ArcGISScene.baseSurface",
         "Surface",
-        "baseSurface",
-        "elevationExaggeration"
+        "Surface.elevationExaggeration"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/applyterrainexaggeration/components/ApplyTerrainExaggerationViewModel.kt",

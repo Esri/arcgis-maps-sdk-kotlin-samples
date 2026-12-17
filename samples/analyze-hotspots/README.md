@@ -23,10 +23,10 @@ Tap on Analyze, and select a date from the "FROM" DatePicker and "TO" DatePicker
 
 ## Relevant API
 
-* GeoprocessingJob
-* GeoprocessingParameters
-* GeoprocessingResult
-* GeoprocessingTask
+* [GeoprocessingJob](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geoprocessing/-geoprocessing-job/index.html)
+* [GeoprocessingParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geoprocessing/-geoprocessing-parameters/index.html)
+* [GeoprocessingResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geoprocessing/-geoprocessing-result/index.html)
+* [GeoprocessingTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.geoprocessing/-geoprocessing-task/index.html)
 
 ## Additional information
 

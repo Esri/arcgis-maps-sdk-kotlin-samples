@@ -13,17 +13,17 @@
         "features",
         "rendering",
         "static",
+        "ArcGISScene",
         "FeatureLayer",
-        "FeatureLayer.RenderingMode",
-        "Scene",
+        "FeatureLayer.renderingMode",
         "SceneView"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
+        "ArcGISScene",
         "FeatureLayer",
-        "FeatureLayer.RenderingMode",
-        "Scene",
+        "FeatureLayer.renderingMode",
         "SceneView"
     ],
     "snippets": [

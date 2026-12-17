@@ -23,10 +23,10 @@ Click floating button "Play" to parse the provided NMEA sentences into a locatio
 
 ## Relevant API
 
-* Location
-* LocationDisplay
-* NmeaLocationDataSource
-* NmeaSatelliteInfo
+* [Location](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-location/index.html)
+* [LocationDisplay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-location-display/index.html)
+* [NmeaLocationDataSource](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-nmea-location-data-source/index.html)
+* [NmeaSatelliteInfo](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.location/-nmea-satellite-info/index.html)
 
 ## Offline data
 

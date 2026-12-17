@@ -15,19 +15,19 @@
         "locations",
         "orientation",
         "CustomLocationDataSource",
+        "CustomLocationDataSource.LocationProvider",
         "Location",
         "LocationDataSource",
-        "LocationDisplay",
-        "LocationProvider"
+        "LocationDisplay"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
         "CustomLocationDataSource",
+        "CustomLocationDataSource.LocationProvider",
         "Location",
         "LocationDataSource",
-        "LocationDisplay",
-        "LocationProvider"
+        "LocationDisplay"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/showdevicelocationusingfusedlocationdatasource/components/ShowDeviceLocationUsingFusedLocationDataSourceViewModel.kt",

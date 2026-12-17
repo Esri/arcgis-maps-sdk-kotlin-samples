@@ -45,22 +45,22 @@ Tap "STOPS" to add stops to find the route and display it. Tap "BARRIERS" to add
 
 ## Relevant API
 
-* DirectionManeuver
-* PolygonBarrier
-* Route
-* Route.DirectionManeuver
-* Route.RouteGeometry
-* RouteParameters.ClearPolygonBarriers
-* RouteParameters.FindBestSequence
-* RouteParameters.PreserveFirstStop
-* RouteParameters.PreserveLastStop
-* RouteParameters.ReturnDirections
-* RouteParameters.ReturnStops
-* RouteParameters.SetPolygonBarriers
-* RouteResult
-* RouteResult.Routes
-* RouteTask
-* Stop
+* [DirectionManeuver](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-direction-maneuver/index.html)
+* [PolygonBarrier](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-polygon-barrier/index.html)
+* [Route](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route/index.html)
+* [Route.directionManeuvers](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route/direction-maneuvers.html)
+* [Route.routeGeometry](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route/route-geometry.html)
+* [RouteParameters.clearPolygonBarriers](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/clear-polygon-barriers.html)
+* [RouteParameters.findBestSequence](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/find-best-sequence.html)
+* [RouteParameters.preserveFirstStop](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/preserve-first-stop.html)
+* [RouteParameters.preserveLastStop](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/preserve-last-stop.html)
+* [RouteParameters.returnDirections](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/return-directions.html)
+* [RouteParameters.returnStops](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/return-stops.html)
+* [RouteParameters.setPolygonBarriers](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-parameters/set-polygon-barriers.html)
+* [RouteResult](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-result/index.html)
+* [RouteResult.routes](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-result/routes.html)
+* [RouteTask](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-route-task/index.html)
+* [Stop](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.tasks.networkanalysis/-stop/index.html)
 
 ## About the data
 

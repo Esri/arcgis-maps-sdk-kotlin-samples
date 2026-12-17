@@ -20,9 +20,9 @@ Once the layer loads, the toggle button will be enabled. Click it to toggle betw
 
 ## Relevant API
 
-* WmsLayer
-* WmsSublayer
-* WmsSublayerInfo
+* [WmsLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-wms-layer/index.html)
+* [WmsSublayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-wms-sublayer/index.html)
+* [WmsSublayer.sublayerInfo](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-wms-sublayer/sublayer-info.html)
 
 ## About the data
 

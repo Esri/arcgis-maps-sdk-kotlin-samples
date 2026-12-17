@@ -10,15 +10,15 @@
         "background",
         "grid",
         "map",
+        "ArcGISMap",
         "BackgroundGrid",
-        "Map",
         "MapView"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
+        "ArcGISMap",
         "BackgroundGrid",
-        "Map",
         "MapView"
     ],
     "snippets": [

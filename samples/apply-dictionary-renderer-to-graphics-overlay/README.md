@@ -26,9 +26,9 @@ Run the sample and view the military symbols on the map.
 
 ## Relevant API
 
-* DictionaryRenderer
-* DictionarySymbolStyle
-* GraphicsOverlay
+* [DictionaryRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-dictionary-renderer/index.html)
+* [DictionarySymbolStyle](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology/-dictionary-symbol-style/index.html)
+* [GraphicsOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-graphics-overlay/index.html)
 
 ## Offline data
 

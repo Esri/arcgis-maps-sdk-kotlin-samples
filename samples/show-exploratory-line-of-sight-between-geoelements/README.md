@@ -26,9 +26,9 @@ The taxi will be highlighted and blinking when it is visible. A red segment on t
 
 ## Relevant API
 
-* AnalysisOverlay
-* ExploratoryGeoElementLineOfSight
-* ExploratoryLineOfSightTargetVisibility
+* [AnalysisOverlay](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-analysis-overlay/index.html)
+* [ExploratoryGeoElementLineOfSight](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.interactive/-exploratory-geo-element-line-of-sight/index.html)
+* [ExploratoryLineOfSightTargetVisibility](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.analysis.interactive/-exploratory-line-of-sight-target-visibility/index.html)
 
 ## Offline data
 

@@ -28,14 +28,14 @@ Then configure the parameters.
 
 ## Relevant API
 
-* ColorRamp
-* MinMaxStretchParameters
-* PercentClipStretchParameters
-* Raster
-* RasterLayer
-* StandardDeviationStretchParameters
-* StretchParameters
-* StretchRenderer
+* [ColorRamp](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-color-ramp/index.html)
+* [MinMaxStretchParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-min-max-stretch-parameters/index.html)
+* [PercentClipStretchParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-percent-clip-stretch-parameters/index.html)
+* [Raster](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.raster/-raster/index.html)
+* [RasterLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-raster-layer/index.html)
+* [StandardDeviationStretchParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-standard-deviation-stretch-parameters/index.html)
+* [StretchParameters](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-stretch-parameters/index.html)
+* [StretchRenderer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.symbology.raster/-stretch-renderer/index.html)
 
 ## Offline data
 

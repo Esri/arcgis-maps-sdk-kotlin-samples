@@ -14,12 +14,12 @@
         "symbol",
         "text",
         "visual impairment",
-        "GeoView.UseSystemTextScale"
+        "GeoView.useSystemTextScale"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
-        "GeoView.UseSystemTextScale"
+        "GeoView.useSystemTextScale"
     ],
     "snippets": [
         "src/main/java/com/esri/arcgismaps/sample/updatelabelsandsymbolstoscaleforvisualaccessibility/components/UpdateLabelsAndSymbolsToScaleForVisualAccessibilityViewModel.kt",

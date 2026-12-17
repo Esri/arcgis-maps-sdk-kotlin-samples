@@ -20,8 +20,8 @@ The sample loads a scene with underground features. Pan and zoom to explore the 
 
 ## Relevant API
 
-* NavigationConstraint
-* Surface
+* [NavigationConstraint](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-navigation-constraint/index.html)
+* [Surface](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-surface/index.html)
 
 ## About the data
 

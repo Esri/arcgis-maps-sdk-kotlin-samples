@@ -17,21 +17,21 @@
         "keyboard",
         "navigation",
         "selection",
+        "ArcGISMap",
         "Envelope",
         "FeatureLayer",
         "Graphic",
         "GraphicsOverlay",
-        "Map",
         "MapView"
     ],
     "language": "kotlin",
     "redirect_from": "",
     "relevant_apis": [
+        "ArcGISMap",
         "Envelope",
         "FeatureLayer",
         "Graphic",
         "GraphicsOverlay",
-        "Map",
         "MapView"
     ],
     "snippets": [

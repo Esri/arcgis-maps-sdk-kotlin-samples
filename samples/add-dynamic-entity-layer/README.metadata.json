@@ -21,8 +21,8 @@
         "ArcGISStreamService",
         "ArcGISStreamServiceFilter",
         "DynamicEntity",
+        "DynamicEntityDataSourcePurgeOptions",
         "DynamicEntityLayer",
-        "DynamicEntityPurgeOptions",
         "TrackDisplayProperties"
     ],
     "language": "kotlin",
@@ -31,8 +31,8 @@
         "ArcGISStreamService",
         "ArcGISStreamServiceFilter",
         "DynamicEntity",
+        "DynamicEntityDataSourcePurgeOptions",
         "DynamicEntityLayer",
-        "DynamicEntityPurgeOptions",
         "TrackDisplayProperties"
     ],
     "snippets": [

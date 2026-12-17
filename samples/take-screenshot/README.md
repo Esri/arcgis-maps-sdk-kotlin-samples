@@ -22,7 +22,7 @@ Pan and zoom to find an interesting location, then use the button to take a scre
 
 ## Relevant API
 
-* MapView
+* [MapView](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.view/-map-view/index.html)
 
 ## Tags
 

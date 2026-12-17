@@ -21,8 +21,8 @@ Open the sample and view the map image layer. As you navigate the map, the layer
 
 ## Relevant API
 
-* ArcGISMap
-* ArcGISMapImageLayer
+* [ArcGISMap](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping/-arc-g-i-s-map/index.html)
+* [ArcGISMapImageLayer](https://developers.arcgis.com/kotlin/api-reference/arcgis-maps-kotlin/com.arcgismaps.mapping.layers/-arc-g-i-s-map-image-layer/index.html)
 
 ## Tags
 
