@@ -1,7 +1,7 @@
 [versions]
 
 # ArcGIS Maps SDK for Kotlin version
-arcgisMapsKotlinVersion = "300.3.0-5164"
+arcgisMapsKotlinVersion = "300.3.0-5181"
 
 ### Android versions
 androidGradlePlugin = "9.3.2"
@@ -45,6 +45,9 @@ versionCode = "3003000"
 versionName = "300.3.0"
 minSdk = "29"
 targetSdk = "37"
+compileSdk = "37"
+# Omit compileSdkMinor or set to 0 when building against the base release.
+compileSdkMinor = "1"
 
 ### Third party libraries
 arcore = "1.54.0"

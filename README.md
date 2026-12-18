@@ -15,7 +15,7 @@ ArcGIS Maps SDK for Kotlin v300.3.0 samples.  The `main` branch of this reposito
 
 ## Prerequisites
 
-* The samples are building with `targetSdk 37`
+* Android SDK Platform 37.1 is required to build the samples (`compileSdk 37.1`, `targetSdk 37`).
 * [Android Studio](http://developer.android.com/sdk/index.html)
 * [An ArcGIS Developers API key](https://developers.arcgis.com/kotlin/get-started/#3-get-an-api-key)
 
