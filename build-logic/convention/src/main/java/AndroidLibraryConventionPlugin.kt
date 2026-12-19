@@ -16,7 +16,6 @@ class AndroidLibraryConventionPlugin : Plugin<Project> {
 
             extensions.configure<LibraryExtension> {
                 configureKotlinAndroid(this)
-                compileSdk = libs.findVersion("targetSdk").get().toString().toInt()
                 defaultConfig {
                     vectorDrawables {
                         useSupportLibrary = true
