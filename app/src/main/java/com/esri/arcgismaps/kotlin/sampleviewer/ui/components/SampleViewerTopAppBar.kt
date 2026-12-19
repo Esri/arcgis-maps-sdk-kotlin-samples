@@ -26,6 +26,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
+import androidx.compose.foundation.layout.RowScope
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.tooling.preview.Preview
@@ -37,7 +38,11 @@ import com.esri.arcgismaps.sample.sampleslib.theme.SampleAppTheme
  */
 @Composable
 @OptIn(ExperimentalMaterial3Api::class)
-fun SampleViewerTopAppBar(title: String, onBackPressed: () -> Unit) {
+fun SampleViewerTopAppBar(
+    title: String,
+    onBackPressed: () -> Unit,
+    actions: @Composable RowScope.() -> Unit = {}
+) {
     TopAppBar(
         title = {
             Text(
@@ -57,7 +62,8 @@ fun SampleViewerTopAppBar(title: String, onBackPressed: () -> Unit) {
                     contentDescription = stringResource(R.string.backButton)
                 )
             }
-        }
+        },
+        actions = actions
     )
 }
 
