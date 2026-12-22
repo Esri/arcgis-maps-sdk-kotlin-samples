@@ -34,6 +34,8 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.outlined.CloudDownload
 import androidx.compose.material3.BasicAlertDialog
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
@@ -68,7 +70,10 @@ import java.util.Calendar
  * Showcase information about the application.
  */
 @Composable
-fun AboutScreen(onBackPressed: () -> Unit) {
+fun AboutScreen(
+    onBackPressed: () -> Unit,
+    onNavigateToDownloads: () -> Unit
+) {
     Scaffold(
         modifier = Modifier
             .fillMaxSize(),
@@ -76,12 +81,15 @@ fun AboutScreen(onBackPressed: () -> Unit) {
         containerColor = MaterialTheme.colorScheme.background,
         contentColor = MaterialTheme.colorScheme.onBackground
     ) { innerPadding ->
-        AboutContent(Modifier.padding(innerPadding))
+        AboutContent(
+            modifier = Modifier.padding(innerPadding),
+            onNavigateToDownloads = onNavigateToDownloads
+        )
     }
 }
 
 @Composable
-fun AboutContent(modifier: Modifier) {
+fun AboutContent(modifier: Modifier, onNavigateToDownloads: () -> Unit) {
     Column(
         modifier
             .fillMaxSize()
@@ -94,12 +102,42 @@ fun AboutContent(modifier: Modifier) {
             verticalArrangement = Arrangement.spacedBy(20.dp)
         ) {
             TitleAndCopyrightSection()
+            DownloadsSection(onClick = onNavigateToDownloads)
             VersionsSection()
             PoweredBySection()
             EsriCommunitySection()
             GithubSection()
             ApiDetailsSection()
         }
+    }
+}
+
+@Composable
+private fun DownloadsSection(onClick: () -> Unit) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(8.dp))
+            .background(MaterialTheme.colorScheme.surfaceContainer)
+            .clickable(onClick = onClick)
+            .padding(horizontal = 16.dp, vertical = 12.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(16.dp)
+    ) {
+        Icon(
+            imageVector = Icons.Outlined.CloudDownload,
+            contentDescription = null,
+            tint = MaterialTheme.colorScheme.onSurface
+        )
+        Text(
+            text = "Downloads",
+            modifier = Modifier.weight(1f),
+            style = MaterialTheme.typography.titleSmall
+        )
+        Icon(
+            painter = painterResource(id = R.drawable.keyboard_arrow_right),
+            contentDescription = stringResource(R.string.forward_button)
+        )
     }
 }
 
@@ -509,5 +547,7 @@ private fun ApiDetailsSection() {
 @Preview(uiMode = Configuration.UI_MODE_NIGHT_YES, showBackground = true)
 @Composable
 fun PreviewAboutScreen() {
-    SampleAppTheme { AboutScreen {} }
+    SampleAppTheme {
+        AboutScreen(onBackPressed = {}, onNavigateToDownloads = {})
+    }
 }
