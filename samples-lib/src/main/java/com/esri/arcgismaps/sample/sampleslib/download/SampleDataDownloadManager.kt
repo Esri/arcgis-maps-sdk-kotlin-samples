@@ -70,7 +70,7 @@ internal data class DownloadProgress(
  *
  * Downloads continue when a screen is closed, but do not survive process death.
  */
-class SampleDownloadManager private constructor(context: Context) {
+class SampleDataDownloadManager private constructor(context: Context) {
 
     private val appContext = context.applicationContext
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO) // Avoid failing task interfere with downloading job
@@ -449,11 +449,11 @@ class SampleDownloadManager private constructor(context: Context) {
         private const val MANIFEST_DIRECTORY = "sample_download_metadata"
 
         @Volatile
-        private var instance: SampleDownloadManager? = null
+        private var instance: SampleDataDownloadManager? = null
 
-        fun getInstance(context: Context): SampleDownloadManager =
+        fun getInstance(context: Context): SampleDataDownloadManager =
             instance ?: synchronized(this) {
-                instance ?: SampleDownloadManager(context.applicationContext).also { instance = it }
+                instance ?: SampleDataDownloadManager(context.applicationContext).also { instance = it }
             }
     }
 }

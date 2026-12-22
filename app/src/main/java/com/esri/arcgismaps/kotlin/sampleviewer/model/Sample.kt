@@ -26,7 +26,7 @@ import com.arcgismaps.toolkit.authentication.AuthenticatorState
 import com.esri.arcgismaps.kotlin.sampleviewer.BuildConfig
 import com.esri.arcgismaps.sample.sampleslib.download.DownloadUiState
 import com.esri.arcgismaps.sample.sampleslib.download.DownloaderActivity
-import com.esri.arcgismaps.sample.sampleslib.download.SampleDownloadManager
+import com.esri.arcgismaps.sample.sampleslib.download.SampleDataDownloadManager
 import kotlinx.serialization.Serializable
 
 /**
@@ -143,7 +143,7 @@ suspend fun Sample.start(context: Context) {
         // sample does not require download
         true
     } else {
-        val downloadManager = SampleDownloadManager.getInstance(sampleViewerActivity)
+        val downloadManager = SampleDataDownloadManager.getInstance(sampleViewerActivity)
         downloadManager.refreshStatus(mainActivity, name, metadata.offlineDataIDs)
         downloadManager.statuses.value[mainActivity] == DownloadUiState.Downloaded
     }

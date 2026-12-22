@@ -24,7 +24,7 @@ import com.esri.arcgismaps.kotlin.sampleviewer.model.Sample.Companion.loadReadMe
 import com.esri.arcgismaps.kotlin.sampleviewer.model.Sample.Companion.loadScreenshot
 import com.esri.arcgismaps.kotlin.sampleviewer.model.room.AppDatabase
 import com.esri.arcgismaps.kotlin.sampleviewer.model.room.Converters
-import com.esri.arcgismaps.sample.sampleslib.download.SampleDownloadManager
+import com.esri.arcgismaps.sample.sampleslib.download.SampleDataDownloadManager
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -105,7 +105,7 @@ object DefaultSampleInfoRepository : SampleInfoRepository {
             }
 
             // refresh the status of download data
-            val downloadManager = SampleDownloadManager.getInstance(context)
+            val downloadManager = SampleDataDownloadManager.getInstance(context)
             getAllSamples().first()
                 .filter { it.metadata.offlineDataIDs.isNotEmpty() }
                 .forEach { sample ->

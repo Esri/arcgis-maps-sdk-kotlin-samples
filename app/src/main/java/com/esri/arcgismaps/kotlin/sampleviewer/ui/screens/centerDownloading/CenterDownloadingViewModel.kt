@@ -22,7 +22,7 @@ import androidx.lifecycle.viewModelScope
 import com.esri.arcgismaps.kotlin.sampleviewer.model.DefaultSampleInfoRepository
 import com.esri.arcgismaps.kotlin.sampleviewer.model.Sample
 import com.esri.arcgismaps.sample.sampleslib.download.DownloadUiState
-import com.esri.arcgismaps.sample.sampleslib.download.SampleDownloadManager
+import com.esri.arcgismaps.sample.sampleslib.download.SampleDataDownloadManager
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -37,7 +37,7 @@ internal data class SampleDownloadEntry(
 
 internal class CenterDownloadingViewModel(application: Application) : AndroidViewModel(application) {
 
-    private val downloadManager = SampleDownloadManager.getInstance(application)
+    private val downloadManager = SampleDataDownloadManager.getInstance(application)
     val queueStatuses = downloadManager.currentDownloadBatchStatuses
 
     // Get all samples with downloadable data

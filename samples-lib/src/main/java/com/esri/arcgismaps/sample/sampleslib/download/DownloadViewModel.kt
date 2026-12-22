@@ -21,13 +21,10 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.lifecycle.viewModelScope
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
-import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
-import kotlinx.coroutines.flow.receiveAsFlow
 import kotlinx.coroutines.launch
-import java.io.File
 
 sealed interface DownloadUiState {
     data object NotDownloaded : DownloadUiState
@@ -44,7 +41,7 @@ sealed interface DownloadUiState {
 
 internal class DownloadViewModel(application: Application) : AndroidViewModel(application) {
 
-    private val downloadManager = SampleDownloadManager.getInstance(application)
+    private val downloadManager = SampleDataDownloadManager.getInstance(application)
     private val _uiState = MutableStateFlow<DownloadUiState>(
         DownloadUiState.WaitingForConfiguration
     )
