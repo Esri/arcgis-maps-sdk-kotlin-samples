@@ -14,7 +14,7 @@
  *
  */
 
-package com.esri.arcgismaps.kotlin.sampleviewer.ui.screens.centerDownloading
+package com.esri.arcgismaps.kotlin.sampleviewer.ui.screens.downloads
 
 import android.app.Application
 import androidx.lifecycle.AndroidViewModel

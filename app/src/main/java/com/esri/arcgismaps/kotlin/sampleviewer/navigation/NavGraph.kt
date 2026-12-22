@@ -33,7 +33,7 @@ import androidx.navigation.navArgument
 import com.esri.arcgismaps.kotlin.sampleviewer.model.DefaultSampleInfoRepository
 import com.esri.arcgismaps.kotlin.sampleviewer.model.SampleCategory
 import com.esri.arcgismaps.kotlin.sampleviewer.ui.screens.about.AboutScreen
-import com.esri.arcgismaps.kotlin.sampleviewer.ui.screens.centerDownloading.CenterDownloadingScreen
+import com.esri.arcgismaps.kotlin.sampleviewer.ui.screens.downloads.CenterDownloadingScreen
 import com.esri.arcgismaps.kotlin.sampleviewer.ui.screens.codePager.SampleInfoScreen
 import com.esri.arcgismaps.kotlin.sampleviewer.ui.screens.home.HomeCategoryScreen
 import com.esri.arcgismaps.kotlin.sampleviewer.ui.screens.sampleList.SampleListScreen
@@ -56,7 +56,6 @@ internal fun NavGraph() {
             HomeCategoryScreen(
                 onNavigateToSearch = { navController.navigate(Routes.SEARCH_SCREEN) },
                 onNavigateToAbout = { navController.navigate(Routes.ABOUT_SCREEN) },
-                onNavigateToDownloads = { navController.navigate(Routes.DOWNLOAD_CENTER_SCREEN) },
                 onNavigateToCategory = { navController.navigate(Routes.createCategoryRoute(it)) }
             )
         }
@@ -66,7 +65,10 @@ internal fun NavGraph() {
         }
 
         composable(Routes.ABOUT_SCREEN) {
-            AboutScreen(onBackPressed = { navController.pop() })
+            AboutScreen(
+                onBackPressed = { navController.pop() },
+                onNavigateToDownloads = { navController.navigate(Routes.DOWNLOAD_CENTER_SCREEN) }
+            )
         }
 
         composable(
