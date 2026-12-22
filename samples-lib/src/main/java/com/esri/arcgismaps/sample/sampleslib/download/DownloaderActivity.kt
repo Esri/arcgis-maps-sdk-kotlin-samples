@@ -32,6 +32,7 @@ import kotlinx.coroutines.launch
 
 class DownloaderActivity : ComponentActivity() {
 
+    // Create one ViewModel tied to the Activity lifecycle
     private val downloadViewModel: DownloadViewModel by viewModels()
     private var mainActivity: Intent? = null
 
@@ -65,8 +66,8 @@ class DownloaderActivity : ComponentActivity() {
             SampleAppTheme {
                 val uiState by downloadViewModel.uiState.collectAsState()
 
-                LaunchedEffect(Unit) {
-                    downloadViewModel.launchSample.collect {
+                LaunchedEffect(uiState) {
+                    if (uiState == DownloadUiState.Downloaded) {
                         mainActivity?.let { intent ->
                             startActivity(Intent(intent))
                             finish()

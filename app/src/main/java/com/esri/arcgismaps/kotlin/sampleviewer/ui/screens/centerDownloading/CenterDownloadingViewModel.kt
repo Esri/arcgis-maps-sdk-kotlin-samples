@@ -38,7 +38,7 @@ internal data class SampleDownloadEntry(
 internal class CenterDownloadingViewModel(application: Application) : AndroidViewModel(application) {
 
     private val downloadManager = SampleDownloadManager.getInstance(application)
-    val queueStatuses = downloadManager.queueStatuses
+    val queueStatuses = downloadManager.currentDownloadBatchStatuses
 
     // Get all samples with downloadable data
     val entries: StateFlow<List<SampleDownloadEntry>> = combine(

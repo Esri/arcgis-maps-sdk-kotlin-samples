@@ -50,9 +50,6 @@ internal class DownloadViewModel(application: Application) : AndroidViewModel(ap
     )
     val uiState: StateFlow<DownloadUiState> = _uiState.asStateFlow()
 
-    private val launchEvents = Channel<Unit>(Channel.BUFFERED)
-    val launchSample = launchEvents.receiveAsFlow()
-
     private var sampleId: String? = null
     private var sampleName: String? = null
     private var itemIds: List<String> = emptyList()
@@ -81,7 +78,6 @@ internal class DownloadViewModel(application: Application) : AndroidViewModel(ap
         downloadJob = viewModelScope.launch {
             try {
                 downloadManager.requestDownload(id, name, itemIds).await()
-                launchEvents.send(Unit)
             } catch (cancellation: CancellationException) {
                 throw cancellation
             } catch (exception: Exception) {
