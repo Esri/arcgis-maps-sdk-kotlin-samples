@@ -73,9 +73,15 @@ internal data class DownloadProgress(
 class SampleDataDownloadManager private constructor(context: Context) {
 
     private val appContext = context.applicationContext
-    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO) // Avoid failing task interfere with downloading job
-    private val queue = Semaphore(1)// limit number of Downloads / Deletions
-    private val completionMutex = Mutex()// Mutex for refresh, completion, deletion
+
+    // Avoid failing task interfere with downloading job
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+
+    // limit number of Downloads / Deletions
+    private val queue = Semaphore(1)
+
+    // Mutex for refresh, completion, deletion
+    private val completionMutex = Mutex()
     private val lock = Any()
     private val jobs = mutableMapOf<String, Deferred<Unit>>()
     private var completionChecker: (String, List<String>, File) -> Boolean = ::isComplete
@@ -90,10 +96,13 @@ class SampleDataDownloadManager private constructor(context: Context) {
     fun requestDownload(sampleId: String, sampleName: String, itemIds: List<String>): Deferred<Unit> {
         require(itemIds.isNotEmpty()) { "A sample download requires at least one item ID." }
 
-        synchronized(lock) { // prevent multiple threads modifying jobs map
-            jobs[sampleId]?.takeIf { !it.isActive }?.let { return it } // if requested job exists and not Completed, avoid queueing duplicate job
+        // prevent multiple threads modifying jobs map
+        synchronized(lock) {
+            // if requested job exists and not Completed, avoid queueing duplicate job
+            jobs[sampleId]?.takeIf { !it.isActive }?.let { return it }
 
-            if (jobs.values.none { it.isActive }) { // if no jobs in the queue, reset the current download batch status
+            // if no jobs in the queue, reset the current download batch status
+            if (jobs.values.none { it.isActive }) {
                 _currentDownloadBatchStatuses.value = emptyMap()
             }
             updateDownloadStatus(sampleId, DownloadUiState.Queued)
@@ -103,7 +112,8 @@ class SampleDataDownloadManager private constructor(context: Context) {
             val job = scope.async(start = CoroutineStart.LAZY) {
                 val currentJob = currentCoroutineContext()[Job]
                 try {
-                    queue.withPermit { // For now only one job is allow to run
+                    // For now only one job is allow to run
+                    queue.withPermit {
 
                         // Use Mutex to ensure the data integrity
                         val isAlreadyComplete = completionMutex.withLock {
@@ -191,7 +201,8 @@ class SampleDataDownloadManager private constructor(context: Context) {
         val state = _statuses.value[sampleId]
         if (state is DownloadUiState.Downloading || state == DownloadUiState.Queued) return
 
-        withContext(Dispatchers.IO) { //Moves the disk check to a suitable background dispatcher.
+        //Moves the disk check to a suitable background dispatcher.
+        withContext(Dispatchers.IO) {
             completionMutex.withLock {
                 val complete = completionChecker(sampleId, itemIds, getDataFile(sampleName))
                 synchronized(lock) {
@@ -365,7 +376,9 @@ class SampleDataDownloadManager private constructor(context: Context) {
         }
     }
 
-    // Once the download completes, put the staging files to final destination before deleting it
+    /**
+     * Once the download completes, put the staging files to final destination before deleting it
+     */
     private fun replaceDestination(stagingFolder: File, destinationFolder: File) {
         if (destinationFolder.exists()) {
             FileUtils.deleteDirectory(destinationFolder)
@@ -377,7 +390,9 @@ class SampleDataDownloadManager private constructor(context: Context) {
     }
 
 
-    // Save the downloaded data info into manifest for future reference
+    /**
+     * Save the downloaded data info into manifest for future reference
+     */
     private fun saveCompletion(sampleId: String, itemIds: List<String>, destination: File) {
         val root = destination.canonicalFile
         val files = JSONArray()
@@ -406,7 +421,7 @@ class SampleDataDownloadManager private constructor(context: Context) {
         check(temporarySampleMetadata.renameTo(sampleMetadata)) { "Unable to publish sample download manifest." }
     }
 
-    /*
+    /**
         * Check if one sample already have downloaded data
         * check if the itemId matches the recorded id in manifest
         * check if the downloaded file is in designated place
