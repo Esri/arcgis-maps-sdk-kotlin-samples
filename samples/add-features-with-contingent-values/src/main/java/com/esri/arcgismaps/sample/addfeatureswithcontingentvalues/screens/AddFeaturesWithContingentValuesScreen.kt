@@ -32,6 +32,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExposedDropdownMenu
 import androidx.compose.material3.ExposedDropdownMenuAnchorType
 import androidx.compose.material3.ExposedDropdownMenuBox
 import androidx.compose.material3.HorizontalDivider
@@ -41,6 +42,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.rememberModalBottomSheetState
@@ -211,12 +213,18 @@ fun BottomSheetContents(
             Text(text = if (bufferSize > 0) bufferSize.toString() else "")
         }
 
+        val state = remember(bufferRange) {
+            SliderState(
+                value = bufferSize.toFloat(),
+                steps = bufferRange.last - bufferRange.first,
+                trackRange = bufferRange.first.toFloat()..bufferRange.last.toFloat()
+            )
+        }
+        state.value = bufferSize.toFloat()
         Slider(
             modifier = Modifier.padding(horizontal = 12.dp),
             enabled = bufferRange.first != bufferRange.last,
-            value = bufferSize.toFloat(),
-            valueRange = bufferRange.first.toFloat()..bufferRange.last.toFloat(),
-            steps = (bufferRange.last - bufferRange.first),
+            state = state,
             onValueChange = { bufferSize = it.roundToInt() },
             onValueChangeFinished = { onBufferSizeSelected(bufferSize) },
             track = { sliderState ->

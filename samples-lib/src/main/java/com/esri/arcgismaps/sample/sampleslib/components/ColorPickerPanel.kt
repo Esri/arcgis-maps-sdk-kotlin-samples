@@ -37,6 +37,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Slider
 import androidx.compose.material3.SliderDefaults
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -210,10 +211,11 @@ private fun LabeledSlider(
             )
         }
 
+        val state = remember(valueRange) { SliderState(value = value, trackRange = valueRange) }
+        state.value = value
         Slider(
-            value = value,
+            state = state,
             onValueChange = onValueChange,
-            valueRange = valueRange,
             colors = SliderDefaults.colors(
                 thumbColor = thumbColor,
                 activeTrackColor = Color.Transparent,
