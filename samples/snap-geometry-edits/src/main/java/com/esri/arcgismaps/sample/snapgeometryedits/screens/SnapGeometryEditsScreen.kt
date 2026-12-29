@@ -23,7 +23,8 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.SheetValue
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.remember
@@ -50,7 +51,7 @@ fun MainScreen(sampleName: String) {
     val mapViewModel = remember { SnapGeometryEditsViewModel(sampleApplication, sampleCoroutineScope) }
     // the collection of graphics overlays used by the MapView
     val graphicsOverlayCollection = listOf(mapViewModel.graphicsOverlay)
-    val bottomSheetState = rememberModalBottomSheetState()
+    val bottomSheetState = rememberBottomSheetState(initialValue = SheetValue.Hidden)
 
 
     Scaffold(

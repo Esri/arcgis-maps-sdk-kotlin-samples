@@ -28,11 +28,13 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Alignment.Companion.CenterHorizontally
 import androidx.compose.ui.Modifier
@@ -140,12 +142,13 @@ fun DynamicEntityLayerProperties(
                             text = observationsPerTrack.roundToInt().toString()
                         )
                     }
+                    val sliderState = remember { SliderState(trackRange = 1f..16f) }
+                    sliderState.value = observationsPerTrack
                     Slider(
-                        value = observationsPerTrack,
+                        state = sliderState,
                         onValueChange = {
                             onObservationsChanged(it)
-                        },
-                        valueRange = 1f..16f
+                        }
                     )
                 }
                 HorizontalDivider(thickness = 0.5.dp)

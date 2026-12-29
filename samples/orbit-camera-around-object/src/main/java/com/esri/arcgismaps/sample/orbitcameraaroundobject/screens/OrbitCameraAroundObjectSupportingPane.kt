@@ -26,10 +26,12 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RadioButton
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
@@ -93,11 +95,12 @@ fun CameraSlider(
                 style = MaterialTheme.typography.titleMedium
             )
         }
+        val sliderState = remember(sliderRangeValue) { SliderState(trackRange = sliderRangeValue) }
+        sliderState.value = sliderValue
         Slider(
             modifier = Modifier.fillMaxWidth(),
-            value = sliderValue,
-            onValueChange = onSliderValueChanged,
-            valueRange = sliderRangeValue
+            state = sliderState,
+            onValueChange = onSliderValueChanged
         )
     }
 }

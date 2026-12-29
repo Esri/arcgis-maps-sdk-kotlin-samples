@@ -26,9 +26,11 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.style.TextAlign
@@ -134,10 +136,11 @@ private fun SliderRow(
                 textAlign = TextAlign.End
             )
         }
+        val sliderState = remember(valueRange) { SliderState(trackRange = valueRange) }
+        sliderState.value = value
         Slider(
-            value = value,
-            onValueChange = onValueChange,
-            valueRange = valueRange
+            state = sliderState,
+            onValueChange = onValueChange
         )
     }
 }

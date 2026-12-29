@@ -40,11 +40,13 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextField
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
@@ -73,7 +75,10 @@ import kotlin.math.roundToInt
 fun AnimateImagesWithImageOverlayScreen(sampleName: String) {
     val sceneViewModel: AnimateImagesWithImageOverlayViewModel = viewModel()
     // Set up the bottom sheet controls
-    val controlsBottomSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val controlsBottomSheetState = rememberBottomSheetState(
+        initialValue = SheetValue.Hidden,
+        enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded)
+    )
     var isBottomSheetVisible by remember { mutableStateOf(false) }
     LaunchedEffect(isBottomSheetVisible) {
         when {
@@ -175,13 +180,14 @@ private fun ImageOverlayMenu(
         }
 
         // Opacity Slider
+        val sliderState = remember { SliderState(trackRange = 0f..1.0f) }
+        sliderState.value = opacity
         Slider(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 24.dp),
-            value = opacity,
-            onValueChange = { onOpacityChanged(it) },
-            valueRange = 0f..1.0f
+            state = sliderState,
+            onValueChange = { onOpacityChanged(it) }
         )
 
         Row(

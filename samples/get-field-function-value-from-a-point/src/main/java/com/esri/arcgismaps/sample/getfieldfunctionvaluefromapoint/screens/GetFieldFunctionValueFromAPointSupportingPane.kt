@@ -22,8 +22,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.esri.arcgismaps.sample.getfieldfunctionvaluefromapoint.components.FieldSampleUiState
@@ -57,10 +59,11 @@ internal fun GetFieldFunctionValueFromAPointSupportingPane(
         Text(text = "Aircraft altitude (MSL): ")
         Text(text = uiState.aircraftAltitude.toInt().toString() + " m")
     }
+    val sliderState = remember { SliderState(trackRange = 1500.0f..2595.0f) }
+    sliderState.value = uiState.aircraftAltitude
     Slider(
         modifier = Modifier.fillMaxWidth(),
-        value = uiState.aircraftAltitude,
-        onValueChange = onAircraftAltitudeChange,
-        valueRange = 1500.0f..2595.0f
+        state = sliderState,
+        onValueChange = onAircraftAltitudeChange
     )
 }

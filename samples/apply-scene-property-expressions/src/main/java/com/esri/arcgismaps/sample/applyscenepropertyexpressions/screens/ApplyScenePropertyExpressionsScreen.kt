@@ -34,9 +34,11 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -60,7 +62,10 @@ import com.esri.arcgismaps.sample.sampleslib.components.SampleTopAppBar
 @Composable
 fun ApplyScenePropertyExpressionsScreen(sampleName: String) {
     val sceneViewModel: ApplyScenePropertyExpressionsViewModel = viewModel()
-    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val sheetState = rememberBottomSheetState(
+        initialValue = SheetValue.Hidden,
+        enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded)
+    )
     var isSheetOpen by remember { mutableStateOf(false) }
 
     Scaffold(
@@ -135,17 +140,19 @@ fun ScenePropertyExpressionsSettings(
         Text("Expression Settings", style = MaterialTheme.typography.titleLarge)
         // Heading slider
         Text("Heading: ${heading.toInt()}°", style = MaterialTheme.typography.labelLarge)
+        val headingState = remember { SliderState(trackRange = 0f..360f) }
+        headingState.value = heading.toFloat()
         Slider(
-            value = heading.toFloat(),
-            onValueChange = { onHeadingChanged(it.toDouble()) },
-            valueRange = 0f..360f,
+            state = headingState,
+            onValueChange = { onHeadingChanged(it.toDouble()) }
         )
         // Pitch slider
         Text("Pitch: ${pitch.toInt()}°", style = MaterialTheme.typography.labelLarge)
+        val pitchState = remember { SliderState(trackRange = 0f..180f) }
+        pitchState.value = pitch.toFloat()
         Slider(
-            value = pitch.toFloat(),
-            onValueChange = { onPitchChanged(it.toDouble()) },
-            valueRange = 0f..180f,
+            state = pitchState,
+            onValueChange = { onPitchChanged(it.toDouble()) }
         )
     }
 }

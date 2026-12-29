@@ -154,7 +154,7 @@ class MainActivity : EdgeToEdgeCompatActivity() {
         val columnNames = arrayOf(BaseColumns._ID, "address")
         val suggestionsCursor = MatrixCursor(columnNames)
         // add each address suggestion to a new row
-        suggestions.forEachIndexed { i, s -> suggestionsCursor.addRow(arrayOf(i, s)) }
+        suggestions.forEachIndexed { i, s -> suggestionsCursor.addRow(arrayOf<Any>(i, s)) }
 
         // column names for the adapter to look at when mapping data
         val cols = arrayOf("address")
@@ -204,7 +204,7 @@ class MainActivity : EdgeToEdgeCompatActivity() {
         locatorTask.load().getOrThrow()
         // run the locatorTask geocode task, passing in the address
         val geocodeResults = locatorTask.geocode(address, geocodeParameters).getOrThrow()
-        geocodeResults.ifEmpty {
+        if (geocodeResults.isEmpty()) {
             // no address found in geocode so return
             showError("No address found for $address")
             return@launch

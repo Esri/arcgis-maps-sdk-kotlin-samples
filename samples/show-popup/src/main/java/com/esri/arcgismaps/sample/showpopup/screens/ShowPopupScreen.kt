@@ -23,7 +23,8 @@ import androidx.compose.foundation.layout.wrapContentSize
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.SheetValue
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
@@ -43,7 +44,7 @@ import com.esri.arcgismaps.sample.showpopup.components.ShowPopupViewModel
 fun ShowPopupScreen(sampleName: String) {
     val mapViewModel: ShowPopupViewModel = viewModel()
 
-    val sheetState = rememberModalBottomSheetState()
+    val sheetState = rememberBottomSheetState(initialValue = SheetValue.Hidden)
     val popupState by mapViewModel.popupState.collectAsStateWithLifecycle()
 
     Scaffold(

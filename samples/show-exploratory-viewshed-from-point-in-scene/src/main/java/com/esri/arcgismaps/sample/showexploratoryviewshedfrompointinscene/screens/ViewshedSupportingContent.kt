@@ -24,8 +24,10 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import com.esri.arcgismaps.sample.showexploratoryviewshedfrompointinscene.components.ViewshedUiState
@@ -81,11 +83,12 @@ fun ViewshedSlider(
             Text(text = title)
             Text(text = sliderValue.toInt().toString())
         }
+        val sliderState = remember(sliderRangeValue) { SliderState(trackRange = sliderRangeValue) }
+        sliderState.value = sliderValue
         Slider(
             modifier = Modifier.fillMaxWidth(),
-            value = sliderValue,
-            onValueChange = onSliderValueChanged,
-            valueRange = sliderRangeValue
+            state = sliderState,
+            onValueChange = onSliderValueChanged
         )
     }
 }

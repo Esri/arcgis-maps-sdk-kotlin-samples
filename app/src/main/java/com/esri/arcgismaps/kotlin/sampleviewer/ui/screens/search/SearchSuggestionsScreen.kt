@@ -271,7 +271,7 @@ private fun RelevantAPIListItem(relevantApi: String) {
                 modifier = Modifier.size(32.dp)
             )
         },
-        headlineContent = {
+        content = {
             Text(
                 text = relevantApi,
                 fontSize = MaterialTheme.typography.titleSmall.fontSize,
@@ -290,7 +290,7 @@ private fun SampleListItem(sampleName: String) {
                 modifier = Modifier.size(32.dp)
             )
         },
-        headlineContent = {
+        content = {
             Text(
                 text = sampleName,
                 fontSize = MaterialTheme.typography.titleSmall.fontSize,

@@ -95,6 +95,7 @@ class MainActivity : ComponentActivity() {
                         // ARCore is ready, proceed to use AR features.
                     }
 
+                    null,
                     ArCoreApk.Availability.UNKNOWN_CHECKING,
                     ArCoreApk.Availability.UNKNOWN_ERROR,
                     ArCoreApk.Availability.UNKNOWN_TIMED_OUT -> {

@@ -33,6 +33,7 @@ import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -119,10 +120,12 @@ fun SetSurfacePlacementModeScreen(sampleName: String) {
                                 text = "Z-value: ${String.format(Locale.getDefault(),"%.1f", sceneViewModel.zValue)} m",
                                 style = MaterialTheme.typography.titleMedium
                             )
+                            val zRange = sceneViewModel.zMin.toFloat()..sceneViewModel.zMax.toFloat()
+                            val sliderState = remember(zRange) { SliderState(trackRange = zRange) }
+                            sliderState.value = sceneViewModel.zValue.toFloat()
                             Slider(
-                                value = sceneViewModel.zValue.toFloat(),
-                                onValueChange = { newValue -> sceneViewModel.updateZValue(newValue) },
-                                valueRange = sceneViewModel.zMin.toFloat()..sceneViewModel.zMax.toFloat()
+                                state = sliderState,
+                                onValueChange = { newValue -> sceneViewModel.updateZValue(newValue) }
                             )
                         }
                     }

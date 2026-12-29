@@ -37,6 +37,7 @@ import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
@@ -260,11 +261,16 @@ fun TimeBreakSlider(
         verticalArrangement = Arrangement.Center
     ) {
         Text("$label: $value min", style = MaterialTheme.typography.labelLarge)
+        val sliderState = remember(valueRange) {
+            SliderState(
+                steps = valueRange.last - valueRange.first - 1,
+                trackRange = valueRange.first.toFloat()..valueRange.last.toFloat()
+            )
+        }
+        sliderState.value = value.toFloat()
         Slider(
-            value = value.toFloat(),
-            onValueChange = { onValueChange(it.toInt()) },
-            valueRange = valueRange.first.toFloat()..valueRange.last.toFloat(),
-            steps = valueRange.last - valueRange.first - 1
+            state = sliderState,
+            onValueChange = { onValueChange(it.toInt()) }
         )
     }
 }

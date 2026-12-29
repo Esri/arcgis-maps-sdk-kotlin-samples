@@ -35,13 +35,14 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -68,7 +69,10 @@ fun GenerateOfflineMapWithCustomParametersScreen(sampleName: String) {
     val mapViewModel: GenerateOfflineMapWithCustomParametersViewModel = viewModel()
 
     // Set up the bottom sheet controls
-    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val sheetState = rememberBottomSheetState(
+        initialValue = SheetValue.Hidden,
+        enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded)
+    )
     var showBottomSheet by remember { mutableStateOf(false) }
 
     Scaffold(snackbarHost = { SnackbarHost(hostState = mapViewModel.snackbarHostState) },
@@ -152,12 +156,12 @@ fun OverrideParametersMenu(
     setBottomSheetVisibility: (Boolean) -> Unit
 ) {
     // Collection of parameter overrides to set in this composable
-    var minScale by remember { mutableFloatStateOf(15f) }
-    var maxScale by remember { mutableFloatStateOf(20f) }
-    var extentBufferDistance by remember { mutableFloatStateOf(150f) }
+    val minScaleState = remember { SliderState(value = 15f, steps = 21, trackRange = 0f..22f) }
+    val maxScaleState = remember { SliderState(value = 20f, steps = 22, trackRange = 0f..23f) }
+    val extentBufferDistanceState = remember { SliderState(value = 150f, trackRange = 0f..500f) }
     var includeSystemValves by remember { mutableStateOf(false) }
     var includeServiceConnections by remember { mutableStateOf(false) }
-    var minHydrantFlowRate by remember { mutableFloatStateOf(500f) }
+    val minHydrantFlowRateState = remember { SliderState(value = 500f, trackRange = 0f..2000f) }
     var cropToWaterPipeExtent by remember { mutableStateOf(false) }
 
     Column(
@@ -179,19 +183,18 @@ fun OverrideParametersMenu(
             verticalAlignment = CenterVertically
         ) {
             Text(text = "Min scale level:", style = MaterialTheme.typography.labelMedium)
-            Text(text = "${minScale.toInt()}")
+            Text(text = "${minScaleState.value.toInt()}")
         }
         Slider(
-            value = minScale,
+            state = minScaleState,
             // Don't let the min scale exceed the max scale
             onValueChange = {
-                minScale = it
-                if (minScale >= maxScale) {
-                    maxScale = minScale + 1
+                minScaleState.value = it
+                if (minScaleState.value >= maxScaleState.value) {
+                    maxScaleState.value = minScaleState.value + 1
                 }
-            }, valueRange = 0f..22f,
-            modifier = Modifier.padding(start = 12.dp, end = 12.dp),
-            steps = 21
+            },
+            modifier = Modifier.padding(start = 12.dp, end = 12.dp)
         )
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -199,19 +202,18 @@ fun OverrideParametersMenu(
             verticalAlignment = CenterVertically
         ) {
             Text(text = "Max scale level:", style = MaterialTheme.typography.labelMedium)
-            Text(text = "${maxScale.toInt()}")
+            Text(text = "${maxScaleState.value.toInt()}")
         }
         Slider(
-            value = maxScale,
+            state = maxScaleState,
             // Don't let the max scale exceed the min scale
             onValueChange = {
-                maxScale = it
-                if (maxScale <= minScale) {
-                    minScale = maxScale - 1
+                maxScaleState.value = it
+                if (maxScaleState.value <= minScaleState.value) {
+                    minScaleState.value = maxScaleState.value - 1
                 }
-            }, valueRange = 0f..23f,
-            modifier = Modifier.padding(start = 12.dp, end = 12.dp),
-            steps = 22
+            },
+            modifier = Modifier.padding(start = 12.dp, end = 12.dp)
         )
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -219,13 +221,12 @@ fun OverrideParametersMenu(
             verticalAlignment = CenterVertically,
         ) {
             Text(text = "Extent buffer distance:", style = MaterialTheme.typography.labelMedium)
-            Text(text = "${extentBufferDistance.toInt()}m")
+            Text(text = "${extentBufferDistanceState.value.toInt()}m")
         }
         Slider(
-            value = extentBufferDistance,
-            onValueChange = { extentBufferDistance = it },
-            valueRange = 0f..500f,
-            modifier = Modifier.padding(start = 12.dp, end = 12.dp),
+            state = extentBufferDistanceState,
+            onValueChange = { extentBufferDistanceState.value = it },
+            modifier = Modifier.padding(start = 12.dp, end = 12.dp)
         )
         HorizontalDivider(modifier = Modifier.padding(8.dp))
         // Include layers section
@@ -255,13 +256,12 @@ fun OverrideParametersMenu(
             verticalAlignment = CenterVertically
         ) {
             Text(text = "Min hydrant flow rate:", style = MaterialTheme.typography.labelMedium)
-            Text(text = "${minHydrantFlowRate.toInt()} GPM")
+            Text(text = "${minHydrantFlowRateState.value.toInt()} GPM")
         }
         Slider(
-            value = minHydrantFlowRate,
-            onValueChange = { minHydrantFlowRate = it },
-            valueRange = 0f..2000f,
-            modifier = Modifier.padding(start = 12.dp, end = 12.dp),
+            state = minHydrantFlowRateState,
+            onValueChange = { minHydrantFlowRateState.value = it },
+            modifier = Modifier.padding(start = 12.dp, end = 12.dp)
         )
         HorizontalDivider(modifier = Modifier.padding(8.dp))
         // Crop layers to extent section
@@ -278,12 +278,12 @@ fun OverrideParametersMenu(
             onClick = {
                 // Call defineParameters in the view model with the parameter overrides
                 defineParameters(
-                    minScale.toInt(),
-                    maxScale.toInt(),
-                    extentBufferDistance.toInt(),
+                    minScaleState.value.toInt(),
+                    maxScaleState.value.toInt(),
+                    extentBufferDistanceState.value.toInt(),
                     includeSystemValves,
                     includeServiceConnections,
-                    minHydrantFlowRate.toInt(),
+                    minHydrantFlowRateState.value.toInt(),
                     cropToWaterPipeExtent
                 )
                 setBottomSheetVisibility(false)

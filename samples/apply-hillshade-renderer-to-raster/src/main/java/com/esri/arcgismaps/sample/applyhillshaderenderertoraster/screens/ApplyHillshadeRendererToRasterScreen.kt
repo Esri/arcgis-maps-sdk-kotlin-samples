@@ -40,11 +40,13 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Surface
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextField
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -77,7 +79,10 @@ fun ApplyHillshadeRendererToRasterScreen(sampleName: String) {
     val mapViewModel: ApplyHillshadeRendererToRasterViewModel = viewModel()
 
     // Set up the bottom sheet controls
-    val controlsBottomSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val controlsBottomSheetState = rememberBottomSheetState(
+        initialValue = SheetValue.Hidden,
+        enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded)
+    )
     var isBottomSheetVisible by remember { mutableStateOf(false) }
     LaunchedEffect(isBottomSheetVisible) {
         if (isBottomSheetVisible) controlsBottomSheetState.show()
@@ -162,13 +167,14 @@ fun HillshadeRendererOptions(
             Text(text = currentAltitude.toString(), style = MaterialTheme.typography.labelLarge)
         }
         // Altitude Slider
+        val currentAltitudeState = remember { SliderState(trackRange = 0f..90f) }
+        currentAltitudeState.value = currentAltitude.toFloat()
         Slider(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 24.dp),
-            value = currentAltitude.toFloat(),
-            onValueChange = { updateAltitude(it.roundToInt().toDouble()) },
-            valueRange = 0f..90f
+            state = currentAltitudeState,
+            onValueChange = { updateAltitude(it.roundToInt().toDouble()) }
         )
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -178,13 +184,14 @@ fun HillshadeRendererOptions(
             Text(text = currentAzimuth.toString(), style = MaterialTheme.typography.labelLarge)
         }
         // Azimuth Slider
+        val currentAzimuthState = remember { SliderState(trackRange = 0f..360f) }
+        currentAzimuthState.value = currentAzimuth.toFloat()
         Slider(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 24.dp),
-            value = currentAzimuth.toFloat(),
-            onValueChange = { updateAzimuth(it.roundToInt().toDouble()) },
-            valueRange = 0f..360f
+            state = currentAzimuthState,
+            onValueChange = { updateAzimuth(it.roundToInt().toDouble()) }
         )
         // SlopeType dropdown
         Row(

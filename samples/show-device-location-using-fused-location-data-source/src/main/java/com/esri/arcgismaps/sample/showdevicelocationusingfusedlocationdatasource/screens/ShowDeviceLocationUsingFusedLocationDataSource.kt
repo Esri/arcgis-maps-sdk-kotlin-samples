@@ -32,13 +32,14 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -74,7 +75,10 @@ fun ShowDeviceLocationUsingFusedLocationDataSource(sampleName: String, locationP
         }
     }
     // Set up the bottom sheet controls
-    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val sheetState = rememberBottomSheetState(
+        initialValue = SheetValue.Hidden,
+        enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded)
+    )
     var showBottomSheet by remember { mutableStateOf(false) }
 
     // list of configurable location priority modes
@@ -85,7 +89,7 @@ fun ShowDeviceLocationUsingFusedLocationDataSource(sampleName: String, locationP
         Priority.PRIORITY_PASSIVE to "Passive"
     )
     var currentPriority by remember { mutableIntStateOf(priorityModes.keys.first()) }
-    var currentInterval by remember { mutableFloatStateOf(1F) }
+    val currentIntervalState = remember { SliderState(value = 1F, steps = 29, trackRange = 0f..30f) }
 
     Scaffold(topBar = { SampleTopAppBar(title = sampleName) }, content = {
         Column(
@@ -124,16 +128,18 @@ fun ShowDeviceLocationUsingFusedLocationDataSource(sampleName: String, locationP
                         verticalAlignment = CenterVertically
                     ) {
                         Text(text = "Set desired interval for location updates:", style = MaterialTheme.typography.labelMedium, modifier = Modifier.padding(start = 12.dp))
-                        Text(text = currentInterval.roundToInt().toString() + " sec", modifier = Modifier.padding(end = 12.dp))
+                        Text(
+                            text = "${currentIntervalState.value.roundToInt()} sec",
+                            modifier = Modifier.padding(end = 12.dp)
+                        )
                     }
                     Slider(
-                        value = currentInterval,
+                        state = currentIntervalState,
                         onValueChange = { valueChanged ->
-                            currentInterval = valueChanged
+                            currentIntervalState.value = valueChanged
                             mapViewModel.onIntervalChanged(valueChanged.toLong())
-                        }, valueRange = 0f..30f,
-                        modifier = Modifier.padding(start = 12.dp, end = 12.dp),
-                        steps = 29
+                        },
+                        modifier = Modifier.padding(start = 12.dp, end = 12.dp)
                     )
                 }
             }

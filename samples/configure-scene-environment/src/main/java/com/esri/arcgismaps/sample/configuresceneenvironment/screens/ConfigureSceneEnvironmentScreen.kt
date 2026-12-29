@@ -40,6 +40,7 @@ import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.MaterialTheme
@@ -232,10 +233,13 @@ fun DialogOptions(
                 // Show formatted time label
                 val formattedTime = formatTimeFromSeconds(timeOfDaySeconds)
                 Text(text = formattedTime)
+                val sliderState = remember(timeOfDaySecondsRange) {
+                    SliderState(trackRange = timeOfDaySecondsRange)
+                }
+                sliderState.value = timeOfDaySeconds
                 Slider(
-                    value = timeOfDaySeconds,
-                    onValueChange = { onTimeOfDayChanged(it) },
-                    valueRange = timeOfDaySecondsRange
+                    state = sliderState,
+                    onValueChange = { onTimeOfDayChanged(it) }
                 )
             }
 

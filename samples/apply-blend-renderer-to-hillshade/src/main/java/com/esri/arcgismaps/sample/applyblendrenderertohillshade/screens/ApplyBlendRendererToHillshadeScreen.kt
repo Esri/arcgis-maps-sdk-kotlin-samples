@@ -31,6 +31,7 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -155,20 +156,22 @@ private fun DialogOptions(
         // Altitude slider
         Column(modifier = Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text("Altitude: ${altitude.toInt()}°")
+            val altitudeState = remember { SliderState(trackRange = 0f..360f) }
+            altitudeState.value = altitude.toFloat()
             Slider(
-                value = altitude.toFloat(),
-                onValueChange = { onAltitudeChange(it.toDouble()) },
-                valueRange = 0f..360f
+                state = altitudeState,
+                onValueChange = { onAltitudeChange(it.toDouble()) }
             )
         }
 
         // Azimuth slider
         Column(modifier = Modifier.fillMaxWidth(), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             Text("Azimuth: ${azimuth.toInt()}°")
+            val azimuthState = remember { SliderState(trackRange = 0f..360f) }
+            azimuthState.value = azimuth.toFloat()
             Slider(
-                value = azimuth.toFloat(),
-                onValueChange = { onAzimuthChange(it.toDouble()) },
-                valueRange = 0f..360f
+                state = azimuthState,
+                onValueChange = { onAzimuthChange(it.toDouble()) }
             )
         }
 
