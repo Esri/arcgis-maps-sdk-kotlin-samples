@@ -246,7 +246,6 @@ private fun ClusterControlsBottomSheet(
  * Composable function to display the cluster radius controls within the cluster controls bottom
  * sheet.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ClusterRadiusControls(
     clusterRadiusOptions: List<Int>,
@@ -300,7 +299,6 @@ private fun ClusterRadiusControls(
  * Composable function to display the cluster max scale controls within the cluster controls bottom
  * sheet.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ClusterMaxScaleControls(
     clusterMaxScaleOptions: List<Int>,

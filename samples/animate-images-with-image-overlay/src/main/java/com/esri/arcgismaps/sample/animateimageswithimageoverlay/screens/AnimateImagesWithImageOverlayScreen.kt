@@ -139,7 +139,6 @@ fun AnimateImagesWithImageOverlayScreen(sampleName: String) {
         })
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ImageOverlayMenu(
     isStarted: Boolean,

@@ -26,7 +26,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.RangeSlider
 import androidx.compose.material3.RangeSliderState
 import androidx.compose.material3.Text
@@ -88,7 +87,6 @@ internal fun ControlMapAlgebraInputsWithFloatSuppliersSupportingPane(
  * A range slider for selecting the minimum and maximum slope values. Uses a customized color
  * scheme.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun SlopeRangeSlider(
     uiState: FloatSuppliersUiState,

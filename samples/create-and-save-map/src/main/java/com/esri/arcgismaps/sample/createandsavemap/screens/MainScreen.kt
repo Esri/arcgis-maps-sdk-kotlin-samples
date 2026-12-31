@@ -30,7 +30,6 @@ import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material3.Button
 import androidx.compose.material3.Checkbox
 import androidx.compose.material3.DropdownMenuItem
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ExposedDropdownMenu
 import androidx.compose.material3.ExposedDropdownMenuAnchorType
 import androidx.compose.material3.ExposedDropdownMenuBox
@@ -216,7 +215,6 @@ fun CreateMapBottomSheet(
 /**
  * Composable function to display portal folder dropdown in the bottom sheet.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun FolderDropdown(
     currentFolder: PortalFolder?,
@@ -288,7 +286,6 @@ fun FolderDropdown(
 /**
  * Composable function to display basemap dropdown in the bottom sheet.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BasemapDropdown(
     basemapStyle: String,
@@ -338,7 +335,6 @@ fun BasemapDropdown(
 /**
  * Composable function to display active layers dropdown in the bottom sheet.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun LayersDropdown(
     availableLayers: List<Layer>,
@@ -369,10 +365,9 @@ fun LayersDropdown(
             onDismissRequest = { expanded = false }
         ) {
             availableLayers.forEachIndexed { index, layer ->
-                var checked by
-                mutableStateOf(
-                    arcGISMap.operationalLayers.contains(layer)
-                )
+                var checked by remember {
+                    mutableStateOf(arcGISMap.operationalLayers.contains(layer))
+                }
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     modifier = Modifier.padding(8.dp)

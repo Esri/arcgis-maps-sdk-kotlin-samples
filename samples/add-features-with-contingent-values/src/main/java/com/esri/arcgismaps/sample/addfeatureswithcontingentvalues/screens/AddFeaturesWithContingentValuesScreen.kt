@@ -156,7 +156,6 @@ fun AddFeaturesWithContingentValuesScreen(sampleName: String) {
     )
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun BottomSheetContents(
     featureEditState: FeatureEditState,
@@ -256,7 +255,6 @@ fun BottomSheetContents(
     }
 }
 
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun AttributeDropdown(
     attributeName: String,
