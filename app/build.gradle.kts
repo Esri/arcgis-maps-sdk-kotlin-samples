@@ -87,4 +87,6 @@ dependencies {
     implementation(libs.coil.network.http)
     implementation(libs.androidx.compose.material.icons.extended)
     ksp(libs.androidx.room.compiler)
+    androidTestImplementation(libs.mockk.android)
+    androidTestImplementation(libs.commons.io)
 }
