@@ -57,7 +57,7 @@ class MainActivity : ComponentActivity() {
     private fun checkARCoreAvailability() {
         val context = this
         try {
-            ArCoreApk.getInstance().checkAvailabilityAsync(context) { availability ->
+            ArCoreApk.getInstance().checkAvailabilityAsync(context) { availability: ArCoreApk.Availability ->
                 when (availability) {
                     ArCoreApk.Availability.UNSUPPORTED_DEVICE_NOT_CAPABLE -> {
                         sceneViewModel.messageDialogVM.showMessageDialog(
@@ -94,7 +94,6 @@ class MainActivity : ComponentActivity() {
                     ArCoreApk.Availability.SUPPORTED_INSTALLED -> {
                         // ARCore is ready, proceed to use AR features.
                     }
-
                     ArCoreApk.Availability.UNKNOWN_CHECKING,
                     ArCoreApk.Availability.UNKNOWN_ERROR,
                     ArCoreApk.Availability.UNKNOWN_TIMED_OUT -> {

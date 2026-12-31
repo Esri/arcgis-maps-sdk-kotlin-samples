@@ -36,7 +36,7 @@ import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -75,9 +75,10 @@ fun MainScreen(mapViewModel: MapViewModel) {
     var showDiscardEditsDialog by remember { mutableStateOf(false) }
 
     // The bottom sheet state used to control the visibility of the feature form
-    val sheetState = rememberModalBottomSheetState(
+    val sheetState = rememberBottomSheetState(
+        initialValue = SheetValue.Hidden,
         confirmValueChange = { sheetValue ->
-            if (sheetValue != SheetValue.Hidden) return@rememberModalBottomSheetState true
+            if (sheetValue != SheetValue.Hidden) return@rememberBottomSheetState true
             if (featureFormState?.hasEdits() == true) {
                 // if there are unsaved edits, show the discard edits dialog
                 showDiscardEditsDialog = true

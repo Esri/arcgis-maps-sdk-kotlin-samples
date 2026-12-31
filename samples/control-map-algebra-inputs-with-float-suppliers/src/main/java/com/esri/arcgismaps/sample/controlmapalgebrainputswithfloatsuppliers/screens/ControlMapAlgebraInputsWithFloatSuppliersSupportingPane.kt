@@ -18,7 +18,6 @@ package com.esri.arcgismaps.sample.controlmapalgebrainputswithfloatsuppliers.scr
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
-import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
@@ -27,8 +26,8 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.RangeSlider
+import androidx.compose.material3.RangeSliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember
@@ -88,7 +87,6 @@ internal fun ControlMapAlgebraInputsWithFloatSuppliersSupportingPane(
  * A range slider for selecting the minimum and maximum slope values. Uses a customized color
  * scheme.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun SlopeRangeSlider(
     uiState: FloatSuppliersUiState,
@@ -101,21 +99,21 @@ private fun SlopeRangeSlider(
         viridis
     }
 
-    val startInteractionSource = remember { MutableInteractionSource() }
-    val endInteractionSource = remember { MutableInteractionSource() }
     val maxSlope = MAXIMUM_SLOPE_DEGREES.toFloat()
+    val state = remember {
+        RangeSliderState(uiState.minimumSlope, uiState.maximumSlope, trackRange = 0f..maxSlope)
+    }
+    state.startValue = uiState.minimumSlope
+    state.endValue = uiState.maximumSlope
 
     RangeSlider(
-        value = uiState.minimumSlope..uiState.maximumSlope,
+        state = state,
         modifier = Modifier.fillMaxWidth(),
         onValueChange = { newRange ->
             if (newRange.start < newRange.endInclusive) {
                 onMinMaxSlopeChange(newRange.start, newRange.endInclusive)
             }
         },
-        valueRange = 0.0f..maxSlope,
-        startInteractionSource = startInteractionSource,
-        endInteractionSource = endInteractionSource,
         startThumb = {
             // Make the start thumb the same color as the point on the track where it is placed
             Box(

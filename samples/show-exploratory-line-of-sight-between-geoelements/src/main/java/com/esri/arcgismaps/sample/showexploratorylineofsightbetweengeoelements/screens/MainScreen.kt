@@ -26,9 +26,11 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
@@ -101,13 +103,14 @@ fun MainScreen(sampleName: String) {
                     Text(
                         text = "Observer height: ${(observerHeight + offset)}",
                     )
+                    val sliderState = remember { SliderState(trackRange = 0f..300f) }
+                    sliderState.value = observerHeight.toFloat() + offset
                     Slider(
                         modifier = Modifier.padding(start = 16.dp),
-                        value = (observerHeight.toFloat() + offset),
-                        valueRange = 0f..300f,
+                        state = sliderState,
                         onValueChange = { newHeight ->
                             sceneViewModel.updateHeight(newHeight.toDouble() - offset)
-                        },
+                        }
                     )
 
                 }

@@ -29,8 +29,10 @@ import androidx.compose.material3.FloatingActionButton
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.RangeSlider
+import androidx.compose.material3.RangeSliderState
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
@@ -185,25 +187,26 @@ fun MinMaxSettings(
     onMaxValueChange: (Double) -> Unit,
     valueRange: ClosedFloatingPointRange<Float> = 0f..255f
 ) {
-    var range by remember { mutableStateOf(minValue.toFloat()..maxValue.toFloat()) }
+    val rangeState = remember(valueRange) {
+        RangeSliderState(minValue.toFloat(), maxValue.toFloat(), steps = 254, trackRange = valueRange)
+    }
 
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
         Text("Min-Max Parameters", style = MaterialTheme.typography.titleMedium)
 
-        Text(text = "Min Value: ${range.start.toInt()}  Max Value: ${range.endInclusive.toInt()}")
+        Text(text = "Min Value: ${rangeState.startValue.toInt()}  Max Value: ${rangeState.endValue.toInt()}")
 
         RangeSlider(
-            value = range,
+            state = rangeState,
             onValueChange = { newRange ->
                 if (newRange.start < newRange.endInclusive) {
-                    range = newRange
+                    rangeState.startValue = newRange.start
+                    rangeState.endValue = newRange.endInclusive
                     onMinValueChange(newRange.start.toDouble())
                     onMaxValueChange(newRange.endInclusive.toDouble())
                 }
 
-            },
-            valueRange = valueRange,
-            steps = 254 // steps between 0 and 255
+            }
         )
 
         Row(
@@ -225,24 +228,25 @@ fun PercentClipSettings(
     onPercentMaxChange: (Double) -> Unit,
     valueRange: ClosedFloatingPointRange<Float> = 0f..100f
 ) {
-    var range by remember { mutableStateOf(percentMin.toFloat()..percentMax.toFloat()) }
+    val rangeState = remember(valueRange) {
+        RangeSliderState(percentMin.toFloat(), percentMax.toFloat(), steps = 99, trackRange = valueRange)
+    }
     Column(horizontalAlignment = Alignment.CenterHorizontally) {
         Text("Percent Clip Parameters", style = MaterialTheme.typography.titleMedium)
 
         // Percent min slider (0 ... percentMax)
-        Text(text = " Min %: ${range.start.toInt()}  Max %: ${range.endInclusive.toInt()}")
+        Text(text = " Min %: ${rangeState.startValue.toInt()}  Max %: ${rangeState.endValue.toInt()}")
         RangeSlider(
-            value = range,
+            state = rangeState,
             onValueChange = { newRange ->
                 // Ensure min is always less than max
                 if (newRange.start < newRange.endInclusive) {
-                    range = newRange
+                    rangeState.startValue = newRange.start
+                    rangeState.endValue = newRange.endInclusive
                     onPercentMinChange(newRange.start.toDouble())
                     onPercentMaxChange(newRange.endInclusive.toDouble())
                 }
-            },
-            valueRange = valueRange,
-            steps = 99 // steps between 0 and 100
+            }
         )
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -265,10 +269,11 @@ fun StdDevSettings(
 
         // Factor slider (0.25 ... 4.0)
         Text(text = "Factor: %.2f".format(stdDevFactor))
+        val sliderState = remember { SliderState(trackRange = 0.25f..4.0f) }
+        sliderState.value = stdDevFactor.toFloat()
         Slider(
-            value = stdDevFactor.toFloat(),
-            onValueChange = { value -> onStdDevFactorChange(value.toDouble()) },
-            valueRange = 0.25f..4.0f
+            state = sliderState,
+            onValueChange = { value -> onStdDevFactorChange(value.toDouble()) }
         )
     }
 }

@@ -219,13 +219,14 @@ class SceneViewModel(private var application: Application) : AndroidViewModel(ap
     init {
 
         // Create a timer to animate the tank
-        timer(
+        val animationTimer = timer(
             initialDelay = 0,
             period = 50,
             action = {
                 animate()
             }
         )
+        addCloseable { animationTimer.cancel() }
     }
 
     /**

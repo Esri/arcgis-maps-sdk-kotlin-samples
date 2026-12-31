@@ -29,7 +29,6 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.BasicAlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.ButtonDefaults
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Surface
@@ -50,7 +49,6 @@ import com.esri.arcgismaps.sample.sampleslib.theme.SampleAppTheme
 /**
  * Composable component to display a determinate loading dialog along for an ArcGIS Job
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun JobLoadingDialog(
     title: String,

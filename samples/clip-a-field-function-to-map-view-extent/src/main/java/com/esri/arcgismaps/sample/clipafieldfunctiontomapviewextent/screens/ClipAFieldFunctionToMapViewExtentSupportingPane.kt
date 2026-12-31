@@ -22,8 +22,10 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.size
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.RangeSlider
+import androidx.compose.material3.RangeSliderState
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -59,14 +61,22 @@ internal fun ClipAFieldFunctionToMapViewExtentSupportingPane(
         modifier = Modifier.fillMaxWidth(),
         textAlign = TextAlign.Center
     )
+    val rangeState = remember {
+        RangeSliderState(
+            startValue = uiState.minimumElevation,
+            endValue = uiState.maximumElevation,
+            trackRange = MINIMUM_ELEVATION_METERS..MAXIMUM_ELEVATION_METERS
+        )
+    }
+    rangeState.startValue = uiState.minimumElevation
+    rangeState.endValue = uiState.maximumElevation
     RangeSlider(
         modifier = Modifier.fillMaxWidth(),
-        value = uiState.minimumElevation..uiState.maximumElevation,
+        state = rangeState,
         onValueChange = { newRange ->
             if (newRange.start < newRange.endInclusive) {
                 onMinMaxElevationChange(newRange.start, newRange.endInclusive)
             }
-        },
-        valueRange = MINIMUM_ELEVATION_METERS..MAXIMUM_ELEVATION_METERS
+        }
     )
 }

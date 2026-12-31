@@ -190,8 +190,11 @@ fun shareImage(context: Context, imageUri: Uri) {
 @Composable
 fun SaveImageButton(context: Context, bitmap: Bitmap, saveBitmapToGallery: (Context, Bitmap) -> Uri?) {
     TextButton(onClick = {
-        saveBitmapToGallery(context, bitmap)
-        showToast(context, "Image saved to Photos gallery!")
+        if (saveBitmapToGallery(context, bitmap) != null) {
+            showToast(context, "Image saved to Photos gallery!")
+        } else {
+            showToast(context, "Unable to save image to Photos gallery.")
+        }
     }) {
         Icon(painter = painterResource(R.drawable.arrow_circle_down), "Share icon", Modifier.padding(horizontal = 4.dp))
         Text("Save", style = MaterialTheme.typography.labelLarge)

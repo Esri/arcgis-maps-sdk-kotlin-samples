@@ -25,13 +25,13 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.DatePicker
 import androidx.compose.material3.DatePickerDialog
 import androidx.compose.material3.DatePickerState
-import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SegmentedButton
 import androidx.compose.material3.SegmentedButtonDefaults
 import androidx.compose.material3.SingleChoiceSegmentedButtonRow
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberDatePickerState
@@ -170,12 +170,13 @@ fun LightingOptionsPanel(
                 text = "AM",
                 style = MaterialTheme.typography.titleMedium
             )
+            val sliderState = remember { SliderState(trackRange = 0f..86399f) }
+            sliderState.value = timeOfDay
             Slider(
                 modifier = Modifier.weight(1f),
-                value = timeOfDay,
+                state = sliderState,
                 onValueChange = { onTimeOfDayChanged(it) },
                 // The range is 0 (start of the day) to 86399 (end of the day in seconds)
-                valueRange = 0f..86399f
             )
             Text(
                 modifier = Modifier.padding(start = 8.dp, end = 12.dp),

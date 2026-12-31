@@ -34,6 +34,7 @@ import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.ExposedDropdownMenu
 import androidx.compose.material3.ExposedDropdownMenuAnchorType
 import androidx.compose.material3.ExposedDropdownMenuBox
 import androidx.compose.material3.ExposedDropdownMenuDefaults
@@ -45,10 +46,11 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SheetState
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextField
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -109,7 +111,10 @@ fun MainScreen(sampleName: String) {
                 )
 
                 val controlsBottomSheetState =
-                    rememberModalBottomSheetState(skipPartiallyExpanded = true)
+                    rememberBottomSheetState(
+                        initialValue = SheetValue.Hidden,
+                        enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded)
+                    )
                 // show the "Show controls" button only when the bottom sheet is not visible
                 if (!controlsBottomSheetState.isVisible) {
                     FloatingActionButton(
@@ -241,7 +246,6 @@ private fun ClusterControlsBottomSheet(
  * Composable function to display the cluster radius controls within the cluster controls bottom
  * sheet.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ClusterRadiusControls(
     clusterRadiusOptions: List<Int>,
@@ -295,7 +299,6 @@ private fun ClusterRadiusControls(
  * Composable function to display the cluster max scale controls within the cluster controls bottom
  * sheet.
  */
-@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ClusterMaxScaleControls(
     clusterMaxScaleOptions: List<Int>,

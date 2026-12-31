@@ -24,8 +24,9 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Text
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -60,7 +61,10 @@ fun BottomAppContent(
             // expands the bottom sheet if true
             if (showAnalysisOptions) {
                 // modal to control the bottom sheet state
-                val bottomSheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+                val bottomSheetState = rememberBottomSheetState(
+                    initialValue = SheetValue.Hidden,
+                    enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded)
+                )
                 ModalBottomSheet(
                     sheetState = bottomSheetState,
                     onDismissRequest = { showAnalysisOptions = false },

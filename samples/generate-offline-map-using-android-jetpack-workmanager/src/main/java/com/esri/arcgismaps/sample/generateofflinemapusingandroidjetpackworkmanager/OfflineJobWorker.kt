@@ -19,7 +19,6 @@ package com.esri.arcgismaps.sample.generateofflinemapusingandroidjetpackworkmana
 
 import android.content.Context
 import android.content.pm.ServiceInfo.FOREGROUND_SERVICE_TYPE_DATA_SYNC
-import android.os.Build
 import android.util.Log
 import androidx.work.CoroutineWorker
 import androidx.work.WorkerParameters

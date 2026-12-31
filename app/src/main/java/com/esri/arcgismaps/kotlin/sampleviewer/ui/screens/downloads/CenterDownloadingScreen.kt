@@ -310,7 +310,7 @@ private fun DownloadEntryRow(
     onCancel: () -> Unit
 ) {
     ListItem(
-        headlineContent = {
+        content = {
             Text(entry.sample.name, style = MaterialTheme.typography.bodyLarge)
         },
         supportingContent = {

@@ -44,10 +44,12 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.SheetValue
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.rememberModalBottomSheetState
+import androidx.compose.material3.rememberBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -91,7 +93,10 @@ fun AugmentedRealityScreen(
     val augmentedRealityViewModel: AugmentedRealityViewModel = viewModel()
 
     // Set up the bottom sheet controls
-    val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = true)
+    val sheetState = rememberBottomSheetState(
+        initialValue = SheetValue.Hidden,
+        enabledValues = setOf(SheetValue.Hidden, SheetValue.Expanded)
+    )
     var showBottomSheet by remember { mutableStateOf(false) }
 
     var displayCalibrationView by remember { mutableStateOf(false) }
@@ -249,14 +254,17 @@ fun AugmentedRealityScreen(
                                 modifier = Modifier.padding(end = 12.dp)
                             )
                         }
+                        val graphicsCount = augmentedRealityViewModel.routeAllGraphics.size
+                        val sliderState = remember(graphicsCount) {
+                            SliderState(steps = graphicsCount - 2, trackRange = 1f..graphicsCount.toFloat())
+                        }
+                        sliderState.value = augmentedRealityViewModel.currentGraphicsShown.toFloat()
                         Slider(
-                            value = augmentedRealityViewModel.currentGraphicsShown.toFloat(),
+                            state = sliderState,
                             onValueChange = { valueChanged ->
                                 augmentedRealityViewModel.onCurrentGraphicsShownChanged(valueChanged.toInt())
                             },
-                            valueRange = 1f..augmentedRealityViewModel.routeAllGraphics.size.toFloat(),
-                            modifier = Modifier.padding(start = 12.dp, end = 12.dp),
-                            steps = augmentedRealityViewModel.routeAllGraphics.size - 2
+                            modifier = Modifier.padding(start = 12.dp, end = 12.dp)
                         )
                     }
                 }

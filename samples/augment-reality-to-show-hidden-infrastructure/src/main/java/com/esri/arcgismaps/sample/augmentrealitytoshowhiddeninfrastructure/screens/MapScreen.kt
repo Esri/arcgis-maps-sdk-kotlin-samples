@@ -29,13 +29,13 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.Icon
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -166,7 +166,9 @@ fun MapScreen(sampleName: String, locationPermissionGranted: Boolean, onNavigate
     )
 
     if (showElevationDialog) {
-        var elevationInput by remember { mutableFloatStateOf(mapViewModel.elevationInput) }
+        val elevationInputState = remember {
+            SliderState(value = mapViewModel.elevationInput, steps = 19, trackRange = -10f..10f)
+        }
         AlertDialog(
             onDismissRequest = { },
             title = { Text("Elevation offset") },
@@ -174,17 +176,15 @@ fun MapScreen(sampleName: String, locationPermissionGranted: Boolean, onNavigate
                 Column {
                     Text("Enter a pipe elevation offset in meters between -10 and 10.")
                     Slider(
-                        value = elevationInput,
-                        onValueChange = { elevationInput = it },
-                        valueRange = -10f..10f,
-                        steps = 19
+                        state = elevationInputState,
+                        onValueChange = { elevationInputState.value = it }
                     )
-                    Text(modifier = Modifier.align(Alignment.End), text = "${elevationInput.roundToInt()} m")
+                    Text(modifier = Modifier.align(Alignment.End), text = "${elevationInputState.value.roundToInt()} m")
                 }
             },
             confirmButton = {
                 TextButton(onClick = {
-                    mapViewModel.onElevationConfirmed(elevationInput)
+                    mapViewModel.onElevationConfirmed(elevationInputState.value)
                 }) {
                     Text("Confirm")
                 }

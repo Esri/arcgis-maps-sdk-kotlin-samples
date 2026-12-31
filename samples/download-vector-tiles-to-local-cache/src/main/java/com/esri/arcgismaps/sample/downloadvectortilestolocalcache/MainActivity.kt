@@ -258,7 +258,7 @@ class MainActivity : EdgeToEdgeCompatActivity() {
             setNegativeButton("Cancel job") { _, _ ->
                 lifecycleScope.launch {
                     // cancels the export job asynchronously
-                    exportVectorTilesJob.cancel().getOrElse {
+                    exportVectorTilesJob.cancel().onFailure {
                         showMessage(it.message.toString())
                     }
                     // cancel is completed, so set to true
