@@ -21,9 +21,7 @@ import android.content.ContentValues
 import android.content.Context
 import android.graphics.Bitmap
 import android.graphics.drawable.BitmapDrawable
-import android.media.MediaScannerConnection
 import android.net.Uri
-import android.os.Build
 import android.os.Environment
 import android.provider.MediaStore
 import androidx.compose.runtime.getValue
@@ -70,12 +68,12 @@ class TakeScreenshotViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     // clears the current screenshot image by setting it to null
-    fun clearScreenshotImage(){
+    fun clearScreenshotImage() {
         screenshotImage = null
     }
 
     // function to take screenshot of MapView
-    fun takeScreenshot(){
+    fun takeScreenshot() {
         viewModelScope.launch {
             screenshotImage = mapViewProxy.exportImage().getOrNull()
         }
@@ -116,13 +114,17 @@ class TakeScreenshotViewModel(app: Application) : AndroidViewModel(app) {
         }
 
         val uri = resolver.insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, contentValues)
-        uri?.let {
-            resolver.openOutputStream(it)?.use { stream ->
-                bitmap.compress(Bitmap.CompressFormat.JPEG, 100, stream)
+        try {
+            uri?.let {
+                resolver.openOutputStream(it)?.use { stream ->
+                    bitmap.compress(Bitmap.CompressFormat.JPEG, 100, stream)
+                }
+                contentValues.clear()
+                contentValues.put(MediaStore.Images.Media.IS_PENDING, 0)
+                resolver.update(it, contentValues, null, null)
             }
-            contentValues.clear()
-            contentValues.put(MediaStore.Images.Media.IS_PENDING, 0)
-            resolver.update(it, contentValues, null, null)
+        } catch (e: Exception) {
+            messageDialogVM.showMessageDialog(e)
         }
         return uri
     }
